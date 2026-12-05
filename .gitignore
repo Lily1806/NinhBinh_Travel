@@ -13,11 +13,13 @@ __pycache__/
 data/raw/osm/*.osm.pbf
 data/final/routing_graph*.pkl
 data/final/routing_graph*.gpkg
+data/final/llm_cache.json
 *.osrm*
 
 # Web
 web/node_modules/
 web/.next/
+*.tsbuildinfo
 
 # OS
 .DS_Store

@@ -54,9 +54,11 @@ def answer_question(question: str, kb: KnowledgeBase, itinerary: Itinerary | Non
                 for lid in lod_ids:
                     lod = kb.lodgings[lid]
                     matched_ids.append(lid)
+                    p_lo = lod.price_per_night_low or 0
+                    p_hi = lod.price_per_night_high or p_lo
                     lines.append(
                         f"- **{lod.name}** ({lod.type}, vùng `{lod.zone_id}`): "
-                        f"~{lod.price_per_night_min:,}–{lod.price_per_night_max:,} đ/đêm"
+                        f"~{p_lo:,}–{p_hi:,} đ/đêm"
                     )
                     if lod.primary_source and lod.primary_source.url:
                         sources.append({"key": lid, "title": lod.name, "url": lod.primary_source.url})
