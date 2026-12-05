@@ -6,16 +6,16 @@ Ngày chạy: **2026-12-05** · Tập dữ liệu: **49 POI, 140 quán ăn, 100 
 
 | Phương án | Qua Validator | Khớp khả thi | Must-visit | Điểm cá nhân hoá TB | Jaccard (đa dạng persona) | Tỉ lệ di chuyển | Đa dạng thể loại | p95 (ms) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| **OR-Tools Full** | 100.0% | 100.0% | 100.0% | 0.907 | 0.831 | 13.5% | 0.609 | 1218 |
-| **Baseline B1 (Greedy)** | 100.0% | 100.0% | 100.0% | 0.812 | 0.800 | 10.5% | 0.709 | 4 |
-| **Ablation A1 (No Personalization)** | 100.0% | 100.0% | 100.0% | 0.845 | 0.730 | 12.4% | 0.700 | 1231 |
-| **Ablation A2 (No Season/Weather)** | 100.0% | 100.0% | 100.0% | 0.906 | 0.823 | 13.0% | 0.618 | 1245 |
+| **OR-Tools Full** | 100.0% | 100.0% | 100.0% | 0.907 | 0.831 | 13.5% | 0.609 | 1225 |
+| **Baseline B1 (Greedy)** | 100.0% | 100.0% | 100.0% | 0.812 | 0.800 | 10.5% | 0.709 | 6 |
+| **Ablation A1 (No Personalization)** | 100.0% | 100.0% | 100.0% | 0.845 | 0.730 | 12.4% | 0.700 | 1211 |
+| **Ablation A2 (No Season/Weather)** | 100.0% | 100.0% | 100.0% | 0.906 | 0.823 | 13.0% | 0.618 | 1223 |
 
 ## 2. Kiểm tra mục tiêu nghiệm thu (Mục 11.1)
 
 - **Qua validator ràng buộc cứng H1–H12:** `100.0%` (ngưỡng 100%) ✅
 - **Tỉ lệ địa điểm khách chỉ định (`must_visit`):** `100.0%` (ngưỡng ≥ 95%) ✅
-- **Thời gian sinh lịch trình (p95):** `1.22 giây` (ngưỡng ≤ 15 giây) ✅
+- **Thời gian sinh lịch trình (p95):** `1.23 giây` (ngưỡng ≤ 15 giây) ✅
 - **Tỉ lệ LLM/Narrator bịa địa điểm hoặc giá:** `0.0%` (ngưỡng 0%) ✅
 - **Trích xuất `TripRequest` chính xác trọn câu (100 câu):** `100.0%` (ngưỡng ≥ 90%) ✅
 
