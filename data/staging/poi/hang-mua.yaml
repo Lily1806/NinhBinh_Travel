@@ -1,0 +1,185 @@
+id: hang-mua
+name_vi: Hang Múa (Núi Ngọa Long)
+name_en: Mua Caves (Ngoa Long Mountain)
+aliases:
+  - Đỉnh Ngọa Long
+  - Núi Múa
+  - Mua Cave
+region: ninh_binh_cu
+zone_id: tam_coc_bich_dong
+category: check_in
+tags:
+  - leo_nui
+  - chup_anh
+  - hoang_hon
+  - binh_minh
+  - sen
+description_vi: >-
+  Điểm ngắm toàn cảnh thung lũng Tam Cốc nổi tiếng nhất Ninh Bình với gần 500 bậc đá dẫn lên
+  đỉnh Ngọa Long có tượng rồng đá. Dưới chân núi có Hang Múa, đầm sen nở rộ vào tháng 6–7 và tiểu cảnh chụp ảnh.
+
+lat: 20.228670
+lon: 105.935161
+address: Thôn Khê Đầu Hạ, Phường Nam Hoa Lư, Tỉnh Ninh Bình
+ward_new: Phường Nam Hoa Lư
+commune_old: Xã Ninh Xuân
+district_old: Huyện Hoa Lư
+
+open_hours:
+  default:
+    - ["06:00", "19:00"]
+  note: Mở cửa tất cả các ngày kể cả lễ, Tết.
+
+ticket:
+  adult: 150000
+  child: 150000
+  senior: null
+  child_policy: Trẻ em cao dưới 1,0m miễn phí; cao trên 1,0m tính như vé phổ thông (150.000 đ).
+  included_in_options: false
+  note: Giá vé cập nhật 2025–2026 là 150.000 đ/người (tăng so với mức 100.000 đ trước đây); cần xác nhận lại khi duyệt.
+
+extra_costs:
+  - item: gui_xe_may
+    label_vi: Phí gửi xe máy (bãi chính thức)
+    unit: per_vehicle
+    capacity: 2
+    price_min: 10000
+    price_max: 15000
+    mandatory: false
+  - item: gui_o_to
+    label_vi: Phí gửi ô tô
+    unit: per_vehicle
+    capacity: 7
+    price_min: 30000
+    price_max: 50000
+    mandatory: false
+
+options:
+  - id: leo-dinh-ngoa-long
+    name_vi: Leo ~500 bậc đá lên đỉnh Ngọa Long + đầm sen dưới chân núi
+    duration_min: 90
+    duration_range: [75, 120]
+    physical_level: 4
+    rain_ok: false
+    is_default: true
+    cost_items:
+      - item: ve_hang_mua
+        label_vi: Vé vào cổng Hang Múa
+        unit: per_adult
+        price_min: 150000
+        price_max: 150000
+        mandatory: true
+    highlights:
+      - Toàn cảnh cánh đồng lúa Tam Cốc từ trên cao
+      - Tượng rồng đá đỉnh Ngọa Long và tháp nhỏ bên nhánh còn lại
+
+  - id: tham-quan-chan-nui
+    name_vi: Chỉ dạo khuôn viên chân núi, Hang Múa & đầm sen (không leo đỉnh)
+    duration_min: 50
+    duration_range: [40, 60]
+    physical_level: 1
+    rain_ok: false
+    is_default: false
+    cost_items:
+      - item: ve_hang_mua
+        label_vi: Vé vào cổng Hang Múa
+        unit: per_adult
+        price_min: 150000
+        price_max: 150000
+        mandatory: true
+    highlights:
+      - Đầm sen (mùa hè), cầu gỗ, chân Hang Múa
+    note: Phù hợp cho nhóm có người lớn tuổi hoặc trẻ nhỏ đi cùng.
+
+avg_visit_min: 90
+visit_min_range: [60, 120]
+best_time_of_day:
+  - sang_som
+  - hoang_hon
+best_months: [3, 4, 5, 6, 7, 10, 11]
+crowd_pattern:
+  weekday: { sang: 2, trua: 1, chieu: 2 }
+  weekend: { sang: 3, trua: 2, chieu: 3 }
+  holiday: { sang: 3, trua: 3, chieu: 3 }
+  note: Khung giờ 16:30–18:00 săn hoàng hôn rất đông ở đoạn mỏm đá tượng rồng.
+indoor_outdoor: outdoor
+physical_level: 4
+suitable_for:
+  - cap_doi
+  - nhom_ban
+  - mot_minh
+  - khach_nuoc_ngoai
+not_suitable_for:
+  - nguoi_lon_tuoi
+  - tre_nho
+interests:
+  - chup_anh
+  - thien_nhien
+  - phieu_luu
+rain_ok: false
+popularity: 5
+parking_info: Bãi đỗ xe ngay sát cổng chính; lưu ý tránh bị chèo kéo gửi xe xa cổng.
+notes: Bậc đá dốc và rất trơn khi trời mưa. Tránh leo lúc trưa nắng gắt (11:30–14:30) mùa hè.
+tips:
+  - Mang giày thể thao bám tốt và ít nhất 1 chai nước uống.
+  - Đẹp nhất là sáng sớm (06:00–08:00) hoặc chiều muộn ngắm hoàng hôn (16:30–17:45).
+
+osm_id: node/9942272682
+wikidata_id: Q65172044
+
+sources:
+  osm:
+    url: https://www.openstreetmap.org/node/9942272682
+    type: osm
+    title: Mua Caves (OpenStreetMap)
+    accessed_at: 2026-12-05
+  wiki:
+    url: https://vi.wikipedia.org/wiki/Hang_M%C3%BAa
+    type: wiki
+    title: Hang Múa – Wikipedia tiếng Việt
+    accessed_at: 2026-12-05
+  vietsense:
+    url: https://vietsensetravel.com
+    type: blog
+    title: Cập nhật giá vé Hang Múa 2025–2026 (150.000 đ)
+    accessed_at: 2026-12-05
+  jungleboss:
+    url: https://junglebosstours.com
+    type: blog
+    title: Thông tin giờ mở cửa 06:00–19:00 và gửi xe Hang Múa
+    accessed_at: 2026-12-05
+  derived_review:
+    type: derived
+    title: Tổng hợp đánh giá về độ dốc (~500 bậc), rain_ok=false và giờ ngắm hoàng hôn
+    accessed_at: 2026-12-05
+
+field_sources:
+  coordinates: [osm, wiki]
+  address: [osm]
+  ticket: [vietsense]
+  open_hours: [jungleboss]
+  extra_costs: [jungleboss]
+  avg_visit_min: [derived_review]
+  physical_level: [derived_review]
+  crowd_pattern: [derived_review]
+  rain_ok: [derived_review]
+
+meta:
+  collected_at: 2026-12-05
+  last_verified: null
+  confidence: medium
+  needs_review: true
+  derived_fields:
+    - avg_visit_min
+    - visit_min_range
+    - best_time_of_day
+    - best_months
+    - crowd_pattern
+    - physical_level
+    - suitable_for
+    - not_suitable_for
+    - rain_ok
+    - popularity
+    - interests
+  review_notes: Giá vé 150.000 đ mới chỉ từ nguồn đại lý du lịch (trước đây 100.000 đ); cần xác minh lại bằng ảnh bảng giá thực tế hoặc fanpage chính thức.
+  status: active

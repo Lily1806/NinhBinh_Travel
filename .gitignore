@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Env & secrets
+.env
+.env.local
+
+# Large raw / generated binary artifacts (reproducible via scripts)
+data/raw/osm/*.osm.pbf
+data/final/routing_graph*.pkl
+data/final/routing_graph*.gpkg
+*.osrm*
+
+# Web
+web/node_modules/
+web/.next/
+
+# OS
+.DS_Store

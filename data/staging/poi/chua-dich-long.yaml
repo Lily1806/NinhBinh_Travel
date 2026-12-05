@@ -1,0 +1,126 @@
+id: chua-dich-long
+name_vi: Chùa – Động Địch Lộng
+name_en: Dich Long Pagoda and Cave
+aliases:
+  - Chùa Địch Lộng
+  - Động Địch Lộng
+  - Nam Thiên Đệ Tam Động
+region: ninh_binh_cu
+zone_id: bai_dinh_gia_vien
+category: tam_linh
+tags:
+  - chua
+  - hang_dong
+  - tam_linh
+  - kien_truc_co
+  - hoang_so
+description_vi: >-
+  Di tích lịch sử – thắng cảnh được mệnh danh là "Nam Thiên Đệ Tam Động", nổi bật với ngôi đình đá
+  16 cột nguyên khối ở chân núi và hệ thống chùa cổ nằm trong hang động tự nhiên có nhũ đá đẹp mắt,
+  không gian yên tĩnh và ít khách du lịch đại trà.
+
+lat: 20.369167
+lon: 105.911944
+address: Xã Gia Trấn (xã Gia Thanh cũ), Tỉnh Ninh Bình
+ward_new: Xã Gia Trấn
+commune_old: Xã Gia Thanh
+district_old: Huyện Gia Viễn
+
+open_hours:
+  default:
+    - ["06:30", "17:30"]
+  note: Di tích mở tự do ban ngày; không nên leo hang động sau khi trời tối.
+
+ticket:
+  adult: 0
+  child: 0
+  senior: 0
+  child_policy: Miễn phí hoàn toàn vé vào cổng.
+  included_in_options: false
+
+extra_costs: []
+options: []
+
+avg_visit_min: 60
+visit_min_range: [45, 75]
+best_time_of_day:
+  - sang
+  - chieu
+best_months: [1, 2, 3, 4, 10, 11, 12]
+crowd_pattern:
+  weekday: { sang: 1, trua: 1, chieu: 1 }
+  weekend: { sang: 1, trua: 1, chieu: 1 }
+  holiday: { sang: 2, trua: 2, chieu: 2 }
+  note: Đông chủ yếu vào dịp lễ hội chùa Địch Lộng (mùng 6–7 tháng 3 âm lịch); ngày thường rất thanh tĩnh.
+indoor_outdoor: mixed
+physical_level: 3
+suitable_for:
+  - cap_doi
+  - nhom_ban
+  - mot_minh
+  - gia_dinh
+  - khach_nuoc_ngoai
+not_suitable_for: []
+interests:
+  - tam_linh
+  - lich_su
+  - thien_nhien
+rain_ok: true
+popularity: 3
+parking_info: Có chỗ để xe tại sân chân núi trước đình đá.
+dress_code: Trang phục lịch sự khi vào đình, chùa.
+notes: Cần leo khoảng ~105 bậc đá để lên cửa hang chùa Địch Lộng; bên trong động mát và tránh được mưa nắng. Nằm trên trục đường gần Đầm Vân Long (~7 km), rất hợp ghép chung.
+tips:
+  - Ghép cùng Đầm Vân Long và Chùa Bái Đính tạo thành tuyến Gia Viễn 1 ngày ít trùng lặp.
+
+wikidata_id: Q10748618
+
+sources:
+  wiki:
+    url: https://vi.wikipedia.org/wiki/Ch%C3%B9a_%C4%90%E1%BB%8Bch_L%E1%BB%99ng
+    type: wiki
+    title: Chùa Địch Lộng – Wikipedia tiếng Việt (tọa độ & lịch sử)
+    accessed_at: 2026-12-05
+  dulichnb:
+    url: https://dulichninhbinh.com.vn
+    type: government
+    title: Sở Du lịch Ninh Bình – Di tích Chùa và Động Địch Lộng
+    accessed_at: 2026-12-05
+  gody:
+    url: https://gody.vn
+    type: blog
+    title: Thông tin tham quan miễn phí Chùa Địch Lộng
+    accessed_at: 2026-12-05
+  derived_review:
+    type: derived
+    title: Ước lượng thời lượng (~1h), độ dốc bậc đá (level 3) và mức độ yên tĩnh
+    accessed_at: 2026-12-05
+
+field_sources:
+  coordinates: [wiki]
+  address: [dulichnb]
+  ticket: [gody]
+  open_hours: [derived_review]
+  avg_visit_min: [derived_review]
+  physical_level: [derived_review]
+  crowd_pattern: [derived_review]
+  rain_ok: [derived_review]
+
+meta:
+  collected_at: 2026-12-05
+  last_verified: null
+  confidence: medium
+  needs_review: true
+  derived_fields:
+    - open_hours
+    - avg_visit_min
+    - visit_min_range
+    - best_time_of_day
+    - crowd_pattern
+    - physical_level
+    - suitable_for
+    - rain_ok
+    - popularity
+    - interests
+  review_notes: Tọa độ lấy từ Wikipedia (chưa có node riêng trên OSM); cần kiểm tra chính xác vị trí cổng chùa trên bản đồ và giờ đóng cửa điện chính.
+  status: active

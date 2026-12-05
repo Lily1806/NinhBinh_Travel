@@ -1,0 +1,35 @@
+[project]
+name = "ninhbinh-trip"
+version = "0.1.0"
+description = "AI cá nhân hoá hành trình du lịch Ninh Bình (DATN)"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.1",
+    "httpx>=0.29.0",
+    "lunardate>=0.3.1",
+    "networkx>=3.7",
+    "ortools>=9.15.6755",
+    "osmium>=4.3.2",
+    "osmnx>=2.2.0",
+    "psycopg[binary]>=3.3.9",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "pyyaml>=6.0.4",
+    "rapidfuzz>=3.14.7",
+    "shapely>=2.2.0",
+    "sqlalchemy>=2.1.10",
+    "uvicorn>=0.55.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"

@@ -1,0 +1,170 @@
+id: pho-co-hoa-lu
+name_vi: Phố cổ Hoa Lư (Hồ Kỳ Lân)
+name_en: Hoa Lu Old Town
+aliases:
+  - Phố cổ Hoa Lư
+  - Hồ Kỳ Lân
+  - Chùa Bạc Ninh Bình
+region: ninh_binh_cu
+zone_id: tp_ninh_binh
+category: giai_tri
+tags:
+  - dem
+  - chup_anh
+  - am_thuc
+  - lang_nghe
+  - thuyen
+  - mien_phi
+description_vi: >-
+  Không gian văn hoá, ẩm thực và vui chơi về đêm nổi bật ngay trung tâm thành phố Ninh Bình cũ,
+  tái hiện kiến trúc Đại Việt thế kỷ X bên hồ Kỳ Lân và tháp Tứ Ân. Rất phù hợp để dạo chơi, ăn vặt,
+  xem biểu diễn nghệ thuật dân gian và chụp ảnh đèn lồng buổi tối.
+
+lat: 20.263853
+lon: 105.966761
+address: Khu vực Hồ Kỳ Lân – Đường Trần Hưng Đạo, Phường Hoa Lư, Tỉnh Ninh Bình
+ward_new: Phường Hoa Lư
+commune_old: Phường Tân Thành
+district_old: Thành phố Ninh Bình
+
+open_hours:
+  default:
+    - ["07:00", "23:00"]
+  note: Gian hàng làng nghề hoạt động nhộn nhịp từ 14:00–23:00; biểu diễn nghệ thuật và lên đèn đẹp nhất từ 19:00–22:30.
+
+ticket:
+  adult: 0
+  child: 0
+  senior: 0
+  child_policy: Miễn phí hoàn toàn vé vào cổng dạo chơi và chụp ảnh.
+  included_in_options: false
+
+extra_costs:
+  - item: thuyen_ho_ky_lan
+    label_vi: Đi thuyền ngắm cảnh & thả hoa đăng hồ Kỳ Lân (tuỳ chọn)
+    unit: per_adult
+    price_min: 100000
+    price_max: 150000
+    mandatory: false
+    note: Thuyền tiêu chuẩn 100.000 đ/người lớn (80.000 đ trẻ 1–1,3m); thuyền VIP 150.000 đ/người lớn.
+
+options:
+  - id: dao-pho-dem
+    name_vi: Dạo phố cổ, ngắm đèn lồng, thưởng thức ẩm thực & biểu diễn nghệ thuật (miễn phí vé cổng)
+    duration_min: 90
+    duration_range: [60, 120]
+    physical_level: 1
+    rain_ok: false
+    is_default: true
+    cost_items: []
+    highlights:
+      - Chụp ảnh đèn lồng, tháp Tứ Ân giữa hồ Kỳ Lân
+      - Gian hàng thủ công mỹ nghệ, ẩm thực đường phố và hát chèo/acoustic cuối tuần
+
+  - id: thuyen-ho-ky-lan
+    name_vi: Dạo phố cổ + Đi thuyền thả hoa đăng hồ Kỳ Lân
+    duration_min: 120
+    duration_range: [90, 150]
+    physical_level: 1
+    rain_ok: false
+    is_default: false
+    cost_items:
+      - item: thuyen_ho_ky_lan
+        label_vi: Vé thuyền tiêu chuẩn hồ Kỳ Lân
+        unit: per_adult
+        price_min: 100000
+        price_max: 100000
+        mandatory: true
+    highlights:
+      - Ngồi thuyền ngắm toàn cảnh tháp Tứ Ân rực sáng trên mặt hồ
+
+avg_visit_min: 90
+visit_min_range: [60, 120]
+best_time_of_day:
+  - hoang_hon
+  - toi
+best_months: [1, 2, 3, 4, 5, 9, 10, 11, 12]
+crowd_pattern:
+  weekday: { sang: 1, trua: 1, chieu: 2 }
+  weekend: { sang: 1, trua: 1, chieu: 3 }
+  holiday: { sang: 2, trua: 2, chieu: 3 }
+  note: Đẹp và đông nhất vào buổi tối (19:00–22:00), đặc biệt tối thứ Sáu và thứ Bảy.
+indoor_outdoor: outdoor
+physical_level: 1
+suitable_for:
+  - gia_dinh
+  - tre_nho
+  - nguoi_lon_tuoi
+  - cap_doi
+  - nhom_ban
+  - mot_minh
+  - khach_nuoc_ngoai
+not_suitable_for: []
+interests:
+  - giai_tri_dem
+  - am_thuc
+  - chup_anh
+  - van_hoa
+rain_ok: false
+popularity: 4
+parking_info: Bãi đỗ xe quanh khuôn viên hồ Kỳ Lân và khu khách sạn Hoa Lư.
+notes: Điểm nhấn quan trọng cho khung giờ buổi tối (18:30–21:00) sau bữa tối tại Ninh Bình.
+tips:
+  - Nên đến sau 18:30 khi toàn bộ khu phố và tháp giữa hồ đã bật đèn lung linh.
+
+osm_id: node/7852340985
+
+sources:
+  osm:
+    url: https://www.openstreetmap.org/node/7852340985
+    type: osm
+    title: Chùa Bạc / Hồ Kỳ Lân – khu vực Phố cổ Hoa Lư (OpenStreetMap)
+    accessed_at: 2026-12-05
+  dulichnb:
+    url: https://dulichninhbinh.com.vn
+    type: government
+    title: Sở Du lịch Ninh Bình – Giới thiệu Phố cổ Hoa Lư
+    accessed_at: 2026-12-05
+  thungnham:
+    url: https://thungnham.com
+    type: blog
+    title: Giá vé thuyền hồ Kỳ Lân & SUP tại Phố cổ Hoa Lư
+    accessed_at: 2026-12-05
+  luhanhvn:
+    url: https://luhanhvietnam.com.vn
+    type: blog
+    title: Giờ mở cửa 07:00–23:00 và miễn phí vé vào cổng Phố cổ Hoa Lư
+    accessed_at: 2026-12-05
+  derived_review:
+    type: derived
+    title: Tổng hợp thời lượng dạo chơi buổi tối (~1,5h) và khung giờ đẹp nhất
+    accessed_at: 2026-12-05
+
+field_sources:
+  coordinates: [osm]
+  address: [osm]
+  ticket: [dulichnb, luhanhvn]
+  extra_costs: [thungnham]
+  open_hours: [luhanhvn]
+  avg_visit_min: [derived_review]
+  physical_level: [derived_review]
+  crowd_pattern: [derived_review]
+  rain_ok: [derived_review]
+
+meta:
+  collected_at: 2026-12-05
+  last_verified: null
+  confidence: high
+  needs_review: true
+  derived_fields:
+    - avg_visit_min
+    - visit_min_range
+    - best_time_of_day
+    - crowd_pattern
+    - physical_level
+    - suitable_for
+    - rain_ok
+    - popularity
+    - interests
+  review_notes: Kiểm tra lại giờ diễn văn nghệ cuối tuần và giá thuyền hồ Kỳ Lân mới nhất.
+  status: active

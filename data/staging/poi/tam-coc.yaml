@@ -1,0 +1,174 @@
+id: tam-coc
+name_vi: Khu du lịch Tam Cốc – Bích Động (Tuyến thuyền Tam Cốc)
+name_en: Tam Coc Boat Tour
+aliases:
+  - Tam Cốc
+  - Bến thuyền Tam Cốc
+  - Sông Ngô Đồng
+region: ninh_binh_cu
+zone_id: tam_coc_bich_dong
+category: thien_nhien
+tags:
+  - thuyen
+  - hang_dong
+  - lua_chin
+  - chup_anh
+  - di_san_unesco
+description_vi: >-
+  Tuyến thuyền nan xuôi dòng sông Ngô Đồng xuyên qua ba hang tự nhiên (Hang Cả, Hang Hai, Hang Ba)
+  giữa hai bờ cánh đồng lúa và vách núi đá vôi. Đẹp nhất vào mùa lúa chín cuối tháng 5 – đầu tháng 6.
+
+lat: 20.216343
+lon: 105.937457
+address: Bến thuyền Đình Các, Thôn Văn Lâm, Phường Nam Hoa Lư, Tỉnh Ninh Bình
+ward_new: Phường Nam Hoa Lư
+commune_old: Xã Ninh Hải
+district_old: Huyện Hoa Lư
+
+open_hours:
+  default:
+    - ["07:00", "17:00"]
+  last_entry: "15:30"
+  note: Nên xuống thuyền trước 15:30 để kịp hành trình khứ hồi 1,5–2 tiếng trước khi trời tối.
+
+ticket:
+  adult: 250000
+  child: 120000
+  senior: null
+  child_policy: Trẻ dưới 1,0m miễn phí; 1,0m–1,3m vé 120.000 đ (gói tiêu chuẩn) hoặc 190.000 đ (kèm xe điện).
+  included_in_options: true
+  note: Giá 2025–2026 là vé trọn gói (đã bao gồm vé thắng cảnh và thuyền đò). Mỗi thuyền tối đa 4 khách Việt Nam hoặc 2 khách quốc tế.
+
+extra_costs:
+  - item: tip_thuyen
+    label_vi: Tiền bồi dưỡng người chèo thuyền (tuỳ chọn, không bắt buộc)
+    unit: per_boat
+    capacity: 4
+    price_min: 0
+    price_max: 50000
+    mandatory: false
+    note: Không bắt buộc theo quy định, nhưng thường phát sinh trong thực tế.
+
+options:
+  - id: tieu-chuan
+    name_vi: Gói tiêu chuẩn – Thuyền Tam Cốc khứ hồi 3 hang (không xe điện)
+    duration_min: 110
+    duration_range: [90, 120]
+    physical_level: 1
+    rain_ok: true
+    is_default: true
+    cost_items:
+      - item: ve_tam_coc
+        label_vi: Vé thắng cảnh + đò Tam Cốc tiêu chuẩn
+        unit: per_adult
+        price_min: 250000
+        price_max: 250000
+        mandatory: true
+    highlights:
+      - Hang Cả, Hang Hai, Hang Ba
+      - Cánh đồng lúa hai bên sông Ngô Đồng
+
+  - id: kem-xe-dien
+    name_vi: Gói trọn gói kèm xe điện (Tam Cốc – Đền Thái Vi – Động Tiên – Chùa Bích Động)
+    duration_min: 180
+    duration_range: [150, 210]
+    physical_level: 2
+    rain_ok: true
+    is_default: false
+    cost_items:
+      - item: ve_tam_coc_combo
+        label_vi: Vé trọn gói Tam Cốc + xe điện trung chuyển
+        unit: per_adult
+        price_min: 350000
+        price_max: 350000
+        mandatory: true
+    highlights:
+      - Tuyến thuyền 3 hang Tam Cốc
+      - Xe điện trung chuyển Đền Thái Vi, Chùa Bích Động
+
+avg_visit_min: 110
+visit_min_range: [90, 130]
+best_time_of_day:
+  - sang
+  - chieu
+best_months: [4, 5, 6, 9, 10]
+crowd_pattern:
+  weekday: { sang: 2, trua: 2, chieu: 2 }
+  weekend: { sang: 3, trua: 3, chieu: 2 }
+  holiday: { sang: 3, trua: 3, chieu: 3 }
+  note: Rất đông vào cuối tháng 5 – đầu tháng 6 (Tuần Du lịch Sắc vàng Tam Cốc – Tràng An).
+indoor_outdoor: outdoor
+physical_level: 1
+suitable_for:
+  - gia_dinh
+  - tre_nho
+  - nguoi_lon_tuoi
+  - cap_doi
+  - nhom_ban
+  - mot_minh
+  - khach_nuoc_ngoai
+not_suitable_for: []
+interests:
+  - thien_nhien
+  - chup_anh
+rain_ok: true
+popularity: 5
+parking_info: Bãi đỗ xe gần bến thuyền Đình Các (khu trung tâm Tam Cốc).
+notes: Thời gian ngắn hơn Tràng An (~1,5–2h), rất hợp ghép cùng Hang Múa hoặc Chùa Bích Động trong cùng một ngày.
+tips:
+  - Đi sáng 07:30–09:00 hoặc sau 15:00 để tránh nắng gắt vì đò không có mái che.
+  - Nếu đi cùng Tràng An trong chuyến 1 ngày thì nên chọn 1 trong 2 tuyến thuyền để đỡ lặp trải nghiệm.
+
+osm_id: node/4567308091
+
+sources:
+  osm:
+    url: https://www.openstreetmap.org/node/4567308091
+    type: osm
+    title: Tam Cốc – Bích Động (OpenStreetMap)
+    accessed_at: 2026-12-05
+  visitnb:
+    url: https://visitninhbinh.com.vn
+    type: government
+    title: Cổng thông tin du lịch Ninh Bình – bảng giá Tam Cốc 2025–2026
+    accessed_at: 2026-12-05
+  dulichnb:
+    url: https://dulichninhbinh.com.vn
+    type: government
+    title: Sở Du lịch Ninh Bình – thông tin tuyến Tam Cốc
+    accessed_at: 2026-12-05
+  derived_review:
+    type: derived
+    title: Tổng hợp thời lượng, mùa lúa chín và độ vận động từ nhiều hướng dẫn du lịch
+    accessed_at: 2026-12-05
+    note: Suy luận avg_visit_min=110, physical_level=1, best_months mùa lúa vụ chiêm (tháng 5–6).
+
+field_sources:
+  coordinates: [osm]
+  address: [osm]
+  ticket: [visitnb, dulichnb]
+  open_hours: [visitnb]
+  options: [visitnb, dulichnb]
+  avg_visit_min: [derived_review]
+  physical_level: [derived_review]
+  crowd_pattern: [derived_review]
+  rain_ok: [derived_review]
+
+meta:
+  collected_at: 2026-12-05
+  last_verified: null
+  confidence: high
+  needs_review: true
+  derived_fields:
+    - avg_visit_min
+    - visit_min_range
+    - best_time_of_day
+    - best_months
+    - crowd_pattern
+    - physical_level
+    - suitable_for
+    - rain_ok
+    - popularity
+    - interests
+  review_notes: Xác nhận giá vé trọn gói 250.000 đ (chuẩn) / 350.000 đ (kèm xe điện) và giờ xuống thuyền cuối.
+  status: active

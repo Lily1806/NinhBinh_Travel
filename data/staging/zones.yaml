@@ -1,0 +1,57 @@
+# Các vùng địa lý và tâm vùng lưu trú của Ninh Bình cũ
+items:
+  - id: tam_coc_bich_dong
+    name_vi: Tam Cốc – Bích Động – Hang Múa – Thung Nham
+    lat: 20.2158
+    lon: 105.9369
+    radius_km: 5.5
+    is_lodging_hub: true
+    note: Tập trung nhiều homestay, bungalow view lúa/núi và phố Tây Tam Cốc.
+
+  - id: trang_an_hoa_lu
+    name_vi: Tràng An – Cố đô Hoa Lư – Tuyệt Tình Cốc
+    lat: 20.2565
+    lon: 105.9150
+    radius_km: 6.0
+    is_lodging_hub: true
+    note: Khu di sản lõi, gần bến thuyền Tràng An và Cố đô Hoa Lư.
+
+  - id: tp_ninh_binh
+    name_vi: Trung tâm Hoa Lư (TP Ninh Bình cũ) – Phố cổ Hoa Lư
+    lat: 20.2506
+    lon: 105.9745
+    radius_km: 4.5
+    is_lodging_hub: true
+    note: Gần ga Ninh Bình, bến xe, Phố cổ Hoa Lư, nhiều khách sạn và quán ăn tối.
+
+  - id: bai_dinh_gia_vien
+    name_vi: Chùa Bái Đính – Đầm Vân Long – Gia Viễn
+    lat: 20.3250
+    lon: 105.8750
+    radius_km: 10.0
+    is_lodging_hub: true
+    note: Khu tâm linh Bái Đính, đầm Vân Long, chùa Địch Lộng và resort khoáng nóng Kênh Gà.
+
+  - id: nho_quan_cuc_phuong
+    name_vi: Vườn quốc gia Cúc Phương – Hồ Đồng Chương – Động Thiên Hà
+    lat: 20.2850
+    lon: 105.7150
+    radius_km: 15.0
+    is_lodging_hub: true
+    note: Khu sinh thái rừng, thích hợp đi trọn 1 ngày hoặc nghỉ dưỡng trong/gần rừng.
+
+  - id: tam_diep_yen_mo
+    name_vi: Tam Điệp – Yên Mô
+    lat: 20.1550
+    lon: 105.9250
+    radius_km: 10.0
+    is_lodging_hub: false
+    note: Hồ Yên Thắng, đền Quang Trung, cửa ngõ phía Nam.
+
+  - id: kim_son
+    name_vi: Kim Sơn – Nhà thờ đá Phát Diệm
+    lat: 20.0890
+    lon: 106.0820
+    radius_km: 12.0
+    is_lodging_hub: false
+    note: Cách trung tâm ~28-35 km về phía Đông Nam, nổi bật với Nhà thờ đá Phát Diệm và làng chiếu cói.

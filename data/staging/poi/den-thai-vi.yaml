@@ -1,0 +1,129 @@
+id: den-thai-vi
+name_vi: Đền Thái Vi
+name_en: Thai Vi Temple
+aliases:
+  - Đền thờ vua Trần (Thái Vi)
+region: ninh_binh_cu
+zone_id: tam_coc_bich_dong
+category: lich_su
+tags:
+  - lich_su
+  - tam_linh
+  - kien_truc_co
+  - xe_dap
+description_vi: >-
+  Ngôi đền cổ thờ các vị vua triều Trần (Trần Thái Tông, Trần Thánh Tông, Trần Nhân Tông, Trần Anh Tông)
+  xây dựng bằng cột đá chạm khắc tinh xảo tại vùng căn cứ Hành cung Vũ Lâm xưa. Nằm yên bình giữa cánh đồng
+  và núi đá vôi, cách bến thuyền Tam Cốc chỉ khoảng 1,5 km.
+
+lat: 20.224231
+lon: 105.929923
+address: Thôn Văn Lâm / Đam Khê, Phường Nam Hoa Lư, Tỉnh Ninh Bình
+ward_new: Phường Nam Hoa Lư
+commune_old: Xã Ninh Hải
+district_old: Huyện Hoa Lư
+
+open_hours:
+  default:
+    - ["07:00", "17:00"]
+  note: Mở cửa các ngày trong tuần.
+
+ticket:
+  adult: 0
+  child: 0
+  senior: 0
+  child_policy: Miễn phí vé vào đền khi tự túc đi đường bộ/xe đạp; nếu đi theo gói tuyến Tam Cốc có xe điện sẽ nằm trong vé combo 350.000 đ.
+  included_in_options: false
+
+extra_costs: []
+options: []
+
+avg_visit_min: 45
+visit_min_range: [30, 60]
+best_time_of_day:
+  - sang
+  - chieu
+best_months: [1, 2, 3, 4, 5, 10, 11, 12]
+crowd_pattern:
+  weekday: { sang: 1, trua: 1, chieu: 1 }
+  weekend: { sang: 2, trua: 1, chieu: 1 }
+  holiday: { sang: 2, trua: 2, chieu: 2 }
+  note: Đông vào dịp Lễ hội Đền Thái Vi (14–17 tháng 3 âm lịch); ngày thường rất thanh vắng.
+indoor_outdoor: mixed
+physical_level: 1
+suitable_for:
+  - gia_dinh
+  - tre_nho
+  - nguoi_lon_tuoi
+  - cap_doi
+  - nhom_ban
+  - mot_minh
+  - khach_nuoc_ngoai
+not_suitable_for: []
+interests:
+  - lich_su
+  - tam_linh
+  - van_hoa
+rain_ok: true
+popularity: 3
+parking_info: Có chỗ để xe đạp/xe máy trước khu đền; cách bến thuyền Tam Cốc ~1,5 km.
+dress_code: Trang phục lịch sự, kín đáo.
+notes: Địa hình hoàn toàn bằng phẳng, có mái che ở chính điện nên rất thân thiện với người lớn tuổi và trời mưa nhẹ.
+tips:
+  - Rất đẹp khi đạp xe từ homestay khu Tam Cốc sang Đền Thái Vi rồi tiếp tới Chùa Bích Động.
+
+osm_id: way/772057039
+
+sources:
+  osm:
+    url: https://www.openstreetmap.org/way/772057039
+    type: osm
+    title: Thai Vi Temple (OpenStreetMap)
+    accessed_at: 2026-12-05
+  vietnamtourism_gov:
+    url: https://vietnamtourism.gov.vn
+    type: government
+    title: Cục Du lịch Quốc gia Việt Nam – Di tích Đền Thái Vi
+    accessed_at: 2026-12-05
+  travel_vn:
+    url: https://travel.com.vn
+    type: blog
+    title: Thông tin không thu vé riêng Đền Thái Vi và cách di chuyển từ Tam Cốc
+    accessed_at: 2026-12-05
+  justfly:
+    url: https://justfly.vn
+    type: blog
+    title: Giờ mở cửa 07:00–17:00 Đền Thái Vi
+    accessed_at: 2026-12-05
+  derived_review:
+    type: derived
+    title: Ước lượng thời lượng (30–60p) và địa hình phẳng (level 1)
+    accessed_at: 2026-12-05
+
+field_sources:
+  coordinates: [osm]
+  address: [osm, vietnamtourism_gov]
+  ticket: [travel_vn]
+  open_hours: [justfly]
+  avg_visit_min: [derived_review]
+  physical_level: [derived_review]
+  crowd_pattern: [derived_review]
+  rain_ok: [derived_review]
+
+meta:
+  collected_at: 2026-12-05
+  last_verified: null
+  confidence: high
+  needs_review: true
+  derived_fields:
+    - avg_visit_min
+    - visit_min_range
+    - best_time_of_day
+    - crowd_pattern
+    - physical_level
+    - suitable_for
+    - rain_ok
+    - popularity
+    - interests
+  review_notes: Xác nhận hiện tại lối đường bộ vào đền Thái Vi vẫn hoàn toàn không thu vé kiểm soát.
+  status: active

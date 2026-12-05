@@ -1,0 +1,206 @@
+id: trang-an
+name_vi: Khu du lịch sinh thái Tràng An
+name_en: Trang An Scenic Landscape Complex
+aliases:
+  - Quần thể danh thắng Tràng An
+  - Bến thuyền Tràng An
+region: ninh_binh_cu
+zone_id: trang_an_hoa_lu
+category: thien_nhien
+tags:
+  - di_san_unesco
+  - thuyen
+  - hang_dong
+  - tam_linh
+  - chup_anh
+description_vi: >-
+  Di sản Văn hoá và Thiên nhiên Thế giới UNESCO nổi bật với hệ thống núi đá vôi karst,
+  hang động xuyên thuỷ và các đền phủ cổ kính. Du khách tham quan bằng thuyền nan chèo tay
+  theo một trong ba tuyến cố định xuất phát từ bến thuyền Tràng An.
+
+lat: 20.252759
+lon: 105.918079
+address: Đường Tràng An, Phường Hoa Lư, Tỉnh Ninh Bình
+ward_new: Phường Hoa Lư
+commune_old: Xã Ninh Xuân
+district_old: Huyện Hoa Lư
+
+open_hours:
+  default:
+    - ["07:00", "17:00"]
+  last_entry: "16:00"
+  note: Ngừng bán vé/nhận thuyền khoảng 16:00 để đò kịp quay về bến trước khi trời tối; mùa đông nên đi sớm hơn.
+
+ticket:
+  adult: 300000
+  child: 150000
+  senior: 150000
+  child_policy: Trẻ cao dưới 1,0m miễn phí; 1,0m–1,3m tính vé trẻ em; người trên 60 tuổi mang CCCD hưởng giá ưu đãi.
+  included_in_options: true
+  note: Vé đã bao gồm thuyền đò chèo tay (ghép 4–5 khách/thuyền) và vé tham quan các đền, hang trong tuyến.
+
+extra_costs:
+  - item: gui_xe_may
+    label_vi: Gửi xe máy tại bãi
+    unit: per_vehicle
+    capacity: 2
+    price_min: 10000
+    price_max: 15000
+    mandatory: false
+    note: Giá tham khảo bãi gửi xe khu vực bến thuyền, cần xác minh thực địa.
+  - item: hdv_rieng
+    label_vi: Thuê hướng dẫn viên đi cùng thuyền (tuỳ chọn)
+    unit: per_group
+    price_min: 300000
+    price_max: 300000
+    mandatory: false
+
+options:
+  - id: tuyen-1
+    name_vi: Tuyến 1 – Xuyên 9 hang động & tâm linh (Đền Trình – Phủ Khống – Hành cung Vũ Lâm)
+    duration_min: 210
+    duration_range: [180, 220]
+    physical_level: 2
+    rain_ok: true
+    is_default: false
+    cost_items:
+      - item: ve_trang_an
+        label_vi: Vé tham quan + thuyền Tràng An (Tuyến 1)
+        unit: per_adult
+        price_min: 300000
+        price_max: 300000
+        mandatory: true
+    highlights:
+      - 9 hang xuyên thuỷ (Hang Tối, Hang Sáng, Hang Nấu Rượu...)
+      - Đền Trình, Phủ Khống, Hành cung Vũ Lâm
+    note: Nhiều hang nhất, thời lượng dài nhất trong 3 tuyến.
+
+  - id: tuyen-2
+    name_vi: Tuyến 2 – Cân bằng thiên nhiên & đền phủ (Hang Lấm – Đền Thánh Cao Sơn – Đền Suối Tiên – Hành cung Vũ Lâm)
+    duration_min: 180
+    duration_range: [150, 200]
+    physical_level: 2
+    rain_ok: true
+    is_default: true
+    cost_items:
+      - item: ve_trang_an
+        label_vi: Vé tham quan + thuyền Tràng An (Tuyến 2)
+        unit: per_adult
+        price_min: 300000
+        price_max: 300000
+        mandatory: true
+    highlights:
+      - 4 hang xuyên thuỷ ngắn và thoáng
+      - Đền Thánh Cao Sơn, Đền Suối Tiên, Hành cung Vũ Lâm
+    note: Tuyến phổ biến nhất cho khách đi lần đầu.
+
+  - id: tuyen-3
+    name_vi: Tuyến 3 – Hang Đột dài 1 km & thung lũng nguyên sinh
+    duration_min: 195
+    duration_range: [180, 210]
+    physical_level: 2
+    rain_ok: true
+    is_default: false
+    cost_items:
+      - item: ve_trang_an
+        label_vi: Vé tham quan + thuyền Tràng An (Tuyến 3)
+        unit: per_adult
+        price_min: 300000
+        price_max: 300000
+        mandatory: true
+    highlights:
+      - Hang Đột dài và kỳ vĩ
+      - Đền Trình, Hành cung Vũ Lâm
+    note: Có thể tạm điều chỉnh khi mực nước dâng cao.
+
+avg_visit_min: 195
+visit_min_range: [165, 225]
+best_time_of_day:
+  - sang_som
+  - sang
+  - chieu
+best_months: [1, 2, 3, 4, 5, 10, 11, 12]
+crowd_pattern:
+  weekday: { sang: 2, trua: 2, chieu: 1 }
+  weekend: { sang: 3, trua: 3, chieu: 2 }
+  holiday: { sang: 3, trua: 3, chieu: 3 }
+  note: Rất đông vào dịp lễ, Tết và sáng cuối tuần (chờ xếp thuyền 30–60 phút).
+indoor_outdoor: outdoor
+physical_level: 2
+suitable_for:
+  - gia_dinh
+  - tre_nho
+  - nguoi_lon_tuoi
+  - cap_doi
+  - nhom_ban
+  - mot_minh
+  - khach_nuoc_ngoai
+not_suitable_for: []
+interests:
+  - thien_nhien
+  - chup_anh
+  - tam_linh
+  - lich_su
+rain_ok: true
+popularity: 5
+parking_info: Bãi đỗ ô tô và xe máy rộng ngay đối diện bến thuyền Tràng An.
+dress_code: Trang phục lịch sự khi vào các điểm đền phủ trên tuyến.
+notes: Thuyền không có mái che; nên mang mũ/ô nắng hoặc áo mưa nhẹ. Trẻ nhỏ phải mặc áo phao bắt buộc.
+tips:
+  - Nên có mặt lúc 07:30–08:30 vào cuối tuần để tránh xếp hàng lâu.
+  - Chuẩn bị nước uống cá nhân và mũ che nắng cho hành trình ~3 tiếng trên sông.
+
+osm_id: way/474685617
+wikidata_id: Q10810559
+
+sources:
+  osm:
+    url: https://www.openstreetmap.org/way/474685617
+    type: osm
+    title: Khu Du lịch sinh Thái Tràng An (OpenStreetMap)
+    accessed_at: 2026-12-05
+  official:
+    url: https://disantrangan.vn
+    type: official
+    title: Cổng thông tin chính thức Quần thể danh thắng Tràng An
+    accessed_at: 2026-12-05
+    note: Đối chiếu giá vé 2025–2026 (300.000 đ người lớn, 150.000 đ trẻ em 1–1,3m & người cao tuổi) và 3 tuyến thuyền.
+  visitnb:
+    url: https://visitninhbinh.com.vn
+    type: government
+    title: Cổng thông tin du lịch tỉnh Ninh Bình
+    accessed_at: 2026-12-05
+  derived_review:
+    type: derived
+    title: Tổng hợp thời lượng, mức đông và độ vận động từ nhiều bài hướng dẫn du lịch Tràng An
+    accessed_at: 2026-12-05
+    note: Ước lượng avg_visit_min (~3h15 gồm xếp thuyền), physical_level=2 (chủ yếu ngồi thuyền + leo bậc ngắn ở đền), crowd_pattern và rain_ok.
+
+field_sources:
+  coordinates: [osm]
+  address: [osm]
+  ticket: [official, visitnb]
+  open_hours: [official, visitnb]
+  options: [official]
+  avg_visit_min: [derived_review]
+  physical_level: [derived_review]
+  crowd_pattern: [derived_review]
+  rain_ok: [derived_review]
+
+meta:
+  collected_at: 2026-12-05
+  last_verified: null
+  confidence: high
+  needs_review: true
+  derived_fields:
+    - avg_visit_min
+    - visit_min_range
+    - best_time_of_day
+    - crowd_pattern
+    - physical_level
+    - suitable_for
+    - rain_ok
+    - popularity
+    - interests
+  review_notes: Xác nhận giá vé 300.000 đ người lớn (điều chỉnh tăng so với mức 250.000 đ cũ) và giờ nhận thuyền cuối 16:00 khi duyệt mẫu.
+  status: active

@@ -1,0 +1,135 @@
+id: nha-tho-da-phat-diem
+name_vi: Nhà thờ đá Phát Diệm (Nhà thờ chính tòa Phát Diệm)
+name_en: Phat Diem Stone Cathedral
+aliases:
+  - Nhà thờ Phát Diệm
+  - Quần thể nhà thờ đá Phát Diệm
+region: ninh_binh_cu
+zone_id: kim_son
+category: lich_su
+tags:
+  - kien_truc
+  - tam_linh
+  - lich_su
+  - chup_anh
+description_vi: >-
+  Quần thể kiến trúc Công giáo xây dựng cuối thế kỷ XIX bằng đá xanh và gỗ lim, kết hợp độc đáo
+  giữa bố cục đình chùa truyền thống Việt Nam với kiến trúc thánh đường phương Tây (Phương Đình,
+  Nhà thờ Lớn, Nhà thờ Trái tim Đức Mẹ bằng đá).
+
+lat: 20.093051
+lon: 106.079435
+address: Khu vực Phát Diệm (Thượng Kiệm / thị trấn Phát Diệm cũ), Tỉnh Ninh Bình
+ward_new: Xã Phát Diệm
+commune_old: Thị trấn Phát Diệm
+district_old: Huyện Kim Sơn
+
+open_hours:
+  default:
+    - ["06:30", "17:30"]
+  note: Cơ sở tôn giáo đang sinh hoạt bình thường; giờ mở có thể thay đổi theo lịch Thánh lễ, nên tránh làm ồn khi đang cử hành lễ.
+
+ticket:
+  adult: 0
+  child: 0
+  senior: 0
+  child_policy: Miễn phí hoàn toàn vé vào cổng.
+  included_in_options: false
+
+extra_costs:
+  - item: gui_xe_phat_diem
+    label_vi: Gửi xe tại khu vực xung quanh nhà thờ (tuỳ chọn)
+    unit: per_vehicle
+    capacity: 2
+    price_min: 5000
+    price_max: 20000
+    mandatory: false
+
+options: []
+
+avg_visit_min: 75
+visit_min_range: [60, 90]
+best_time_of_day:
+  - sang
+  - chieu
+best_months: [1, 2, 3, 4, 10, 11, 12]
+crowd_pattern:
+  weekday: { sang: 1, trua: 1, chieu: 1 }
+  weekend: { sang: 2, trua: 1, chieu: 2 }
+  holiday: { sang: 2, trua: 2, chieu: 3 }
+  note: Dịp lễ Giáng sinh (24–25/12) cực kỳ đông vào buổi tối.
+indoor_outdoor: mixed
+physical_level: 1
+suitable_for:
+  - gia_dinh
+  - tre_nho
+  - nguoi_lon_tuoi
+  - cap_doi
+  - nhom_ban
+  - mot_minh
+  - khach_nuoc_ngoai
+not_suitable_for: []
+interests:
+  - lich_su
+  - van_hoa
+  - tam_linh
+  - chup_anh
+rain_ok: true
+popularity: 4
+parking_info: Có chỗ đỗ xe máy và ô tô phía ngoài khuôn viên.
+dress_code: Trang phục lịch sự, kín đáo (quần/váy qua gối, không áo sát nách), giữ trật tự khi vào nhà thờ.
+notes: Cách trung tâm Ninh Bình ~28–30 km (~40–45 phút ô tô), phù hợp chuyến 2–3 ngày hoặc ghép với ẩm thực gỏi cá nhệch Kim Sơn và làng chiếu cói.
+tips:
+  - Rất hợp làm phương án thay thế khi trời mưa nhẹ vì có các nhà thờ và Phương Đình có mái che.
+
+osm_id: way/161664822
+wikidata_id: Q782099
+
+sources:
+  osm:
+    url: https://www.openstreetmap.org/way/161664822
+    type: osm
+    title: Nhà thờ chính tòa Phát Diệm (OpenStreetMap)
+    accessed_at: 2026-12-05
+  wiki:
+    url: https://vi.wikipedia.org/wiki/Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_Ph%C3%A1t_Di%E1%BB%87m
+    type: wiki
+    title: Nhà thờ chính tòa Phát Diệm – Wikipedia tiếng Việt
+    accessed_at: 2026-12-05
+  vietjet:
+    url: https://www.vietjetair.com
+    type: blog
+    title: Thông tin giá vé miễn phí và giờ mở cửa Nhà thờ đá Phát Diệm
+    accessed_at: 2026-12-05
+  derived_review:
+    type: derived
+    title: Tổng hợp thời lượng tham quan (~1–1,5h), độ vận động phẳng và quy định trang phục
+    accessed_at: 2026-12-05
+
+field_sources:
+  coordinates: [osm, wiki]
+  address: [osm]
+  ticket: [vietjet]
+  open_hours: [vietjet]
+  avg_visit_min: [derived_review]
+  physical_level: [derived_review]
+  crowd_pattern: [derived_review]
+  rain_ok: [derived_review]
+
+meta:
+  collected_at: 2026-12-05
+  last_verified: null
+  confidence: high
+  needs_review: true
+  derived_fields:
+    - avg_visit_min
+    - visit_min_range
+    - best_time_of_day
+    - crowd_pattern
+    - physical_level
+    - suitable_for
+    - rain_ok
+    - popularity
+    - interests
+  review_notes: Xác nhận tên xã mới chính xác sau sáp nhập 07/2025 (Nominatim hiện ghi Thượng Kiệm) và giờ mở cửa nhà thờ Lớn vào buổi trưa.
+  status: active

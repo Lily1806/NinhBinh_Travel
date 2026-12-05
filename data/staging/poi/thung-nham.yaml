@@ -1,0 +1,167 @@
+id: thung-nham
+name_vi: Khu du lịch sinh thái Vườn chim Thung Nham
+name_en: Thung Nham Bird Park
+aliases:
+  - Vườn chim Thung Nham
+  - Thung Nham
+region: ninh_binh_cu
+zone_id: tam_coc_bich_dong
+category: thien_nhien
+tags:
+  - chim
+  - thuyen
+  - hang_dong
+  - sinh_thai
+  - gia_dinh
+  - chup_anh
+description_vi: >-
+  Khu du lịch sinh thái rộng lớn nằm gần Chùa Bích Động, nổi tiếng với vườn chim tự nhiên quy tụ hàng chục
+  loài cò, vạc, diệc bay về tổ mỗi chiều muộn cùng Hang Bụt, Động Vái Giời, cây đa di chuyển và thung lũng hoa.
+
+lat: 20.220482
+lon: 105.889196
+address: Thôn Hải Nham, Phường Nam Hoa Lư, Tỉnh Ninh Bình
+ward_new: Phường Nam Hoa Lư
+commune_old: Xã Ninh Hải
+district_old: Huyện Hoa Lư
+
+open_hours:
+  default:
+    - ["07:00", "22:00"]
+  seasonal:
+    - months: [4, 5, 6, 7, 8, 9, 10]
+      intervals: [["06:30", "22:00"]]
+      note: Mùa hè mở cửa sớm từ 06:30 theo thông báo thungnham.com.
+    - months: [11, 12, 1, 2, 3]
+      intervals: [["07:00", "22:00"]]
+      note: Mùa đông mở cửa từ 07:00.
+  note: Khung ngắm chim về tổ đẹp nhất từ khoảng 16:30–18:00 (tùy mùa).
+
+ticket:
+  adult: 250000
+  child: 150000
+  senior: null
+  child_policy: Trẻ dưới 1,0m miễn phí; 1,0m–1,3m vé 150.000 đ; trên 1,3m tính vé người lớn 250.000 đ.
+  included_in_options: false
+  note: Vé vào cổng 250.000 đ đã bao gồm vé thuyền Vườn chim (ghép 10–12 khách) và thuyền Hang Bụt (ghép 4–5 khách) cùng các điểm hang, vườn hoa.
+
+extra_costs:
+  - item: xe_dien_thung_nham
+    label_vi: Vé xe điện di chuyển nội khu (tối đa 6 lượt/ngày, tuỳ chọn)
+    unit: per_person
+    price_min: 40000
+    price_max: 40000
+    mandatory: false
+  - item: thuyen_rieng_vuon_chim
+    label_vi: Phụ thu thuê riêng thuyền vườn chim (nếu đoàn dưới 10 khách không muốn ghép)
+    unit: per_boat
+    capacity: 10
+    price_min: 300000
+    price_max: 300000
+    mandatory: false
+
+options:
+  - id: tron-goi-ngam-chim
+    name_vi: Tham quan toàn khu + Thuyền Hang Bụt + Thuyền ngắm Vườn chim buổi chiều
+    duration_min: 180
+    duration_range: [150, 210]
+    physical_level: 2
+    rain_ok: false
+    is_default: true
+    cost_items:
+      - item: ve_thung_nham
+        label_vi: Vé tham quan Thung Nham (đã gồm thuyền Hang Bụt & Vườn chim)
+        unit: per_adult
+        price_min: 250000
+        price_max: 250000
+        mandatory: true
+    highlights:
+      - Ngắm đàn chim bay về tổ lúc chiều muộn
+      - Hang Bụt, Động Vái Giời, cây đa di chuyển
+
+avg_visit_min: 180
+visit_min_range: [150, 240]
+best_time_of_day:
+  - chieu
+  - hoang_hon
+best_months: [3, 4, 5, 8, 9, 10, 11]
+crowd_pattern:
+  weekday: { sang: 1, trua: 1, chieu: 2 }
+  weekend: { sang: 2, trua: 2, chieu: 3 }
+  holiday: { sang: 3, trua: 3, chieu: 3 }
+  note: Đông nhất vào cuối giờ chiều lúc du khách tập trung xem chim về tổ.
+indoor_outdoor: outdoor
+physical_level: 2
+suitable_for:
+  - gia_dinh
+  - tre_nho
+  - nguoi_lon_tuoi
+  - cap_doi
+  - nhom_ban
+  - mot_minh
+  - khach_nuoc_ngoai
+not_suitable_for: []
+interests:
+  - thien_nhien
+  - chup_anh
+  - nghi_duong
+rain_ok: false
+popularity: 4
+parking_info: Bãi đỗ xe rộng trước cổng Khu du lịch Thung Nham.
+notes: Trong khu du lịch có luôn resort/lưu trú và nhà hàng, thuận tiện cho gia đình có trẻ nhỏ nghỉ trưa hoặc ở lại qua đêm.
+tips:
+  - Nên sắp xếp Thung Nham vào buổi chiều (bắt đầu khoảng 14:00–14:30) để kết thúc đúng khung giờ chim bay về tổ (16:30–17:45).
+  - Nếu có người lớn tuổi hoặc trẻ nhỏ, nên mua thêm vé xe điện nội khu (40.000 đ/người).
+
+osm_id: way/1362964177
+
+sources:
+  osm:
+    url: https://www.openstreetmap.org/way/1362964177
+    type: osm
+    title: Khu du lịch sinh thái Thung Nham (OpenStreetMap)
+    accessed_at: 2026-12-05
+  official:
+    url: https://thungnham.com
+    type: official
+    title: Trang chính thức Khu du lịch sinh thái Thung Nham – bảng giá 250k, xe điện 40k, giờ mở cửa
+    accessed_at: 2026-12-05
+  visitnb:
+    url: https://visitninhbinh.com.vn
+    type: government
+    title: Cổng thông tin du lịch Ninh Bình – Thung Nham
+    accessed_at: 2026-12-05
+  derived_review:
+    type: derived
+    title: Tổng hợp thời lượng tham quan (2,5–3,5h) và khung giờ ngắm chim về tổ
+    accessed_at: 2026-12-05
+
+field_sources:
+  coordinates: [osm]
+  address: [osm]
+  ticket: [official, visitnb]
+  extra_costs: [official]
+  open_hours: [official]
+  avg_visit_min: [derived_review]
+  physical_level: [derived_review]
+  crowd_pattern: [derived_review]
+  rain_ok: [derived_review]
+
+meta:
+  collected_at: 2026-12-05
+  last_verified: null
+  confidence: high
+  needs_review: true
+  derived_fields:
+    - avg_visit_min
+    - visit_min_range
+    - best_time_of_day
+    - best_months
+    - crowd_pattern
+    - physical_level
+    - suitable_for
+    - rain_ok
+    - popularity
+    - interests
+  review_notes: Kiểm tra giờ chuyến thuyền vườn chim cuối cùng trong ngày (thường khoảng 17:30–18:00).
+  status: active

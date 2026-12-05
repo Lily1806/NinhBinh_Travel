@@ -1,0 +1,168 @@
+id: dam-van-long
+name_vi: Khu bảo tồn thiên nhiên đất ngập nước Vân Long (Đầm Vân Long)
+name_en: Van Long Wetland Nature Reserve
+aliases:
+  - Đầm Vân Long
+  - Bến thuyền Vân Long
+region: ninh_binh_cu
+zone_id: bai_dinh_gia_vien
+category: thien_nhien
+tags:
+  - thuyen
+  - chim
+  - hoang_so
+  - chup_anh
+  - hoang_hon
+  - vooc_mong_trang
+description_vi: >-
+  Khu bảo tồn đất ngập nước lớn nhất đồng bằng Bắc Bộ, được mệnh danh là "vịnh không sóng"
+  với mặt nước phẳng như gương phản chiếu núi đá vôi. Là nơi sinh sống của quần thể voọc mông trắng
+  quý hiếm và nhiều loài chim nước, yên bình và ít đông hơn Tràng An/Tam Cốc.
+
+lat: 20.375278
+lon: 105.860000
+address: Thôn Tập Ninh, Xã Gia Vân, Tỉnh Ninh Bình
+ward_new: Xã Gia Vân
+commune_old: Xã Gia Vân
+district_old: Huyện Gia Viễn
+
+open_hours:
+  default:
+    - ["07:00", "17:00"]
+  last_entry: "16:00"
+  seasonal:
+    - months: [11, 12, 1, 2]
+      intervals: [["07:30", "16:30"]]
+      last_entry: "15:30"
+      note: Mùa đông trời tối sớm nên bến đò nghỉ sớm hơn.
+  note: Nên đến trước 16:00 (mùa hè) hoặc 15:30 (mùa đông) để kịp chuyến đò cuối.
+
+ticket:
+  adult: 20000
+  child: 0
+  senior: null
+  child_policy: Vé thắng cảnh 20.000 đ/người lớn; trẻ em nhỏ (dưới 1,0m–1,2m) miễn phí.
+  included_in_options: false
+
+extra_costs:
+  - item: thue_do_van_long
+    label_vi: Vé thuyền nan chèo tay Đầm Vân Long (2–4 khách/đò)
+    unit: per_boat
+    capacity: 2
+    price_min: 80000
+    price_max: 100000
+    mandatory: true
+    note: Nguồn ghi dao động 80.000–100.000 đ/đò (hoặc ~100.000 đ/người ghép thuyền); tổng ~100–120k/người. Cần xác minh bảng giá tại bến.
+
+options:
+  - id: thuyen-van-long
+    name_vi: Đi thuyền nan khám phá Đầm Vân Long – Hang Cá (~1–1,5h)
+    duration_min: 80
+    duration_range: [60, 90]
+    physical_level: 1
+    rain_ok: false
+    is_default: true
+    cost_items:
+      - item: ve_thang_canh
+        label_vi: Vé thắng cảnh Vân Long
+        unit: per_adult
+        price_min: 20000
+        price_max: 20000
+        mandatory: true
+      - item: thue_do_van_long
+        label_vi: Thuyền nan Đầm Vân Long
+        unit: per_boat
+        capacity: 2
+        price_min: 100000
+        price_max: 100000
+        mandatory: true
+    highlights:
+      - Mặt nước phẳng phản chiếu núi Mèo Cào
+      - Ngắm voọc mông trắng và chim về tổ lúc chiều tà
+
+avg_visit_min: 85
+visit_min_range: [60, 105]
+best_time_of_day:
+  - sang_som
+  - chieu
+  - hoang_hon
+best_months: [1, 2, 3, 4, 10, 11, 12]
+crowd_pattern:
+  weekday: { sang: 1, trua: 1, chieu: 1 }
+  weekend: { sang: 2, trua: 1, chieu: 2 }
+  holiday: { sang: 2, trua: 2, chieu: 2 }
+  note: Yên bình và ít đông hơn nhiều so với Tràng An và Tam Cốc.
+indoor_outdoor: outdoor
+physical_level: 1
+suitable_for:
+  - gia_dinh
+  - tre_nho
+  - nguoi_lon_tuoi
+  - cap_doi
+  - nhom_ban
+  - mot_minh
+  - khach_nuoc_ngoai
+not_suitable_for: []
+interests:
+  - thien_nhien
+  - chup_anh
+  - nghi_duong
+rain_ok: false
+popularity: 4
+parking_info: Bãi đỗ xe ngay cạnh bến thuyền Vân Long.
+notes: Thuyền nan mở hoàn toàn, không mái che; không lý tưởng khi mưa lớn hoặc nắng trưa gắt.
+tips:
+  - Khung giờ 15:30–17:00 có cơ hội cao nhất thấy voọc mông trắng và đàn cò về tổ.
+  - Mùa đông có sương sớm trên mặt đầm rất đẹp cho chụp ảnh.
+
+osm_id: relation/13552106
+
+sources:
+  osm:
+    url: https://www.openstreetmap.org/relation/13552106
+    type: osm
+    title: Khu bảo tồn thiên nhiên đất ngập nước Vân Long (OpenStreetMap)
+    accessed_at: 2026-12-05
+  dulichvanlong:
+    url: https://dulichvanlong.vn
+    type: official
+    title: Thông tin dịch vụ du lịch Đầm Vân Long
+    accessed_at: 2026-12-05
+  vinabooker:
+    url: https://vinabooker.com
+    type: blog
+    title: Cập nhật giá vé thắng cảnh 20k + vé đò 80–100k và giờ mở cửa Vân Long
+    accessed_at: 2026-12-05
+  derived_review:
+    type: derived
+    title: Tổng hợp thời điểm ngắm chim/voọc, độ vận động và mức đông
+    accessed_at: 2026-12-05
+
+field_sources:
+  coordinates: [osm]
+  address: [osm]
+  ticket: [dulichvanlong, vinabooker]
+  extra_costs: [dulichvanlong, vinabooker]
+  open_hours: [vinabooker]
+  avg_visit_min: [derived_review]
+  physical_level: [derived_review]
+  crowd_pattern: [derived_review]
+  rain_ok: [derived_review]
+
+meta:
+  collected_at: 2026-12-05
+  last_verified: null
+  confidence: medium
+  needs_review: true
+  derived_fields:
+    - avg_visit_min
+    - visit_min_range
+    - best_time_of_day
+    - crowd_pattern
+    - physical_level
+    - suitable_for
+    - rain_ok
+    - popularity
+    - interests
+  review_notes: Xác minh cách tính vé đò Vân Long (theo thuyền 2 khách hay theo người) và tọa độ chính xác của bến thuyền khi duyệt.
+  status: active

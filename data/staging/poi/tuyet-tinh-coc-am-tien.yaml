@@ -1,0 +1,148 @@
+id: tuyet-tinh-coc-am-tien
+name_vi: Động Am Tiên (Tuyệt Tình Cốc)
+name_en: Am Tien Cave (Tuyet Tinh Coc)
+aliases:
+  - Tuyệt Tình Cốc
+  - Am Tiên
+  - Chùa Am Tiên
+region: ninh_binh_cu
+zone_id: trang_an_hoa_lu
+category: thien_nhien
+tags:
+  - ho_nuoc
+  - chup_anh
+  - lich_su
+  - leo_nui
+  - hang_dong
+description_vi: >-
+  Thung lũng ngập nước biệt lập bao quanh bởi vách núi đá vôi dựng đứng tạo nên hồ nước màu ngọc bích
+  còn gọi là "Tuyệt Tình Cốc". Gắn liền với lịch sử nhà Đinh – Thái hậu Dương Vân Nga, có hơn 200 bậc đá
+  dẫn lên chùa và động Am Tiên trên lưng chừng núi.
+
+lat: 20.281540
+lon: 105.911445
+address: Trường Yên, Phường Tây Hoa Lư, Tỉnh Ninh Bình
+ward_new: Phường Tây Hoa Lư
+commune_old: Xã Trường Yên
+district_old: Huyện Hoa Lư
+
+open_hours:
+  default:
+    - ["07:00", "18:00"]
+  note: Mở cửa tất cả các ngày trong tuần.
+
+ticket:
+  adult: 50000
+  child: 25000
+  senior: null
+  child_policy: Trẻ nhỏ dưới 1,0m thường miễn phí; giá vé người lớn đang có mâu thuẫn giữa các nguồn (20.000–50.000–100.000 đ) – CẦN XÁC MINH.
+  included_in_options: false
+
+extra_costs:
+  - item: gui_xe_may_am_tien
+    label_vi: Phí gửi xe máy
+    unit: per_vehicle
+    capacity: 2
+    price_min: 10000
+    price_max: 10000
+    mandatory: false
+  - item: gui_o_to_am_tien
+    label_vi: Phí gửi ô tô
+    unit: per_vehicle
+    capacity: 7
+    price_min: 30000
+    price_max: 50000
+    mandatory: false
+
+options: []
+
+avg_visit_min: 65
+visit_min_range: [45, 90]
+best_time_of_day:
+  - sang
+  - chieu
+best_months: [2, 3, 4, 5, 10, 11, 12]
+crowd_pattern:
+  weekday: { sang: 2, trua: 1, chieu: 2 }
+  weekend: { sang: 3, trua: 2, chieu: 2 }
+  holiday: { sang: 3, trua: 3, chieu: 3 }
+indoor_outdoor: outdoor
+physical_level: 3
+suitable_for:
+  - cap_doi
+  - nhom_ban
+  - mot_minh
+  - gia_dinh
+  - khach_nuoc_ngoai
+not_suitable_for: []
+interests:
+  - chup_anh
+  - thien_nhien
+  - lich_su
+  - tam_linh
+rain_ok: false
+popularity: 4
+parking_info: Bãi đỗ xe ngoài đường hầm xuyên núi dẫn vào thung lũng.
+dress_code: Trang phục lịch sự nếu leo lên chùa Am Tiên trong động.
+notes: Đi dạo quanh hồ bằng phẳng (phù hợp người lớn tuổi/trẻ nhỏ), nhưng leo lên chùa Am Tiên gồm hơn 200 bậc đá nên trơn khi mưa.
+tips:
+  - Cách Cố đô Hoa Lư chưa tới 1 km, nên ghép liền nhau trong cùng một buổi.
+
+osm_id: node/5973661787
+wikidata_id: Q10842286
+
+sources:
+  osm:
+    url: https://www.openstreetmap.org/node/5973661787
+    type: osm
+    title: Dong Am Tiem (OpenStreetMap)
+    accessed_at: 2026-12-05
+  wiki:
+    url: https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99ng_Am_Ti%C3%AAn
+    type: wiki
+    title: Động Am Tiên – Wikipedia tiếng Việt
+    accessed_at: 2026-12-05
+  visitnb:
+    url: https://visitninhbinh.com.vn
+    type: government
+    title: Cổng thông tin du lịch Ninh Bình – Động Am Tiên (Tuyệt Tình Cốc)
+    accessed_at: 2026-12-05
+    note: Nguồn ghi khoảng 50.000–100.000 đ (một số trang cũ vẫn ghi 20.000 đ).
+  vinabooker:
+    url: https://vinabooker.com
+    type: blog
+    title: Giờ mở cửa 07:00–18:00 và phí gửi xe Động Am Tiên
+    accessed_at: 2026-12-05
+  derived_review:
+    type: derived
+    title: Tổng hợp thời lượng tham quan (1h) và mức vận động (~200 bậc lên động)
+    accessed_at: 2026-12-05
+
+field_sources:
+  coordinates: [osm, wiki]
+  address: [osm]
+  ticket: [visitnb]
+  open_hours: [vinabooker]
+  extra_costs: [vinabooker]
+  avg_visit_min: [derived_review]
+  physical_level: [derived_review]
+  crowd_pattern: [derived_review]
+  rain_ok: [derived_review]
+
+meta:
+  collected_at: 2026-12-05
+  last_verified: null
+  confidence: low
+  needs_review: true
+  derived_fields:
+    - avg_visit_min
+    - visit_min_range
+    - best_time_of_day
+    - crowd_pattern
+    - physical_level
+    - suitable_for
+    - rain_ok
+    - popularity
+    - interests
+  review_notes: MÂU THUẪN GIÁ VÉ — các nguồn ghi khác nhau (20.000 đ / 50.000 đ / 100.000 đ). Đang đặt tạm 50.000 đ và gắn confidence=low để xác minh thực tế (ghi nhận trong data/gaps.md).
+  status: active

@@ -1,0 +1,14 @@
+# Trọng số chấm điểm POI (chuẩn hoá đặc trưng về [0, 1])
+# Được dùng bởi engine/scoring.py và thí nghiệm ablation
+weights:
+  interest_match: 0.30
+  group_match: 0.15
+  popularity: 0.15
+  season_weather: 0.12
+  wish_visit_bonus: 0.28
+  cost_penalty: 0.12
+  physical_mismatch_penalty: 0.25
+  crowd_penalty: 0.08
+  same_category_repeat_penalty: 0.10
+
+must_visit_penalty_score: 10000

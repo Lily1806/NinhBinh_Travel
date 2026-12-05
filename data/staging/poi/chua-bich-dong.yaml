@@ -1,0 +1,140 @@
+id: chua-bich-dong
+name_vi: Chùa Bích Động
+name_en: Bich Dong Pagoda
+aliases:
+  - Bích Động
+  - Nam Thiên Đệ Nhị Động
+region: ninh_binh_cu
+zone_id: tam_coc_bich_dong
+category: tam_linh
+tags:
+  - chua
+  - hang_dong
+  - tam_linh
+  - chup_anh
+  - kien_truc_co
+description_vi: >-
+  Ngôi chùa cổ nổi tiếng với kiến trúc ba tầng độc đáo tựa vào sườn núi đá vôi (Chùa Hạ, Chùa Trung,
+  Chùa Thượng) nối nhau qua bậc đá và hang động xuyên núi, cùng chiếc cầu đá qua hồ sen trước cổng tam quan.
+
+lat: 20.217462
+lon: 105.915708
+address: Thôn Đam Khê, Phường Nam Hoa Lư, Tỉnh Ninh Bình
+ward_new: Phường Nam Hoa Lư
+commune_old: Xã Ninh Hải
+district_old: Huyện Hoa Lư
+
+open_hours:
+  default:
+    - ["07:00", "17:30"]
+  note: Mở cửa hàng ngày; không gian chùa trên núi nên tránh đi lúc trời đã tối.
+
+ticket:
+  adult: 0
+  child: 0
+  senior: 0
+  child_policy: Miễn phí vé vào cửa khi tự di chuyển đường bộ đến chùa.
+  included_in_options: false
+
+extra_costs:
+  - item: gui_xe_bich_dong
+    label_vi: Gửi xe máy / xe đạp gần cổng chùa (bãi dân tự phát/địa phương)
+    unit: per_vehicle
+    capacity: 2
+    price_min: 10000
+    price_max: 20000
+    mandatory: false
+    note: Hỏi rõ giá gửi xe trước khi gửi (thường 10.000–20.000 đ/xe máy).
+
+options: []
+
+avg_visit_min: 55
+visit_min_range: [45, 75]
+best_time_of_day:
+  - sang
+  - chieu
+best_months: [3, 4, 5, 6, 7, 10, 11]
+crowd_pattern:
+  weekday: { sang: 2, trua: 1, chieu: 2 }
+  weekend: { sang: 3, trua: 2, chieu: 2 }
+  holiday: { sang: 3, trua: 3, chieu: 3 }
+  note: Cầu đá trước cổng tam quan thường đông khách chụp ảnh vào buổi sáng cuối tuần.
+indoor_outdoor: mixed
+physical_level: 3
+suitable_for:
+  - gia_dinh
+  - cap_doi
+  - nhom_ban
+  - mot_minh
+  - khach_nuoc_ngoai
+not_suitable_for: []
+interests:
+  - tam_linh
+  - chup_anh
+  - lich_su
+  - thien_nhien
+rain_ok: true
+popularity: 4
+parking_info: Nhiều bãi gửi xe ngay dọc đường trước cổng chùa; cách bến thuyền Tam Cốc ~2,5 km (rất dễ đạp xe).
+dress_code: Trang phục lịch sự, kín đáo khi vào khu chùa.
+notes: Chùa Hạ dễ đi cho người lớn tuổi; đoạn lên Chùa Trung và Chùa Thượng qua hang tối và bậc đá hơi dốc (có thể trơn khi mưa).
+tips:
+  - Ghép rất thuận tiện với Tam Cốc, Đền Thái Vi và Thung Nham trong cùng một tuyến đạp xe hoặc xe máy.
+
+osm_id: node/1540779110
+wikidata_id: Q10748377
+
+sources:
+  osm:
+    url: https://www.openstreetmap.org/node/1540779110
+    type: osm
+    title: Bich Dong (OpenStreetMap)
+    accessed_at: 2026-12-05
+  wiki:
+    url: https://vi.wikipedia.org/wiki/Ch%C3%B9a_B%C3%ADch_%C4%90%E1%BB%99ng
+    type: wiki
+    title: Chùa Bích Động – Wikipedia tiếng Việt
+    accessed_at: 2026-12-05
+  vietnamtourism:
+    url: https://vietnamtourism.com
+    type: blog
+    title: Thông tin tham quan miễn phí Chùa Bích Động đường bộ
+    accessed_at: 2026-12-05
+  a21tours:
+    url: https://a21tours.com
+    type: blog
+    title: Giờ mở cửa 07:00–17:30 Chùa Bích Động
+    accessed_at: 2026-12-05
+  derived_review:
+    type: derived
+    title: Tổng hợp thời lượng (45–75p), độ dốc bậc lên Chùa Thượng (level 3)
+    accessed_at: 2026-12-05
+
+field_sources:
+  coordinates: [osm, wiki]
+  address: [osm]
+  ticket: [vietnamtourism]
+  open_hours: [a21tours]
+  avg_visit_min: [derived_review]
+  physical_level: [derived_review]
+  crowd_pattern: [derived_review]
+  rain_ok: [derived_review]
+
+meta:
+  collected_at: 2026-12-05
+  last_verified: null
+  confidence: high
+  needs_review: true
+  derived_fields:
+    - avg_visit_min
+    - visit_min_range
+    - best_time_of_day
+    - best_months
+    - crowd_pattern
+    - physical_level
+    - suitable_for
+    - rain_ok
+    - popularity
+    - interests
+  review_notes: Xác minh mức phí gửi xe quanh cổng chùa và xem hiện có thu phí vào cửa riêng không.
+  status: active

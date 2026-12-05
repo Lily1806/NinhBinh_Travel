@@ -1,0 +1,192 @@
+id: vuon-quoc-gia-cuc-phuong
+name_vi: Vườn quốc gia Cúc Phương
+name_en: Cuc Phuong National Park
+aliases:
+  - Rừng Cúc Phương
+  - Cúc Phương
+region: ninh_binh_cu
+zone_id: nho_quan_cuc_phuong
+category: thien_nhien
+tags:
+  - rung_nguyen_sinh
+  - leo_nui
+  - dong_vat_hoang_da
+  - mua_buom
+  - giao_duc
+  - hang_dong
+description_vi: >-
+  Vườn quốc gia đầu tiên của Việt Nam (thành lập năm 1962) với hệ sinh thái rừng mưa nhiệt đới
+  trên núi đá vôi, nổi tiếng với Trung tâm Cứu hộ Linh trưởng Nguy cấp (EPRC), Động Người Xưa,
+  cây chò ngàn năm và mùa bướm rừng rực rỡ vào tháng 4–5.
+
+lat: 20.250005
+lon: 105.715153
+address: Xã Cúc Phương, Tỉnh Ninh Bình
+ward_new: Xã Cúc Phương
+commune_old: Xã Cúc Phương
+district_old: Huyện Nho Quan
+
+open_hours:
+  default:
+    - ["07:00", "17:00"]
+  note: Trung tâm Cứu hộ Linh trưởng (EPRC) đón khách theo khung hành chính sáng 08:30–11:30 và chiều 13:30–16:30.
+
+ticket:
+  adult: 60000
+  child: 10000
+  senior: null
+  child_policy: Trẻ dưới 6 tuổi miễn phí; trẻ em 10.000 đ; học sinh/sinh viên 20.000 đ; người lớn 60.000 đ (vé vào cổng cơ bản).
+  included_in_options: false
+
+extra_costs:
+  - item: gui_xe_cuc_phuong
+    label_vi: Phí phương tiện/gửi xe tại cổng
+    unit: per_vehicle
+    capacity: 4
+    price_min: 20000
+    price_max: 35000
+    mandatory: false
+
+options:
+  - id: co-ban-tu-tuc
+    name_vi: Vé cổng cơ bản – Tự lái xe vào trung tâm Bống, Động Người Xưa & Cây chò ngàn năm
+    duration_min: 240
+    duration_range: [180, 300]
+    physical_level: 3
+    rain_ok: false
+    is_default: true
+    cost_items:
+      - item: ve_cong_cuc_phuong
+        label_vi: Vé vào cổng VQG Cúc Phương
+        unit: per_adult
+        price_min: 60000
+        price_max: 60000
+        mandatory: true
+    highlights:
+      - Động Người Xưa (di chỉ khảo cổ)
+      - Trekking nhẹ đến Cây chò ngàn năm (trung tâm Bống cách cổng ~20 km)
+
+  - id: buoc-chan-hoang-da-lua-chon
+    name_vi: Combo "Bước chân hoang dã lựa chọn" (Vào rừng + xe điện + Cứu hộ Linh trưởng & Rùa)
+    duration_min: 240
+    duration_range: [180, 270]
+    physical_level: 2
+    rain_ok: true
+    is_default: false
+    cost_items:
+      - item: combo_eprc
+        label_vi: Gói Bước chân hoang dã lựa chọn
+        unit: per_adult
+        price_min: 220000
+        price_max: 220000
+        mandatory: true
+    highlights:
+      - Trung tâm Cứu hộ Linh trưởng Nguy cấp (EPRC)
+      - Trung tâm bảo tồn Rùa – rất hợp gia đình có trẻ nhỏ
+
+  - id: buoc-chan-hoang-da-day-du
+    name_vi: Combo "Bước chân hoang dã đầy đủ" (Tất cả trung tâm cứu hộ + Bảo tàng + xe điện)
+    duration_min: 330
+    duration_range: [270, 360]
+    physical_level: 2
+    rain_ok: true
+    is_default: false
+    cost_items:
+      - item: combo_full
+        label_vi: Gói Bước chân hoang dã đầy đủ
+        unit: per_adult
+        price_min: 320000
+        price_max: 320000
+        mandatory: true
+    highlights:
+      - Toàn bộ các trung tâm bảo tồn (Linh trưởng, Rùa, Tê tê, Thú ăn thịt) và Bảo tàng Cúc Phương
+
+avg_visit_min: 240
+visit_min_range: [180, 360]
+best_time_of_day:
+  - sang
+  - trua
+  - chieu
+best_months: [4, 5, 11, 12, 1, 2, 3]
+crowd_pattern:
+  weekday: { sang: 1, trua: 1, chieu: 1 }
+  weekend: { sang: 2, trua: 2, chieu: 2 }
+  holiday: { sang: 3, trua: 3, chieu: 2 }
+  note: Đông nhất vào cuối tháng 4 – tháng 5 (mùa bướm rừng và mùa đom đóm đêm).
+indoor_outdoor: outdoor
+physical_level: 3
+suitable_for:
+  - gia_dinh
+  - tre_nho
+  - cap_doi
+  - nhom_ban
+  - mot_minh
+  - khach_nuoc_ngoai
+not_suitable_for: []
+interests:
+  - thien_nhien
+  - phieu_luu
+  - chup_anh
+  - van_hoa
+rain_ok: false
+popularity: 4
+parking_info: Ô tô và xe máy có thể chạy thẳng vào đường nhựa trong rừng tới khu Bống (~20 km từ cổng).
+notes: Đường rừng sâu cách trung tâm Ninh Bình ~45 km; nên dành ít nhất nửa ngày đến cả ngày. Mùa mưa có nhiều vắt, cần xịt chống muỗi/vắt và giày bám tốt.
+tips:
+  - Nếu đi cùng trẻ nhỏ nên chọn gói tham quan Trung tâm Cứu hộ Linh trưởng (EPRC) gần cổng, không cần đi sâu trekking.
+  - Cuối tháng 4 – đầu tháng 5 là mùa bướm đẹp nhất trong năm.
+
+osm_id: node/1725481680
+wikidata_id: Q478280
+
+sources:
+  osm:
+    url: https://www.openstreetmap.org/node/1725481680
+    type: osm
+    title: Cuc Phuong National Park Office (OpenStreetMap)
+    accessed_at: 2026-12-05
+  official:
+    url: https://dulichcucphuong.com.vn
+    type: official
+    title: Trung tâm Du lịch Vườn quốc gia Cúc Phương – bảng giá gói trải nghiệm
+    accessed_at: 2026-12-05
+  visitnb:
+    url: https://visitninhbinh.com.vn
+    type: government
+    title: Cổng thông tin du lịch Ninh Bình – VQG Cúc Phương
+    accessed_at: 2026-12-05
+  derived_review:
+    type: derived
+    title: Tổng hợp thời lượng tham quan, mùa bướm và lưu ý trekking rừng Cúc Phương
+    accessed_at: 2026-12-05
+
+field_sources:
+  coordinates: [osm]
+  address: [osm]
+  ticket: [official, visitnb]
+  options: [official]
+  open_hours: [official, visitnb]
+  extra_costs: [visitnb]
+  avg_visit_min: [derived_review]
+  physical_level: [derived_review]
+  crowd_pattern: [derived_review]
+  rain_ok: [derived_review]
+
+meta:
+  collected_at: 2026-12-05
+  last_verified: null
+  confidence: high
+  needs_review: true
+  derived_fields:
+    - avg_visit_min
+    - visit_min_range
+    - best_time_of_day
+    - best_months
+    - crowd_pattern
+    - physical_level
+    - suitable_for
+    - rain_ok
+    - popularity
+    - interests
+  review_notes: Kiểm tra giờ đóng/mở cụ thể các tour xem đom đóm/động vật đêm nếu bổ sung sau.
+  status: active
