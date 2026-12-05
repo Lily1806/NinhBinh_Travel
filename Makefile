@@ -1,4 +1,4 @@
-.PHONY: db-init db-reset validate load report osm-extract matrix eval-baseline eval-m2 run-api test lint
+.PHONY: db-init db-reset validate load report osm-extract matrix eval-baseline eval-m2 eval-final run-api run-web build-web test lint
 
 eval-baseline:
 	uv run python -m eval.run_baseline
@@ -6,8 +6,17 @@ eval-baseline:
 eval-m2:
 	uv run python -m eval.run_m2_eval
 
+eval-final:
+	uv run python -m eval.run_final_eval
+
 run-api:
 	uv run uvicorn api.main:app --reload --port 8000
+
+run-web:
+	cd web && npm run dev
+
+build-web:
+	cd web && npm run build
 
 db-init:
 	uv run python -m etl.db --init
