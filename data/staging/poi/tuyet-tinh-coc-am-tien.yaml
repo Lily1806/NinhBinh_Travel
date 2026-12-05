@@ -12,6 +12,7 @@ tags:
   - ho_nuoc
   - chup_anh
   - lich_su
+  - tam_linh
   - leo_nui
   - hang_dong
 description_vi: >-
@@ -21,72 +22,147 @@ description_vi: >-
 
 lat: 20.281540
 lon: 105.911445
+entry_points:
+  - id: cong-ham-am-tien
+    type: main_gate
+    name_vi: Cổng bán vé & Hầm xuyên núi vào Động Am Tiên
+    lat: 20.281540
+    lon: 105.911445
+    is_primary: true
+
 address: Trường Yên, Phường Tây Hoa Lư, Tỉnh Ninh Bình
 ward_new: Phường Tây Hoa Lư
 commune_old: Xã Trường Yên
 district_old: Huyện Hoa Lư
 
+phone: null
+website: https://visitninhbinh.com.vn
+booking_url: null
+
 open_hours:
-  default:
-    - ["07:00", "18:00"]
-  note: Mở cửa tất cả các ngày trong tuần.
+  seasons:
+    - name: all_year
+      months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+      weekday: [["07:00", "18:00"]]
+      weekend: [["07:00", "18:00"]]
+      entry_close: "17:00"
+      site_close: "18:00"
 
-ticket:
-  adult: 50000
-  child: 25000
-  senior: null
-  child_policy: Trẻ nhỏ dưới 1,0m thường miễn phí; giá vé người lớn đang có mâu thuẫn giữa các nguồn (20.000–50.000–100.000 đ) – CẦN XÁC MINH.
-  included_in_options: false
+pricing_policy:
+  child_free_below_cm: 100
+  child_range_cm: [100, 130]
+  senior_min_age: null
+  senior_requires_id: null
+  note: MÂU THUẪN GIÁ VÉ giữa các nguồn (20k / 50k / 100k); tạm đặt 50k với field_confidence.costs=low để xác minh thực tế.
 
-extra_costs:
-  - item: gui_xe_may_am_tien
-    label_vi: Phí gửi xe máy
-    unit: per_vehicle
-    capacity: 2
+options:
+  - id: tham-quan-ho-va-dong
+    name_vi: Dạo quanh hồ Tuyệt Tình Cốc + Leo ~200 bậc đá lên Chùa & Động Am Tiên
+    duration_min: 65
+    duration_range: [50, 90]
+    latest_start: "16:45"
+    physical_level: null
+    rain_ok: null
+    is_default: true
+    costs:
+      - cost_type: admission
+        label_vi: Vé vào cổng Động Am Tiên (Tuyệt Tình Cốc)
+        billing_unit: per_person
+        rounding_rule: exact
+        mandatory: true
+        price_adult: 50000
+        price_child: 25000
+        price_senior: null
+        price_min: 20000
+        price_max: 100000
+        note: Giá cần xác minh thực địa (các nguồn ghi lệch nhau 20k–100k).
+    highlights:
+      - Hồ nước màu ngọc bích bao quanh bởi vách đá dựng đứng
+      - Chùa & Động Am Tiên nhìn toàn cảnh thung lũng từ lưng chừng núi
+
+  - id: dao-quanh-ho
+    name_vi: Chỉ dạo đường bằng quanh hồ Tuyệt Tình Cốc (không leo lên động)
+    duration_min: 40
+    duration_range: [30, 50]
+    latest_start: "17:00"
+    physical_level: 1
+    rain_ok: false
+    is_default: false
+    costs:
+      - cost_type: admission
+        label_vi: Vé vào cổng Động Am Tiên (Tuyệt Tình Cốc)
+        billing_unit: per_person
+        rounding_rule: exact
+        mandatory: true
+        price_adult: 50000
+        price_child: 25000
+        price_senior: null
+        price_min: 20000
+        price_max: 100000
+    note: Ghi đè physical_level=1 cho người lớn tuổi hoặc trẻ nhỏ.
+
+ancillary_costs:
+  - cost_type: parking_motorbike
+    label_vi: Phí gửi xe máy ngoài cửa hầm
+    billing_unit: per_vehicle
+    group_size: 2
+    rounding_rule: ceil
+    mandatory: false
     price_min: 10000
     price_max: 10000
+  - cost_type: parking_car
+    label_vi: Phí gửi ô tô ngoài cửa hầm
+    billing_unit: per_vehicle
+    group_size: 5
+    rounding_rule: ceil
     mandatory: false
-  - item: gui_o_to_am_tien
-    label_vi: Phí gửi ô tô
-    unit: per_vehicle
-    capacity: 7
     price_min: 30000
     price_max: 50000
-    mandatory: false
 
-options: []
-
-avg_visit_min: 65
-visit_min_range: [45, 90]
-best_time_of_day:
-  - sang
-  - chieu
-best_months: [2, 3, 4, 5, 10, 11, 12]
+best_time_of_day: [sang, chieu]
+month_scores:
+  1: 4
+  2: 5
+  3: 5
+  4: 5
+  5: 4
+  6: 3
+  7: 2
+  8: 2
+  9: 3
+  10: 5
+  11: 5
+  12: 4
 crowd_pattern:
   weekday: { sang: 2, trua: 1, chieu: 2 }
   weekend: { sang: 3, trua: 2, chieu: 2 }
   holiday: { sang: 3, trua: 3, chieu: 3 }
+queue_wait_min:
+  weekday: 2
+  weekend: 10
+  holiday: 20
+closure_conditions:
+  - condition: slippery_steps
+    impact: caution
+    note: Hơn 200 bậc đá lên chùa Am Tiên trơn khi trời mưa.
+
 indoor_outdoor: outdoor
 physical_level: 3
-suitable_for:
-  - cap_doi
-  - nhom_ban
-  - mot_minh
-  - gia_dinh
-  - khach_nuoc_ngoai
-not_suitable_for: []
-interests:
-  - chup_anh
-  - thien_nhien
-  - lich_su
-  - tam_linh
 rain_ok: false
+suitable_for: [cap_doi, nhom_ban, mot_minh, gia_dinh, khach_nuoc_ngoai]
+not_suitable_for: []
+accessibility:
+  wheelchair_accessible: false
+  elderly_friendly: true
+  stroller_friendly: true
+  step_count_approx: 205
+  note: Đường dạo quanh hồ bằng phẳng (xe đẩy đi được); riêng nhánh leo lên chùa Am Tiên gồm ~205 bậc đá.
 popularity: 4
 parking_info: Bãi đỗ xe ngoài đường hầm xuyên núi dẫn vào thung lũng.
-dress_code: Trang phục lịch sự nếu leo lên chùa Am Tiên trong động.
-notes: Đi dạo quanh hồ bằng phẳng (phù hợp người lớn tuổi/trẻ nhỏ), nhưng leo lên chùa Am Tiên gồm hơn 200 bậc đá nên trơn khi mưa.
+dress_code: Trang phục lịch sự nếu leo lên chùa Am Tiên.
+notes: Cách Cố đô Hoa Lư chưa tới 1 km, nên ghép liền nhau trong cùng buổi.
 tips:
-  - Cách Cố đô Hoa Lư chưa tới 1 km, nên ghép liền nhau trong cùng một buổi.
+  - Chụp ảnh quanh hồ đẹp nhất vào buổi sáng khi nước phẳng và ánh nắng chiếu xuống vách đá.
 
 osm_id: node/5973661787
 wikidata_id: Q10842286
@@ -107,7 +183,6 @@ sources:
     type: government
     title: Cổng thông tin du lịch Ninh Bình – Động Am Tiên (Tuyệt Tình Cốc)
     accessed_at: 2026-12-05
-    note: Nguồn ghi khoảng 50.000–100.000 đ (một số trang cũ vẫn ghi 20.000 đ).
   vinabooker:
     url: https://vinabooker.com
     type: blog
@@ -115,19 +190,33 @@ sources:
     accessed_at: 2026-12-05
   derived_review:
     type: derived
-    title: Tổng hợp thời lượng tham quan (1h) và mức vận động (~200 bậc lên động)
+    title: Tổng hợp thời lượng, ~205 bậc đá và độ tiếp cận quanh hồ
     accessed_at: 2026-12-05
 
 field_sources:
   coordinates: [osm, wiki]
+  entry_points: [osm]
   address: [osm]
-  ticket: [visitnb]
   open_hours: [vinabooker]
-  extra_costs: [vinabooker]
-  avg_visit_min: [derived_review]
-  physical_level: [derived_review]
+  pricing_policy: [visitnb]
+  options: [visitnb]
+  ancillary_costs: [vinabooker]
   crowd_pattern: [derived_review]
-  rain_ok: [derived_review]
+  queue_wait_min: [derived_review]
+  month_scores: [derived_review]
+  accessibility: [derived_review]
+
+field_confidence:
+  coordinates: medium
+  entry_points: medium
+  open_hours: medium
+  costs: low
+  pricing_policy: low
+  ancillary_costs: low
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
+  accessibility: medium
 
 meta:
   collected_at: 2026-12-05
@@ -135,14 +224,14 @@ meta:
   confidence: low
   needs_review: true
   derived_fields:
-    - avg_visit_min
-    - visit_min_range
     - best_time_of_day
+    - month_scores
     - crowd_pattern
+    - queue_wait_min
     - physical_level
     - suitable_for
     - rain_ok
     - popularity
-    - interests
-  review_notes: MÂU THUẪN GIÁ VÉ — các nguồn ghi khác nhau (20.000 đ / 50.000 đ / 100.000 đ). Đang đặt tạm 50.000 đ và gắn confidence=low để xác minh thực tế (ghi nhận trong data/gaps.md).
+    - accessibility
+  review_notes: MÂU THUẪN GIÁ VÉ (20k / 50k / 100k tùy nguồn); bắt buộc xác minh thực tế trước khi nâng confidence.
   status: active

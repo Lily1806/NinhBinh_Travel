@@ -1,0 +1,177 @@
+# Từ vựng chuẩn duy nhất (Single Source of Truth) cho toàn hệ thống.
+# Pydantic (`engine/models.py`) và validator (`etl/validate_data.py`) kiểm tra trực tiếp file này.
+# Agent KHÔNG được tự đặt mã mới ngoài danh sách đã định nghĩa tại đây.
+
+regions:
+  - ninh_binh_cu
+  - ha_nam_cu
+  - nam_dinh_cu
+
+categories:
+  - thien_nhien
+  - tam_linh
+  - lich_su
+  - lang_nghe
+  - giai_tri
+  - nghi_duong
+  - check_in
+  - am_thuc
+  - mua_sam
+  - van_hoa
+
+# Thẻ mô tả đặc điểm điểm đến (không trùng lặp với trường interests riêng)
+tags:
+  - di_san_unesco
+  - thuyen
+  - hang_dong
+  - leo_nui
+  - chup_anh
+  - hoang_hon
+  - binh_minh
+  - xe_dien
+  - xe_dap
+  - di_bo
+  - dem
+  - lua_chin
+  - sen
+  - chim
+  - vooc_mong_trang
+  - rung_nguyen_sinh
+  - mua_buom
+  - dong_vat_hoang_da
+  - chua
+  - den_phu
+  - nha_tho
+  - kien_truc
+  - kien_truc_co
+  - ho_nuoc
+  - hoang_so
+  - mien_phi
+  - le_hoi
+  - giao_duc
+  - sinh_thai
+  - nghi_duong
+  - am_thuc
+  - lang_nghe
+  - tam_linh
+  - lich_su
+  - van_hoa
+  - thien_nhien
+  - phieu_luu
+  - giai_tri_dem
+
+# Khung giờ thống nhất cho cả best_time_of_day và crowd_pattern
+time_slots:
+  sang_som:  { start: "05:00", end: "07:30", label_vi: "Sáng sớm" }
+  sang:      { start: "07:30", end: "11:30", label_vi: "Buổi sáng" }
+  trua:      { start: "11:30", end: "14:00", label_vi: "Buổi trưa" }
+  chieu:     { start: "14:00", end: "17:00", label_vi: "Buổi chiều" }
+  hoang_hon: { start: "17:00", end: "18:30", label_vi: "Hoàng hôn" }
+  toi:       { start: "18:30", end: "23:00", label_vi: "Buổi tối" }
+
+# Định nghĩa chuẩn thang mức độ đông (1..3)
+crowd_levels:
+  1: { code: vang, label_vi: "Vắng", typical_wait_min: [0, 5] }
+  2: { code: vua,  label_vi: "Vừa",  typical_wait_min: [5, 15] }
+  3: { code: dong, label_vi: "Đông", typical_wait_min: [15, 60] }
+
+# Nhóm đối tượng phù hợp
+suitable_for:
+  - tre_nho
+  - nguoi_lon_tuoi
+  - cap_doi
+  - nhom_ban
+  - mot_minh
+  - gia_dinh
+  - khach_nuoc_ngoai
+
+# Sở thích đầu vào của khách (TripRequest.interests) và ánh xạ sang category + tags của POI
+interests:
+  tam_linh:     { categories: [tam_linh],             tags: [chua, den_phu, nha_tho, tam_linh, le_hoi] }
+  thien_nhien:  { categories: [thien_nhien],          tags: [thuyen, hang_dong, rung_nguyen_sinh, chim, sinh_thai, ho_nuoc, thien_nhien] }
+  chup_anh:     { categories: [check_in],             tags: [chup_anh, hoang_hon, binh_minh, lua_chin, sen, kien_truc] }
+  am_thuc:      { categories: [am_thuc],              tags: [am_thuc, dem] }
+  nghi_duong:   { categories: [nghi_duong],           tags: [nghi_duong, sinh_thai, hoang_so] }
+  lang_nghe:    { categories: [lang_nghe],            tags: [lang_nghe] }
+  lich_su:      { categories: [lich_su],              tags: [lich_su, kien_truc_co, di_san_unesco] }
+  phieu_luu:    { categories: [],                     tags: [leo_nui, phieu_luu, rung_nguyen_sinh, hang_dong] }
+  giai_tri_dem: { categories: [giai_tri],             tags: [dem, giai_tri_dem] }
+  van_hoa:      { categories: [van_hoa, lich_su],     tags: [van_hoa, kien_truc, kien_truc_co, le_hoi, giao_duc] }
+
+# Phân loại chi phí chuẩn (dùng trong bảng poi_cost)
+cost_types:
+  - admission               # vé vào cổng / danh lam
+  - boat                    # vé thuyền / đò tách riêng
+  - admission_boat_combo    # vé trọn gói đã gồm vào cổng + thuyền (vd Tràng An, Tam Cốc, Thung Nham)
+  - electric_car            # xe điện nội khu
+  - combo                   # gói combo nhiều dịch vụ (vd Cúc Phương, Bái Đính)
+  - tower_ticket            # vé điểm phụ bên trong (vd Bảo tháp Bái Đính)
+  - parking_motorbike       # phí gửi xe máy
+  - parking_car             # phí gửi ô tô
+  - guide                   # hướng dẫn viên / thuyết minh viên
+  - tip                     # tiền bồi dưỡng tuỳ chọn
+  - boat_private_surcharge  # phụ thu thuê thuyền riêng
+  - other
+
+# Đơn vị tính phí
+billing_units:
+  - per_person
+  - per_boat
+  - per_vehicle
+  - per_group
+  - per_room
+  - per_hour
+  - per_day
+  - per_km
+
+# Quy tắc làm tròn khi chia theo group_size
+rounding_rules:
+  - ceil                # làm tròn lên: ceil(số_người / group_size)
+  - floor
+  - exact               # tính đúng theo số lượng
+  - shared_with_others  # ghép cùng khách khác (trả theo người, không cần bao nguyên thuyền)
+
+# Loại điểm vào/ra (dùng cho entry_points & ma trận di chuyển)
+entry_point_types:
+  - main_gate
+  - boat_pier
+  - ticket_counter
+  - parking
+  - exit
+
+# Điều kiện đóng cửa / đổi tuyến có cấu trúc
+closure_conditions:
+  - heavy_rain
+  - storm
+  - high_water
+  - flood
+  - religious_ceremony
+  - winter_early_dark
+  - slippery_steps
+  - maintenance
+
+closure_impacts:
+  - closed
+  - reroute
+  - reduced_service
+  - caution
+
+confidence_levels:
+  - high
+  - medium
+  - low
+
+meal_types:
+  - sang
+  - trua
+  - toi
+  - cafe
+
+lodging_types:
+  - homestay
+  - resort
+  - khach_san
+  - nha_nghi
+  - farmstay
+  - bungalow
+  - hostel

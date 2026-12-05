@@ -13,73 +13,146 @@ tags:
   - tam_linh
   - chup_anh
   - kien_truc_co
+  - lich_su
+  - mien_phi
 description_vi: >-
   Ngôi chùa cổ nổi tiếng với kiến trúc ba tầng độc đáo tựa vào sườn núi đá vôi (Chùa Hạ, Chùa Trung,
   Chùa Thượng) nối nhau qua bậc đá và hang động xuyên núi, cùng chiếc cầu đá qua hồ sen trước cổng tam quan.
 
 lat: 20.217462
 lon: 105.915708
+entry_points:
+  - id: cong-tam-quan-bich-dong
+    type: main_gate
+    name_vi: Cầu đá & Cổng Tam quan Chùa Bích Động
+    lat: 20.218315
+    lon: 105.916306
+    is_primary: true
+
 address: Thôn Đam Khê, Phường Nam Hoa Lư, Tỉnh Ninh Bình
 ward_new: Phường Nam Hoa Lư
 commune_old: Xã Ninh Hải
 district_old: Huyện Hoa Lư
 
+phone: null
+website: null
+booking_url: null
+
 open_hours:
-  default:
-    - ["07:00", "17:30"]
-  note: Mở cửa hàng ngày; không gian chùa trên núi nên tránh đi lúc trời đã tối.
+  seasons:
+    - name: all_year
+      months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+      weekday: [["07:00", "17:30"]]
+      weekend: [["07:00", "17:30"]]
+      entry_close: "17:00"
+      site_close: "17:30"
 
-ticket:
-  adult: 0
-  child: 0
-  senior: 0
-  child_policy: Miễn phí vé vào cửa khi tự di chuyển đường bộ đến chùa.
-  included_in_options: false
+pricing_policy:
+  note: Miễn phí hoàn toàn vé vào cửa khi tự di chuyển đường bộ đến chùa.
 
-extra_costs:
-  - item: gui_xe_bich_dong
-    label_vi: Gửi xe máy / xe đạp gần cổng chùa (bãi dân tự phát/địa phương)
-    unit: per_vehicle
-    capacity: 2
+options:
+  - id: tham-quan-3-tang-chua
+    name_vi: Tham quan Chùa Hạ – Chùa Trung (hang động) – Chùa Thượng
+    duration_min: 55
+    duration_range: [45, 75]
+    latest_start: "16:30"
+    physical_level: null
+    rain_ok: null
+    is_default: true
+    costs:
+      - cost_type: admission
+        label_vi: Vé vào cửa Chùa Bích Động (miễn phí)
+        billing_unit: per_person
+        rounding_rule: exact
+        mandatory: true
+        price_adult: 0
+        price_child: 0
+        price_senior: 0
+    highlights:
+      - Cầu đá hồ sen và cổng Tam quan cổ kính
+      - Chùa Trung ẩn trong hang đá vôi tự nhiên
+
+  - id: chi-chua-ha
+    name_vi: Chỉ tham quan Cầu đá – Cổng Tam quan – Chùa Hạ (không leo núi)
+    duration_min: 30
+    duration_range: [25, 40]
+    latest_start: "17:00"
+    physical_level: 1
+    rain_ok: true
+    is_default: false
+    costs:
+      - cost_type: admission
+        label_vi: Vé vào cửa Chùa Bích Động (miễn phí)
+        billing_unit: per_person
+        rounding_rule: exact
+        mandatory: true
+        price_adult: 0
+        price_child: 0
+        price_senior: 0
+    note: Ghi đè physical_level=1 cho người lớn tuổi hoặc trẻ nhỏ.
+
+ancillary_costs:
+  - cost_type: parking_motorbike
+    label_vi: Gửi xe máy / xe đạp gần cổng chùa
+    billing_unit: per_vehicle
+    group_size: 2
+    rounding_rule: ceil
+    mandatory: false
     price_min: 10000
     price_max: 20000
+  - cost_type: parking_car
+    label_vi: Gửi ô tô khu vực cổng chùa
+    billing_unit: per_vehicle
+    group_size: 5
+    rounding_rule: ceil
     mandatory: false
-    note: Hỏi rõ giá gửi xe trước khi gửi (thường 10.000–20.000 đ/xe máy).
+    price_min: 30000
+    price_max: 40000
 
-options: []
-
-avg_visit_min: 55
-visit_min_range: [45, 75]
-best_time_of_day:
-  - sang
-  - chieu
-best_months: [3, 4, 5, 6, 7, 10, 11]
+best_time_of_day: [sang, chieu]
+month_scores:
+  1: 4
+  2: 4
+  3: 4
+  4: 5
+  5: 5
+  6: 5
+  7: 5
+  8: 3
+  9: 4
+  10: 5
+  11: 5
+  12: 4
 crowd_pattern:
   weekday: { sang: 2, trua: 1, chieu: 2 }
   weekend: { sang: 3, trua: 2, chieu: 2 }
   holiday: { sang: 3, trua: 3, chieu: 3 }
-  note: Cầu đá trước cổng tam quan thường đông khách chụp ảnh vào buổi sáng cuối tuần.
+queue_wait_min:
+  weekday: 0
+  weekend: 5
+  holiday: 10
+closure_conditions:
+  - condition: slippery_steps
+    impact: caution
+    note: Bậc đá từ Chùa Trung lên Chùa Thượng qua hang tối trơn khi mưa; vẫn có thể thăm Chùa Hạ bình thường.
+
 indoor_outdoor: mixed
 physical_level: 3
-suitable_for:
-  - gia_dinh
-  - cap_doi
-  - nhom_ban
-  - mot_minh
-  - khach_nuoc_ngoai
-not_suitable_for: []
-interests:
-  - tam_linh
-  - chup_anh
-  - lich_su
-  - thien_nhien
 rain_ok: true
+suitable_for: [gia_dinh, cap_doi, nhom_ban, mot_minh, khach_nuoc_ngoai]
+not_suitable_for: []
+accessibility:
+  wheelchair_accessible: false
+  elderly_friendly: false
+  stroller_friendly: false
+  step_count_approx: 120
+  note: Cầu đá và Chùa Hạ phẳng, nhưng lên Chùa Trung & Chùa Thượng phải leo bậc đá dốc xuyên hang.
 popularity: 4
-parking_info: Nhiều bãi gửi xe ngay dọc đường trước cổng chùa; cách bến thuyền Tam Cốc ~2,5 km (rất dễ đạp xe).
+parking_info: Nhiều bãi gửi xe ngay dọc đường trước cổng chùa (hỏi rõ giá trước khi gửi).
 dress_code: Trang phục lịch sự, kín đáo khi vào khu chùa.
-notes: Chùa Hạ dễ đi cho người lớn tuổi; đoạn lên Chùa Trung và Chùa Thượng qua hang tối và bậc đá hơi dốc (có thể trơn khi mưa).
+notes: Cách bến thuyền Tam Cốc ~3 km, rất thuận tiện đạp xe hoặc xe máy ghép với Đền Thái Vi và Thung Nham.
 tips:
-  - Ghép rất thuận tiện với Tam Cốc, Đền Thái Vi và Thung Nham trong cùng một tuyến đạp xe hoặc xe máy.
+  - Tháng 6–7 hồ sen trước cổng Tam quan nở rất đẹp.
 
 osm_id: node/1540779110
 wikidata_id: Q10748377
@@ -88,7 +161,7 @@ sources:
   osm:
     url: https://www.openstreetmap.org/node/1540779110
     type: osm
-    title: Bich Dong (OpenStreetMap)
+    title: Bich Dong Pagoda (OpenStreetMap)
     accessed_at: 2026-12-05
   wiki:
     url: https://vi.wikipedia.org/wiki/Ch%C3%B9a_B%C3%ADch_%C4%90%E1%BB%99ng
@@ -98,7 +171,7 @@ sources:
   vietnamtourism:
     url: https://vietnamtourism.com
     type: blog
-    title: Thông tin tham quan miễn phí Chùa Bích Động đường bộ
+    title: Tham quan miễn phí Chùa Bích Động đường bộ
     accessed_at: 2026-12-05
   a21tours:
     url: https://a21tours.com
@@ -107,34 +180,46 @@ sources:
     accessed_at: 2026-12-05
   derived_review:
     type: derived
-    title: Tổng hợp thời lượng (45–75p), độ dốc bậc lên Chùa Thượng (level 3)
+    title: Tổng hợp thời lượng, độ dốc bậc đá và mùa sen trước cổng
     accessed_at: 2026-12-05
 
 field_sources:
   coordinates: [osm, wiki]
+  entry_points: [osm]
   address: [osm]
-  ticket: [vietnamtourism]
   open_hours: [a21tours]
-  avg_visit_min: [derived_review]
-  physical_level: [derived_review]
+  options: [vietnamtourism]
+  ancillary_costs: [derived_review]
   crowd_pattern: [derived_review]
-  rain_ok: [derived_review]
+  queue_wait_min: [derived_review]
+  month_scores: [derived_review]
+  accessibility: [derived_review]
+
+field_confidence:
+  coordinates: medium
+  entry_points: medium
+  open_hours: medium
+  costs: medium
+  ancillary_costs: low
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
+  accessibility: medium
 
 meta:
   collected_at: 2026-12-05
   last_verified: null
-  confidence: high
+  confidence: medium
   needs_review: true
   derived_fields:
-    - avg_visit_min
-    - visit_min_range
     - best_time_of_day
-    - best_months
+    - month_scores
     - crowd_pattern
+    - queue_wait_min
     - physical_level
     - suitable_for
     - rain_ok
     - popularity
-    - interests
-  review_notes: Xác minh mức phí gửi xe quanh cổng chùa và xem hiện có thu phí vào cửa riêng không.
+    - accessibility
+  review_notes: Xác nhận mức phí gửi xe quanh cổng chùa (thường tự phát) và kiểm tra không thu phí vào cửa.
   status: active

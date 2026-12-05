@@ -20,104 +20,175 @@ description_vi: >-
 
 lat: 20.216343
 lon: 105.937457
+entry_points:
+  - id: ben-thuyen-dinh-cac
+    type: boat_pier
+    name_vi: Bến thuyền Đình Các (Tam Cốc)
+    lat: 20.216343
+    lon: 105.937457
+    is_primary: true
+  - id: ben-xe-dong-gung
+    type: parking
+    name_vi: Bến xe Đồng Gừng Tam Cốc
+    lat: 20.217211
+    lon: 105.940659
+    is_primary: false
+    note: Điểm đỗ ô tô tập trung (OSM node/5350591521).
+
 address: Bến thuyền Đình Các, Thôn Văn Lâm, Phường Nam Hoa Lư, Tỉnh Ninh Bình
 ward_new: Phường Nam Hoa Lư
 commune_old: Xã Ninh Hải
 district_old: Huyện Hoa Lư
 
+phone: "0866 652 969"
+website: https://visitninhbinh.com.vn
+booking_url: null
+
 open_hours:
-  default:
-    - ["07:00", "17:00"]
-  last_entry: "15:30"
-  note: Nên xuống thuyền trước 15:30 để kịp hành trình khứ hồi 1,5–2 tiếng trước khi trời tối.
+  seasons:
+    - name: summer
+      months: [4, 5, 6, 7, 8, 9, 10]
+      weekday: [["07:00", "17:00"]]
+      weekend: [["06:30", "17:00"]]
+      entry_close: "16:00"
+      site_close: "18:30"
+    - name: winter
+      months: [11, 12, 1, 2, 3]
+      weekday: [["07:30", "16:30"]]
+      weekend: [["07:30", "16:30"]]
+      entry_close: "15:30"
+      site_close: "18:00"
 
-ticket:
-  adult: 250000
-  child: 120000
-  senior: null
-  child_policy: Trẻ dưới 1,0m miễn phí; 1,0m–1,3m vé 120.000 đ (gói tiêu chuẩn) hoặc 190.000 đ (kèm xe điện).
-  included_in_options: true
-  note: Giá 2025–2026 là vé trọn gói (đã bao gồm vé thắng cảnh và thuyền đò). Mỗi thuyền tối đa 4 khách Việt Nam hoặc 2 khách quốc tế.
-
-extra_costs:
-  - item: tip_thuyen
-    label_vi: Tiền bồi dưỡng người chèo thuyền (tuỳ chọn, không bắt buộc)
-    unit: per_boat
-    capacity: 4
-    price_min: 0
-    price_max: 50000
-    mandatory: false
-    note: Không bắt buộc theo quy định, nhưng thường phát sinh trong thực tế.
+pricing_policy:
+  child_free_below_cm: 100
+  child_range_cm: [100, 130]
+  senior_min_age: null
+  senior_requires_id: null
+  note: Trẻ dưới 1,0m miễn phí; 1,0–1,3m vé trẻ em (120k chuẩn / 190k kèm xe điện); chính sách người cao tuổi cần xác minh.
 
 options:
   - id: tieu-chuan
     name_vi: Gói tiêu chuẩn – Thuyền Tam Cốc khứ hồi 3 hang (không xe điện)
     duration_min: 110
     duration_range: [90, 120]
-    physical_level: 1
-    rain_ok: true
+    latest_start_by_season:
+      summer: "16:00"
+      winter: "15:30"
+    physical_level: null
+    rain_ok: null
     is_default: true
-    cost_items:
-      - item: ve_tam_coc
+    costs:
+      - cost_type: admission_boat_combo
         label_vi: Vé thắng cảnh + đò Tam Cốc tiêu chuẩn
-        unit: per_adult
-        price_min: 250000
-        price_max: 250000
+        billing_unit: per_person
+        group_size: 4
+        rounding_rule: shared_with_others
         mandatory: true
+        price_adult: 250000
+        price_child: 120000
+        price_senior: null
+        note: Vé trọn gói 2025–2026 gồm thắng cảnh & thuyền; tối đa 4 khách Việt Nam hoặc 2 khách quốc tế/thuyền.
     highlights:
       - Hang Cả, Hang Hai, Hang Ba
       - Cánh đồng lúa hai bên sông Ngô Đồng
 
   - id: kem-xe-dien
     name_vi: Gói trọn gói kèm xe điện (Tam Cốc – Đền Thái Vi – Động Tiên – Chùa Bích Động)
-    duration_min: 180
-    duration_range: [150, 210]
+    duration_min: 170
+    duration_range: [150, 200]
+    latest_start_by_season:
+      summer: "15:00"
+      winter: "14:30"
     physical_level: 2
-    rain_ok: true
+    rain_ok: null
     is_default: false
-    cost_items:
-      - item: ve_tam_coc_combo
+    costs:
+      - cost_type: combo
         label_vi: Vé trọn gói Tam Cốc + xe điện trung chuyển
-        unit: per_adult
-        price_min: 350000
-        price_max: 350000
+        billing_unit: per_person
+        group_size: 4
+        rounding_rule: shared_with_others
         mandatory: true
+        price_adult: 350000
+        price_child: 190000
+        price_senior: null
     highlights:
       - Tuyến thuyền 3 hang Tam Cốc
       - Xe điện trung chuyển Đền Thái Vi, Chùa Bích Động
 
-avg_visit_min: 110
-visit_min_range: [90, 130]
-best_time_of_day:
-  - sang
-  - chieu
-best_months: [4, 5, 6, 9, 10]
+ancillary_costs:
+  - cost_type: parking_motorbike
+    label_vi: Phí gửi xe máy khu bến thuyền
+    billing_unit: per_vehicle
+    group_size: 2
+    rounding_rule: ceil
+    mandatory: false
+    price_min: 10000
+    price_max: 15000
+  - cost_type: parking_car
+    label_vi: Phí gửi ô tô bến xe Đồng Gừng
+    billing_unit: per_vehicle
+    group_size: 5
+    rounding_rule: ceil
+    mandatory: false
+    price_min: 30000
+    price_max: 50000
+  - cost_type: tip
+    label_vi: Tiền bồi dưỡng người chèo thuyền (tuỳ chọn, không bắt buộc)
+    billing_unit: per_boat
+    group_size: 4
+    rounding_rule: ceil
+    mandatory: false
+    price_min: 0
+    price_max: 50000
+
+best_time_of_day: [sang, chieu]
+month_scores:
+  1: 3
+  2: 4
+  3: 4
+  4: 5
+  5: 5
+  6: 5
+  7: 2
+  8: 2
+  9: 4
+  10: 4
+  11: 4
+  12: 3
 crowd_pattern:
   weekday: { sang: 2, trua: 2, chieu: 2 }
   weekend: { sang: 3, trua: 3, chieu: 2 }
   holiday: { sang: 3, trua: 3, chieu: 3 }
-  note: Rất đông vào cuối tháng 5 – đầu tháng 6 (Tuần Du lịch Sắc vàng Tam Cốc – Tràng An).
+queue_wait_min:
+  weekday: 10
+  weekend: 20
+  holiday: 45
+closure_conditions:
+  - condition: storm
+    impact: closed
+    note: Tạm dừng thuyền khi mưa bão lớn.
+  - condition: high_water
+    impact: reduced_service
+    note: Nước sông Ngô Đồng dâng cao có thể không qua được Hang Ba.
+
 indoor_outdoor: outdoor
 physical_level: 1
-suitable_for:
-  - gia_dinh
-  - tre_nho
-  - nguoi_lon_tuoi
-  - cap_doi
-  - nhom_ban
-  - mot_minh
-  - khach_nuoc_ngoai
-not_suitable_for: []
-interests:
-  - thien_nhien
-  - chup_anh
 rain_ok: true
+suitable_for: [gia_dinh, tre_nho, nguoi_lon_tuoi, cap_doi, nhom_ban, mot_minh, khach_nuoc_ngoai]
+not_suitable_for: []
+accessibility:
+  wheelchair_accessible: false
+  elderly_friendly: true
+  stroller_friendly: false
+  step_count_approx: 10
+  note: Chỉ cần bước lên xuống thuyền tại bến; không phải leo núi trong tuyến chuẩn.
 popularity: 5
-parking_info: Bãi đỗ xe gần bến thuyền Đình Các (khu trung tâm Tam Cốc).
-notes: Thời gian ngắn hơn Tràng An (~1,5–2h), rất hợp ghép cùng Hang Múa hoặc Chùa Bích Động trong cùng một ngày.
+parking_info: Bãi gửi xe máy gần bến Đình Các; ô tô đỗ tại bến xe Đồng Gừng.
+notes: Thời lượng ngắn hơn Tràng An (~1h50), dễ ghép cùng Hang Múa hoặc Chùa Bích Động trong 1 ngày.
 tips:
-  - Đi sáng 07:30–09:00 hoặc sau 15:00 để tránh nắng gắt vì đò không có mái che.
-  - Nếu đi cùng Tràng An trong chuyến 1 ngày thì nên chọn 1 trong 2 tuyến thuyền để đỡ lặp trải nghiệm.
+  - Đi sáng 07:30–09:00 hoặc sau 15:00 để tránh nắng gắt vì đò không mái che.
+  - Nếu chuyến 1 ngày đã đi Tràng An, cân nhắc không lặp thêm tuyến thuyền Tam Cốc.
 
 osm_id: node/4567308091
 
@@ -125,7 +196,7 @@ sources:
   osm:
     url: https://www.openstreetmap.org/node/4567308091
     type: osm
-    title: Tam Cốc – Bích Động (OpenStreetMap)
+    title: Tam Cốc – Bích Động & Bến xe Đồng Gừng (OpenStreetMap)
     accessed_at: 2026-12-05
   visitnb:
     url: https://visitninhbinh.com.vn
@@ -135,40 +206,51 @@ sources:
   dulichnb:
     url: https://dulichninhbinh.com.vn
     type: government
-    title: Sở Du lịch Ninh Bình – thông tin tuyến Tam Cốc
+    title: Sở Du lịch Ninh Bình – tuyến thuyền Tam Cốc & trạm hỗ trợ du khách
     accessed_at: 2026-12-05
   derived_review:
     type: derived
-    title: Tổng hợp thời lượng, mùa lúa chín và độ vận động từ nhiều hướng dẫn du lịch
+    title: Tổng hợp thời lượng, mùa lúa chín (tháng 5–6), queue_wait_min
     accessed_at: 2026-12-05
-    note: Suy luận avg_visit_min=110, physical_level=1, best_months mùa lúa vụ chiêm (tháng 5–6).
 
 field_sources:
   coordinates: [osm]
+  entry_points: [osm]
   address: [osm]
-  ticket: [visitnb, dulichnb]
+  phone: [dulichnb]
   open_hours: [visitnb]
+  pricing_policy: [visitnb]
   options: [visitnb, dulichnb]
-  avg_visit_min: [derived_review]
-  physical_level: [derived_review]
+  ancillary_costs: [derived_review]
   crowd_pattern: [derived_review]
-  rain_ok: [derived_review]
+  queue_wait_min: [derived_review]
+  month_scores: [derived_review]
+
+field_confidence:
+  coordinates: medium
+  entry_points: medium
+  open_hours: medium
+  costs: medium
+  pricing_policy: medium
+  ancillary_costs: low
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
 
 meta:
   collected_at: 2026-12-05
   last_verified: null
-  confidence: high
+  confidence: medium
   needs_review: true
   derived_fields:
-    - avg_visit_min
-    - visit_min_range
     - best_time_of_day
-    - best_months
+    - month_scores
     - crowd_pattern
+    - queue_wait_min
     - physical_level
     - suitable_for
     - rain_ok
     - popularity
-    - interests
-  review_notes: Xác nhận giá vé trọn gói 250.000 đ (chuẩn) / 350.000 đ (kèm xe điện) và giờ xuống thuyền cuối.
+    - accessibility
+  review_notes: Xác minh chính sách giá người cao tuổi, phụ thu nếu khách đi lẻ 1–2 người không ghép đò, và phí đỗ xe Đồng Gừng.
   status: active

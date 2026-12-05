@@ -12,8 +12,10 @@ tags:
   - chua
   - hang_dong
   - tam_linh
+  - lich_su
   - kien_truc_co
   - hoang_so
+  - mien_phi
 description_vi: >-
   Di tích lịch sử – thắng cảnh được mệnh danh là "Nam Thiên Đệ Tam Động", nổi bật với ngôi đình đá
   16 cột nguyên khối ở chân núi và hệ thống chùa cổ nằm trong hang động tự nhiên có nhũ đá đẹp mắt,
@@ -21,57 +23,111 @@ description_vi: >-
 
 lat: 20.369167
 lon: 105.911944
+entry_points:
+  - id: san-dinh-da-dich-long
+    type: main_gate
+    name_vi: Sân Đình Đá chân núi Địch Lộng
+    lat: 20.369167
+    lon: 105.911944
+    is_primary: true
+
 address: Xã Gia Trấn (xã Gia Thanh cũ), Tỉnh Ninh Bình
 ward_new: Xã Gia Trấn
 commune_old: Xã Gia Thanh
 district_old: Huyện Gia Viễn
 
+phone: null
+website: https://dulichninhbinh.com.vn
+booking_url: null
+
 open_hours:
-  default:
-    - ["06:30", "17:30"]
-  note: Di tích mở tự do ban ngày; không nên leo hang động sau khi trời tối.
+  seasons:
+    - name: all_year
+      months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+      weekday: [["06:30", "17:30"]]
+      weekend: [["06:30", "17:30"]]
+      entry_close: "16:30"
+      site_close: "17:30"
 
-ticket:
-  adult: 0
-  child: 0
-  senior: 0
-  child_policy: Miễn phí hoàn toàn vé vào cổng.
-  included_in_options: false
+pricing_policy:
+  note: Miễn phí hoàn toàn vé vào cổng.
 
-extra_costs: []
-options: []
+options:
+  - id: tham-quan-chua-dong
+    name_vi: Tham quan Đình Đá chân núi & leo ~105 bậc lên Chùa – Động Địch Lộng
+    duration_min: 60
+    duration_range: [45, 75]
+    latest_start: "16:15"
+    physical_level: null
+    rain_ok: null
+    is_default: true
+    costs:
+      - cost_type: admission
+        label_vi: Vé vào cửa Chùa – Động Địch Lộng (miễn phí)
+        billing_unit: per_person
+        rounding_rule: exact
+        mandatory: true
+        price_adult: 0
+        price_child: 0
+        price_senior: 0
+    highlights:
+      - Đình đá 16 cột nguyên khối dưới chân núi
+      - Chùa cổ nằm trọn trong hang động tự nhiên
 
-avg_visit_min: 60
-visit_min_range: [45, 75]
-best_time_of_day:
-  - sang
-  - chieu
-best_months: [1, 2, 3, 4, 10, 11, 12]
+ancillary_costs:
+  - cost_type: parking_motorbike
+    label_vi: Gửi xe máy tại sân chân núi (tuỳ chọn/công đức)
+    billing_unit: per_vehicle
+    group_size: 2
+    rounding_rule: ceil
+    mandatory: false
+    price_min: 0
+    price_max: 10000
+
+best_time_of_day: [sang, chieu]
+month_scores:
+  1: 4
+  2: 4
+  3: 5
+  4: 5
+  5: 4
+  6: 3
+  7: 3
+  8: 3
+  9: 4
+  10: 5
+  11: 5
+  12: 4
 crowd_pattern:
   weekday: { sang: 1, trua: 1, chieu: 1 }
   weekend: { sang: 1, trua: 1, chieu: 1 }
   holiday: { sang: 2, trua: 2, chieu: 2 }
-  note: Đông chủ yếu vào dịp lễ hội chùa Địch Lộng (mùng 6–7 tháng 3 âm lịch); ngày thường rất thanh tĩnh.
+queue_wait_min:
+  weekday: 0
+  weekend: 0
+  holiday: 5
+closure_conditions:
+  - condition: slippery_steps
+    impact: caution
+    note: ~105 bậc đá lên cửa động hơi trơn khi mưa; bên trong hang động khô ráo và mát.
+
 indoor_outdoor: mixed
 physical_level: 3
-suitable_for:
-  - cap_doi
-  - nhom_ban
-  - mot_minh
-  - gia_dinh
-  - khach_nuoc_ngoai
-not_suitable_for: []
-interests:
-  - tam_linh
-  - lich_su
-  - thien_nhien
 rain_ok: true
+suitable_for: [cap_doi, nhom_ban, mot_minh, gia_dinh, khach_nuoc_ngoai]
+not_suitable_for: []
+accessibility:
+  wheelchair_accessible: false
+  elderly_friendly: false
+  stroller_friendly: false
+  step_count_approx: 105
+  note: Đình Đá dưới chân núi bằng phẳng nhưng cần leo ~105 bậc đá để lên động chùa.
 popularity: 3
 parking_info: Có chỗ để xe tại sân chân núi trước đình đá.
 dress_code: Trang phục lịch sự khi vào đình, chùa.
-notes: Cần leo khoảng ~105 bậc đá để lên cửa hang chùa Địch Lộng; bên trong động mát và tránh được mưa nắng. Nằm trên trục đường gần Đầm Vân Long (~7 km), rất hợp ghép chung.
+notes: Cách Đầm Vân Long ~7 km, rất hợp ghép tuyến Gia Viễn 1 ngày ít đông đúc.
 tips:
-  - Ghép cùng Đầm Vân Long và Chùa Bái Đính tạo thành tuyến Gia Viễn 1 ngày ít trùng lặp.
+  - Lễ hội chính diễn ra ngày 6–7 tháng 3 âm lịch.
 
 wikidata_id: Q10748618
 
@@ -93,18 +149,31 @@ sources:
     accessed_at: 2026-12-05
   derived_review:
     type: derived
-    title: Ước lượng thời lượng (~1h), độ dốc bậc đá (level 3) và mức độ yên tĩnh
+    title: Ước lượng giờ mở cửa ban ngày, thời lượng ~1h và ~105 bậc đá
     accessed_at: 2026-12-05
 
 field_sources:
   coordinates: [wiki]
+  entry_points: [wiki]
   address: [dulichnb]
-  ticket: [gody]
   open_hours: [derived_review]
-  avg_visit_min: [derived_review]
-  physical_level: [derived_review]
+  options: [gody]
+  ancillary_costs: [derived_review]
   crowd_pattern: [derived_review]
-  rain_ok: [derived_review]
+  queue_wait_min: [derived_review]
+  month_scores: [derived_review]
+  accessibility: [derived_review]
+
+field_confidence:
+  coordinates: low
+  entry_points: low
+  open_hours: low
+  costs: medium
+  ancillary_costs: low
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
+  accessibility: low
 
 meta:
   collected_at: 2026-12-05
@@ -113,14 +182,14 @@ meta:
   needs_review: true
   derived_fields:
     - open_hours
-    - avg_visit_min
-    - visit_min_range
     - best_time_of_day
+    - month_scores
     - crowd_pattern
+    - queue_wait_min
     - physical_level
     - suitable_for
     - rain_ok
     - popularity
-    - interests
-  review_notes: Tọa độ lấy từ Wikipedia (chưa có node riêng trên OSM); cần kiểm tra chính xác vị trí cổng chùa trên bản đồ và giờ đóng cửa điện chính.
+    - accessibility
+  review_notes: Tọa độ lấy từ Wikipedia (chưa có node riêng trên OSM); cần kiểm tra chính xác cổng chùa và giờ đóng cửa điện chính.
   status: active

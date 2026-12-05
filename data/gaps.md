@@ -12,8 +12,8 @@ Cập nhật: 2026-12-05 (Giai đoạn M0 — 15 POI mẫu đầu tiên)
 | `dam-van-long` | Cách tính vé đò (80–100k/thuyền 2 khách hay theo người) & tọa độ chính xác bến thuyền (trên OSM mới có polygon khu bảo tồn) | `confidence = medium`, `needs_review = true` | Xác nhận bảng giá tại bến đò Tập Ninh, Gia Vân |
 | `chua-dich-long` | Chưa có node riêng trên OSM (đang lấy tọa độ Wikipedia); giờ đóng cửa điện chính chưa có nguồn chính thức | `confidence = medium`, `needs_review = true` | Kiểm tra tọa độ thực tế và giờ mở cửa |
 | `nui-non-nuoc` | Xác nhận còn thu phí vệ sinh 5.000 đ tại cổng công viên Thúy Sơn hay đã miễn phí | `confidence = medium`, `needs_review = true` | Kiểm tra tại cổng công viên Thúy Sơn |
-| `nha-tho-da-phat-diem` | Tên đơn vị hành chính cấp xã mới sau 01/07/2025 (Nominatim ghi Thượng Kiệm) và lịch nghỉ trưa nhà thờ Lớn | `confidence = high`, `needs_review = true` | Đối chiếu Nghị quyết sắp xếp xã/phường tỉnh Ninh Bình 2025 |
-| Chung (nhiều POI) | Giá vé ưu đãi người cao tuổi (`ticket.senior`) ở Tam Cốc, Hang Múa, Cố đô Hoa Lư, Cúc Phương, Thung Nham chưa có thông báo công khai rõ | Để `null` (không điền đoán) | Xác minh trực tiếp khi gọi điện / đi thực địa |
+| `nha-tho-da-phat-diem` | Tên đơn vị hành chính cấp xã mới sau 01/07/2025 (Nominatim ghi Thượng Kiệm) và lịch nghỉ trưa nhà thờ Lớn | `confidence = medium`, `needs_review = true` | Đối chiếu Nghị quyết sắp xếp xã/phường tỉnh Ninh Bình 2025 |
+| Chung (nhiều POI) | Giá vé ưu đãi người cao tuổi (`price_senior`) ở Tam Cốc, Hang Múa, Cố đô Hoa Lư, Cúc Phương, Thung Nham chưa có thông báo công khai rõ | Để `null` (không điền đoán) | Xác minh trực tiếp khi gọi điện / đi thực địa |
 
 ## 2. Dữ liệu chưa thu thập (dành cho M1 — sau khi 15 POI mẫu được duyệt)
 

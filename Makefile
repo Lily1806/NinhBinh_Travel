@@ -1,7 +1,10 @@
-.PHONY: db-init validate load report osm-extract matrix test lint
+.PHONY: db-init db-reset validate load report osm-extract matrix test lint
 
 db-init:
 	uv run python -m etl.db --init
+
+db-reset:
+	uv run python -m etl.db --reset
 
 validate:
 	uv run python -m etl.validate_data

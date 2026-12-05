@@ -14,116 +14,172 @@ tags:
   - xe_dien
   - kien_truc
   - le_hoi
+  - van_hoa
+  - chup_anh
 description_vi: >-
   Quần thể chùa lớn nhất Việt Nam gồm khu chùa Bái Đính cổ trên núi và khu chùa mới rộng hơn 500 ha
   với hành lang La Hán, Bảo tháp Xá Lợi 13 tầng và nhiều tượng Phật bằng đồng quy mô lớn.
 
 lat: 20.275036
 lon: 105.865130
+entry_points:
+  - id: cong-ben-xe-dien-bai-dinh
+    type: main_gate
+    name_vi: Cổng chính & Bến xe điện Chùa Bái Đính
+    lat: 20.275184
+    lon: 105.856965
+    is_primary: true
+    note: Điểm đón trả xe điện chính từ bãi xe (OSM node/4929630921).
+  - id: khu-chua-bai-dinh-moi
+    type: ticket_counter
+    name_vi: Khu điện chính Chùa Bái Đính
+    lat: 20.275036
+    lon: 105.865130
+    is_primary: false
+
 address: Phường Tây Hoa Lư, Tỉnh Ninh Bình
 ward_new: Phường Tây Hoa Lư
 commune_old: Xã Gia Sinh
 district_old: Huyện Gia Viễn
 
+phone: null
+website: null
+booking_url: null
+
 open_hours:
-  default:
-    - ["06:00", "21:00"]
-  note: Mở cửa cả buổi tối (rất đẹp khi lên đèn); nên kết thúc lượt xe điện theo giờ vận hành thực tế.
+  seasons:
+    - name: all_year
+      months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+      weekday: [["06:00", "21:00"]]
+      weekend: [["06:00", "21:00"]]
+      entry_close: "19:30"
+      site_close: "21:00"
+      note: Mở cửa cả buổi tối khi lên đèn; nên kiểm tra giờ chuyến xe điện cuối.
 
-ticket:
-  adult: 0
-  child: 0
-  senior: 0
-  child_policy: Vào cổng chùa miễn phí; chỉ tính phí dịch vụ xe điện, Bảo tháp hoặc hướng dẫn viên.
-  included_in_options: false
-
-extra_costs:
-  - item: xe_dien_khu_hoi
-    label_vi: Vé xe điện khứ hồi cơ bản (rất nên dùng vì khuôn viên rất rộng)
-    unit: per_adult
-    price_min: 150000
-    price_max: 150000
-    mandatory: false
-    note: Trẻ 1–1,3m và người cao tuổi 100.000 đ; dưới 1m miễn phí.
-  - item: ve_bao_thap
-    label_vi: Vé tham quan Bảo tháp 13 tầng (lẻ)
-    unit: per_person
-    price_min: 50000
-    price_max: 60000
-    mandatory: false
+pricing_policy:
+  child_free_below_cm: 100
+  child_range_cm: [100, 130]
+  senior_min_age: 60
+  senior_requires_id: true
+  note: Vào cổng chùa miễn phí; phí chỉ áp dụng cho dịch vụ xe điện và Bảo tháp.
 
 options:
   - id: xe-dien-co-ban
-    name_vi: Tham quan chùa Bái Đính bằng xe điện khứ hồi (cơ bản)
+    name_vi: Tham quan Chùa Bái Đính bằng xe điện khứ hồi (cơ bản)
     duration_min: 150
     duration_range: [120, 180]
-    physical_level: 2
-    rain_ok: true
+    latest_start: "18:00"
+    physical_level: null
+    rain_ok: null
     is_default: true
-    cost_items:
-      - item: xe_dien_khu_hoi
-        label_vi: Vé xe điện khứ hồi
-        unit: per_adult
-        price_min: 150000
-        price_max: 150000
+    costs:
+      - cost_type: electric_car
+        label_vi: Vé xe điện khứ hồi cơ bản Chùa Bái Đính
+        billing_unit: per_person
+        rounding_rule: exact
         mandatory: true
+        price_adult: 150000
+        price_child: 100000
+        price_senior: 100000
+        note: Cổng chùa miễn phí nhưng quãng đường từ bãi xe lên điện chính 3–4 km nên xe điện gần như bắt buộc.
     highlights:
       - Hành lang 500 vị La Hán (có mái che)
       - Điện Pháp Chủ, Điện Tam Thế, tượng Phật Di Lặc
 
   - id: combo-xe-dien-bao-thap
-    name_vi: Combo xe điện trung chuyển các điểm + Bảo tháp Xá Lợi
+    name_vi: Combo xe điện trung chuyển các điểm + Bảo tháp Xá Lợi 13 tầng
     duration_min: 195
     duration_range: [165, 225]
-    physical_level: 2
-    rain_ok: true
+    latest_start: "17:15"
+    physical_level: null
+    rain_ok: null
     is_default: false
-    cost_items:
-      - item: combo_bai_dinh
-        label_vi: Gói combo xe điện + Bảo tháp
-        unit: per_adult
-        price_min: 300000
-        price_max: 300000
+    costs:
+      - cost_type: combo
+        label_vi: Combo xe điện trung chuyển + Bảo tháp Xá Lợi
+        billing_unit: per_person
+        rounding_rule: exact
         mandatory: true
+        price_adult: 300000
+        price_child: 210000
+        price_senior: null
     highlights:
       - Bảo tháp 13 tầng ngắm toàn cảnh
-      - Đầy đủ khu chùa mới và chùa cổ
+      - Khu chùa mới và khu chùa Bái Đính cổ
 
-avg_visit_min: 165
-visit_min_range: [120, 210]
-best_time_of_day:
-  - sang
-  - chieu
-  - toi
-best_months: [1, 2, 3, 4, 10, 11, 12]
+ancillary_costs:
+  - cost_type: tower_ticket
+    label_vi: Vé lẻ lên Bảo tháp Xá Lợi (nếu chọn gói xe điện cơ bản)
+    billing_unit: per_person
+    rounding_rule: exact
+    mandatory: false
+    price_adult: 60000
+    price_child: 50000
+    price_senior: null
+    price_min: 50000
+    price_max: 60000
+  - cost_type: parking_motorbike
+    label_vi: Gửi xe máy tại bãi Chùa Bái Đính
+    billing_unit: per_vehicle
+    group_size: 2
+    rounding_rule: ceil
+    mandatory: false
+    price_min: 15000
+    price_max: 20000
+  - cost_type: parking_car
+    label_vi: Gửi ô tô tại bãi Chùa Bái Đính
+    billing_unit: per_vehicle
+    group_size: 5
+    rounding_rule: ceil
+    mandatory: false
+    price_min: 40000
+    price_max: 50000
+
+best_time_of_day: [sang, chieu, toi]
+month_scores:
+  1: 5
+  2: 5
+  3: 5
+  4: 4
+  5: 3
+  6: 3
+  7: 3
+  8: 3
+  9: 4
+  10: 5
+  11: 5
+  12: 4
 crowd_pattern:
-  weekday: { sang: 2, trua: 2, chieu: 1 }
-  weekend: { sang: 3, trua: 2, chieu: 2 }
-  holiday: { sang: 3, trua: 3, chieu: 3 }
-  note: Mùa lễ hội xuân (từ mùng 6 tháng Giêng âm lịch kéo dài hết tháng 3 âm lịch) cực kỳ đông.
+  weekday: { sang: 2, trua: 2, chieu: 1, toi: 1 }
+  weekend: { sang: 3, trua: 2, chieu: 2, toi: 2 }
+  holiday: { sang: 3, trua: 3, chieu: 3, toi: 2 }
+queue_wait_min:
+  weekday: 5
+  weekend: 15
+  holiday: 45
+  note: Mùa lễ hội xuân (từ mùng 6 tháng Giêng âm lịch) chờ xe điện rất lâu.
+closure_conditions:
+  - condition: storm
+    impact: reduced_service
+    note: Khu vực ngoài trời và Bảo tháp có thể hạn chế khi có dông bão lớn; hành lang La Hán vẫn đi được.
+
 indoor_outdoor: mixed
 physical_level: 2
-suitable_for:
-  - gia_dinh
-  - tre_nho
-  - nguoi_lon_tuoi
-  - cap_doi
-  - nhom_ban
-  - mot_minh
-  - khach_nuoc_ngoai
-not_suitable_for: []
-interests:
-  - tam_linh
-  - van_hoa
-  - chup_anh
 rain_ok: true
+suitable_for: [gia_dinh, tre_nho, nguoi_lon_tuoi, cap_doi, nhom_ban, mot_minh, khach_nuoc_ngoai]
+not_suitable_for: []
+accessibility:
+  wheelchair_accessible: false
+  elderly_friendly: true
+  stroller_friendly: true
+  step_count_approx: 120
+  note: Xe điện hỗ trợ quãng xa; giữa các điện vẫn có bậc tam cấp nhưng có lối dốc ở một số đoạn.
 popularity: 5
-parking_info: Bãi đỗ xe quy mô rất lớn tại cổng chính, đi xe điện vào khu chùa.
+parking_info: Bãi đỗ xe quy mô rất lớn tại cổng chính.
 dress_code: Trang phục lịch sự, kín đáo (quần/váy qua gối, áo có tay).
-notes: Hành lang La Hán và các điện chính có mái che nên vẫn tham quan tốt khi mưa nhẹ (phương án mưa rất tốt).
+notes: Hành lang La Hán và các điện chính có mái che nên rất phù hợp làm phương án thay thế khi trời mưa.
 tips:
-  - Người lớn tuổi và gia đình có trẻ nhỏ nên đi xe điện vì đi bộ từ bãi xe lên điện chính mất 3–4 km.
-  - Nên đi từ 07:00–09:00 hoặc sau 15:30 để tránh nắng và đông.
+  - Đi sáng 07:00–09:00 hoặc sau 15:30 để tránh nắng và ngắm chùa lên đèn buổi tối.
 
 osm_id: way/449263549
 wikidata_id: Q3360468
@@ -132,7 +188,7 @@ sources:
   osm:
     url: https://www.openstreetmap.org/way/449263549
     type: osm
-    title: Chùa Bái Đính (OpenStreetMap)
+    title: Chùa Bái Đính & Bến xe điện (node/4929630921)
     accessed_at: 2026-12-05
   wiki:
     url: https://vi.wikipedia.org/wiki/Ch%C3%B9a_B%C3%A1i_%C4%90%C3%ADnh
@@ -151,20 +207,30 @@ sources:
     accessed_at: 2026-12-05
   derived_review:
     type: derived
-    title: Tổng hợp thời lượng tham quan, rain_ok và mức độ vận động
+    title: Tổng hợp thời lượng, rain_ok, queue_wait_min và mức độ tiếp cận
     accessed_at: 2026-12-05
 
 field_sources:
   coordinates: [osm, wiki]
+  entry_points: [osm]
   address: [osm]
-  ticket: [trangandanhthang]
-  extra_costs: [trangandanhthang]
   open_hours: [mia]
   options: [trangandanhthang]
-  avg_visit_min: [derived_review]
-  physical_level: [derived_review]
+  ancillary_costs: [trangandanhthang, derived_review]
   crowd_pattern: [derived_review]
-  rain_ok: [derived_review]
+  queue_wait_min: [derived_review]
+  month_scores: [derived_review]
+
+field_confidence:
+  coordinates: medium
+  entry_points: medium
+  open_hours: medium
+  costs: low
+  pricing_policy: low
+  ancillary_costs: low
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
 
 meta:
   collected_at: 2026-12-05
@@ -172,14 +238,14 @@ meta:
   confidence: medium
   needs_review: true
   derived_fields:
-    - avg_visit_min
-    - visit_min_range
     - best_time_of_day
+    - month_scores
     - crowd_pattern
+    - queue_wait_min
     - physical_level
     - suitable_for
     - rain_ok
     - popularity
-    - interests
-  review_notes: Kiểm tra lại bảng giá xe điện khứ hồi (150.000 đ hay 60.000–100.000 đ tuỳ tuyến) trực tiếp từ website/fanpage chính thức Chùa Bái Đính.
+    - accessibility
+  review_notes: Kiểm tra bảng giá xe điện (150k cơ bản / 300k combo), giờ xe điện cuối buổi tối và số hotline chính thức của Chùa Bái Đính.
   status: active

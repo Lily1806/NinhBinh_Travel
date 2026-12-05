@@ -1,0 +1,1391 @@
+{
+  "$defs": {
+    "Accessibility": {
+      "additionalProperties": false,
+      "properties": {
+        "wheelchair_accessible": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Wheelchair Accessible"
+        },
+        "elderly_friendly": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Elderly Friendly"
+        },
+        "stroller_friendly": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Stroller Friendly"
+        },
+        "step_count_approx": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Step Count Approx"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "title": "Accessibility",
+      "type": "object"
+    },
+    "ClosureCondition": {
+      "additionalProperties": false,
+      "properties": {
+        "condition": {
+          "title": "Condition",
+          "type": "string"
+        },
+        "impact": {
+          "title": "Impact",
+          "type": "string"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "condition",
+        "impact"
+      ],
+      "title": "ClosureCondition",
+      "type": "object"
+    },
+    "CostItem": {
+      "additionalProperties": false,
+      "description": "Một khoản chi phí chuẩn hoá (nạp vào bảng `poi_cost`).\n\n- `group_size`: số NGƯỜI tối đa trên 1 đơn vị tính phí (vd 4 người/thuyền, 2 người/xe máy, 5 người/ô tô).\n- `rounding_rule`: cách tính số đơn vị khi số khách lẻ (`ceil`, `floor`, `exact`, `shared_with_others`).\n- Nếu `billing_unit == 'per_person'`: khai báo `price_adult`, `price_child`, `price_senior`, `price_student`.\n- Nếu `billing_unit` là `per_boat`, `per_vehicle`, `per_group`, `per_room`...: khai báo `price_min`, `price_max`.",
+      "properties": {
+        "cost_type": {
+          "title": "Cost Type",
+          "type": "string"
+        },
+        "label_vi": {
+          "title": "Label Vi",
+          "type": "string"
+        },
+        "billing_unit": {
+          "title": "Billing Unit",
+          "type": "string"
+        },
+        "group_size": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Group Size"
+        },
+        "rounding_rule": {
+          "default": "exact",
+          "title": "Rounding Rule",
+          "type": "string"
+        },
+        "mandatory": {
+          "default": true,
+          "title": "Mandatory",
+          "type": "boolean"
+        },
+        "price_adult": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Price Adult"
+        },
+        "price_child": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Price Child"
+        },
+        "price_senior": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Price Senior"
+        },
+        "price_student": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Price Student"
+        },
+        "price_min": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Price Min"
+        },
+        "price_max": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Price Max"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "cost_type",
+        "label_vi",
+        "billing_unit"
+      ],
+      "title": "CostItem",
+      "type": "object"
+    },
+    "CrowdPattern": {
+      "additionalProperties": false,
+      "description": "Mức đông theo khung giờ thống nhất từ `config/vocab.yaml` (1=vắng, 2=vừa, 3=đông).",
+      "properties": {
+        "weekday": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "title": "Weekday",
+          "type": "object"
+        },
+        "weekend": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "title": "Weekend",
+          "type": "object"
+        },
+        "holiday": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "title": "Holiday",
+          "type": "object"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "weekday",
+        "weekend",
+        "holiday"
+      ],
+      "title": "CrowdPattern",
+      "type": "object"
+    },
+    "EntryPoint": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "type": {
+          "title": "Type",
+          "type": "string"
+        },
+        "name_vi": {
+          "title": "Name Vi",
+          "type": "string"
+        },
+        "lat": {
+          "title": "Lat",
+          "type": "number"
+        },
+        "lon": {
+          "title": "Lon",
+          "type": "number"
+        },
+        "is_primary": {
+          "default": false,
+          "title": "Is Primary",
+          "type": "boolean"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "name_vi",
+        "lat",
+        "lon"
+      ],
+      "title": "EntryPoint",
+      "type": "object"
+    },
+    "Meta": {
+      "additionalProperties": false,
+      "properties": {
+        "collected_at": {
+          "format": "date",
+          "title": "Collected At",
+          "type": "string"
+        },
+        "last_verified": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Last Verified"
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ],
+          "title": "Confidence",
+          "type": "string"
+        },
+        "needs_review": {
+          "default": true,
+          "title": "Needs Review",
+          "type": "boolean"
+        },
+        "derived_fields": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Derived Fields",
+          "type": "array"
+        },
+        "review_notes": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Review Notes"
+        },
+        "status": {
+          "default": "active",
+          "enum": [
+            "active",
+            "temporarily_closed",
+            "closed",
+            "unknown"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "collected_at",
+        "confidence"
+      ],
+      "title": "Meta",
+      "type": "object"
+    },
+    "OpeningHours": {
+      "additionalProperties": false,
+      "description": "Giờ mở cửa đọc được bằng máy, hỗ trợ lịch theo mùa và theo ngày trong tuần.",
+      "properties": {
+        "always_open": {
+          "default": false,
+          "title": "Always Open",
+          "type": "boolean"
+        },
+        "unknown": {
+          "default": false,
+          "title": "Unknown",
+          "type": "boolean"
+        },
+        "seasons": {
+          "items": {
+            "$ref": "#/$defs/SeasonSchedule"
+          },
+          "title": "Seasons",
+          "type": "array"
+        },
+        "closed_weekdays": {
+          "items": {
+            "enum": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "type": "string"
+          },
+          "title": "Closed Weekdays",
+          "type": "array"
+        },
+        "closed_dates": {
+          "items": {
+            "format": "date",
+            "type": "string"
+          },
+          "title": "Closed Dates",
+          "type": "array"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "title": "OpeningHours",
+      "type": "object"
+    },
+    "PoiOption": {
+      "additionalProperties": false,
+      "description": "Biến thể tham quan trong một POI.\n\nQuy tắc kế thừa: `physical_level` và `rain_ok` nếu để `None` sẽ kế thừa từ `Poi`,\nnếu khai báo sẽ ghi đè giá trị mặc định của `Poi`.",
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name_vi": {
+          "title": "Name Vi",
+          "type": "string"
+        },
+        "duration_min": {
+          "exclusiveMinimum": 0,
+          "title": "Duration Min",
+          "type": "integer"
+        },
+        "duration_range": {
+          "anyOf": [
+            {
+              "maxItems": 2,
+              "minItems": 2,
+              "prefixItems": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "integer"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Duration Range"
+        },
+        "latest_start": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Latest Start"
+        },
+        "latest_start_by_season": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Latest Start By Season",
+          "type": "object"
+        },
+        "physical_level": {
+          "anyOf": [
+            {
+              "maximum": 5,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Physical Level"
+        },
+        "rain_ok": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rain Ok"
+        },
+        "costs": {
+          "items": {
+            "$ref": "#/$defs/CostItem"
+          },
+          "title": "Costs",
+          "type": "array"
+        },
+        "highlights": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Highlights",
+          "type": "array"
+        },
+        "is_default": {
+          "default": false,
+          "title": "Is Default",
+          "type": "boolean"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "id",
+        "name_vi",
+        "duration_min"
+      ],
+      "title": "PoiOption",
+      "type": "object"
+    },
+    "PricingPolicy": {
+      "additionalProperties": false,
+      "description": "Quy tắc tính vé trẻ em / người cao tuổi có cấu trúc để code tính tự động.",
+      "properties": {
+        "child_free_below_cm": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Child Free Below Cm"
+        },
+        "child_range_cm": {
+          "anyOf": [
+            {
+              "maxItems": 2,
+              "minItems": 2,
+              "prefixItems": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "integer"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Child Range Cm"
+        },
+        "child_free_below_age": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Child Free Below Age"
+        },
+        "child_range_age": {
+          "anyOf": [
+            {
+              "maxItems": 2,
+              "minItems": 2,
+              "prefixItems": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "integer"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Child Range Age"
+        },
+        "senior_min_age": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Senior Min Age"
+        },
+        "senior_requires_id": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Senior Requires Id"
+        },
+        "student_discount": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Student Discount"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "title": "PricingPolicy",
+      "type": "object"
+    },
+    "QueueWaitMin": {
+      "additionalProperties": false,
+      "properties": {
+        "weekday": {
+          "minimum": 0,
+          "title": "Weekday",
+          "type": "integer"
+        },
+        "weekend": {
+          "minimum": 0,
+          "title": "Weekend",
+          "type": "integer"
+        },
+        "holiday": {
+          "minimum": 0,
+          "title": "Holiday",
+          "type": "integer"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "weekday",
+        "weekend",
+        "holiday"
+      ],
+      "title": "QueueWaitMin",
+      "type": "object"
+    },
+    "SeasonSchedule": {
+      "additionalProperties": false,
+      "description": "Lịch mở cửa theo mùa (hè / đông / quanh năm), tách ngày thường và cuối tuần.",
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "months": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Months",
+          "type": "array"
+        },
+        "weekday": {
+          "items": {
+            "maxItems": 2,
+            "minItems": 2,
+            "prefixItems": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "type": "array"
+          },
+          "title": "Weekday",
+          "type": "array"
+        },
+        "weekend": {
+          "anyOf": [
+            {
+              "items": {
+                "maxItems": 2,
+                "minItems": 2,
+                "prefixItems": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "string"
+                  }
+                ],
+                "type": "array"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Weekend"
+        },
+        "by_weekday": {
+          "additionalProperties": {
+            "items": {
+              "maxItems": 2,
+              "minItems": 2,
+              "prefixItems": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "string"
+                }
+              ],
+              "type": "array"
+            },
+            "type": "array"
+          },
+          "propertyNames": {
+            "enum": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ]
+          },
+          "title": "By Weekday",
+          "type": "object"
+        },
+        "entry_close": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Entry Close"
+        },
+        "site_close": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Site Close"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "name",
+        "months",
+        "weekday"
+      ],
+      "title": "SeasonSchedule",
+      "type": "object"
+    },
+    "SourceRef": {
+      "additionalProperties": false,
+      "properties": {
+        "url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url"
+        },
+        "type": {
+          "$ref": "#/$defs/SourceType"
+        },
+        "title": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Title"
+        },
+        "accessed_at": {
+          "format": "date",
+          "title": "Accessed At",
+          "type": "string"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "type",
+        "accessed_at"
+      ],
+      "title": "SourceRef",
+      "type": "object"
+    },
+    "SourceType": {
+      "enum": [
+        "official",
+        "government",
+        "osm",
+        "wiki",
+        "news",
+        "blog",
+        "ota",
+        "review",
+        "field_survey",
+        "phone",
+        "derived",
+        "other"
+      ],
+      "title": "SourceType",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "sources": {
+      "additionalProperties": {
+        "$ref": "#/$defs/SourceRef"
+      },
+      "title": "Sources",
+      "type": "object"
+    },
+    "field_sources": {
+      "additionalProperties": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "title": "Field Sources",
+      "type": "object"
+    },
+    "field_confidence": {
+      "additionalProperties": {
+        "enum": [
+          "high",
+          "medium",
+          "low"
+        ],
+        "type": "string"
+      },
+      "title": "Field Confidence",
+      "type": "object"
+    },
+    "meta": {
+      "$ref": "#/$defs/Meta"
+    },
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "name_vi": {
+      "title": "Name Vi",
+      "type": "string"
+    },
+    "name_en": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Name En"
+    },
+    "aliases": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Aliases",
+      "type": "array"
+    },
+    "region": {
+      "default": "ninh_binh_cu",
+      "enum": [
+        "ninh_binh_cu",
+        "ha_nam_cu",
+        "nam_dinh_cu"
+      ],
+      "title": "Region",
+      "type": "string"
+    },
+    "zone_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Zone Id"
+    },
+    "parent_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Parent Id"
+    },
+    "category": {
+      "title": "Category",
+      "type": "string"
+    },
+    "tags": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Tags",
+      "type": "array"
+    },
+    "description_vi": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Description Vi"
+    },
+    "lat": {
+      "title": "Lat",
+      "type": "number"
+    },
+    "lon": {
+      "title": "Lon",
+      "type": "number"
+    },
+    "entry_points": {
+      "items": {
+        "$ref": "#/$defs/EntryPoint"
+      },
+      "title": "Entry Points",
+      "type": "array"
+    },
+    "address": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Address"
+    },
+    "ward_new": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Ward New"
+    },
+    "commune_old": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Commune Old"
+    },
+    "district_old": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "District Old"
+    },
+    "phone": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Phone"
+    },
+    "website": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Website"
+    },
+    "booking_url": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Booking Url"
+    },
+    "open_hours": {
+      "$ref": "#/$defs/OpeningHours"
+    },
+    "pricing_policy": {
+      "$ref": "#/$defs/PricingPolicy"
+    },
+    "options": {
+      "items": {
+        "$ref": "#/$defs/PoiOption"
+      },
+      "minItems": 1,
+      "title": "Options",
+      "type": "array"
+    },
+    "ancillary_costs": {
+      "items": {
+        "$ref": "#/$defs/CostItem"
+      },
+      "title": "Ancillary Costs",
+      "type": "array"
+    },
+    "best_time_of_day": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Best Time Of Day",
+      "type": "array"
+    },
+    "month_scores": {
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "title": "Month Scores",
+      "type": "object"
+    },
+    "crowd_pattern": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/CrowdPattern"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "queue_wait_min": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/QueueWaitMin"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "closure_conditions": {
+      "items": {
+        "$ref": "#/$defs/ClosureCondition"
+      },
+      "title": "Closure Conditions",
+      "type": "array"
+    },
+    "indoor_outdoor": {
+      "anyOf": [
+        {
+          "enum": [
+            "indoor",
+            "outdoor",
+            "mixed"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Indoor Outdoor"
+    },
+    "physical_level": {
+      "maximum": 5,
+      "minimum": 1,
+      "title": "Physical Level",
+      "type": "integer"
+    },
+    "rain_ok": {
+      "title": "Rain Ok",
+      "type": "boolean"
+    },
+    "suitable_for": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Suitable For",
+      "type": "array"
+    },
+    "not_suitable_for": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Not Suitable For",
+      "type": "array"
+    },
+    "accessibility": {
+      "$ref": "#/$defs/Accessibility"
+    },
+    "popularity": {
+      "maximum": 5,
+      "minimum": 1,
+      "title": "Popularity",
+      "type": "integer"
+    },
+    "parking_info": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Parking Info"
+    },
+    "dress_code": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Dress Code"
+    },
+    "notes": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Notes"
+    },
+    "tips": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Tips",
+      "type": "array"
+    },
+    "osm_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Osm Id"
+    },
+    "wikidata_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Wikidata Id"
+    },
+    "google_place_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Google Place Id"
+    }
+  },
+  "required": [
+    "meta",
+    "id",
+    "name_vi",
+    "category",
+    "lat",
+    "lon",
+    "open_hours",
+    "options",
+    "physical_level",
+    "rain_ok",
+    "popularity"
+  ],
+  "title": "Poi",
+  "type": "object"
+}

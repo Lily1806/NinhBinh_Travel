@@ -11,74 +11,144 @@ category: lich_su
 tags:
   - lich_su
   - tam_linh
+  - van_hoa
   - di_san_unesco
   - kien_truc_co
+  - den_phu
 description_vi: >-
   Kinh đô đầu tiên của nhà nước phong kiến tập quyền Đại Cồ Việt thế kỷ X dưới triều Đinh và Tiền Lê.
   Khu di tích gồm đền thờ vua Đinh Tiên Hoàng, đền vua Lê Đại Hành, cột kinh Phật chùa Nhất Trụ và khuôn viên sân lễ rộng phẳng.
 
 lat: 20.282304
 lon: 105.903397
+entry_points:
+  - id: cong-co-do-hoa-lu
+    type: main_gate
+    name_vi: Cổng vào & Quảng trường Cố đô Hoa Lư
+    lat: 20.284612
+    lon: 105.905148
+    is_primary: true
+    note: Cổng Đền vua Đinh Tiên Hoàng (OSM way/772041809).
+
 address: Trường Yên, Phường Tây Hoa Lư, Tỉnh Ninh Bình
 ward_new: Phường Tây Hoa Lư
 commune_old: Xã Trường Yên
 district_old: Huyện Hoa Lư
 
+phone: null
+website: https://visitninhbinh.com.vn
+booking_url: null
+
 open_hours:
-  default:
-    - ["07:00", "17:00"]
-  note: Mở cửa tất cả các ngày trong tuần kể cả lễ, Tết.
+  seasons:
+    - name: all_year
+      months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+      weekday: [["07:00", "17:00"]]
+      weekend: [["07:00", "17:00"]]
+      entry_close: "16:15"
+      site_close: "17:00"
 
-ticket:
-  adult: 20000
-  child: 10000
-  senior: null
-  child_policy: Trẻ em/học sinh 10.000 đ; trẻ nhỏ dưới 1,0m miễn phí.
-  included_in_options: false
+pricing_policy:
+  child_free_below_cm: 100
+  child_range_cm: [100, 130]
+  senior_min_age: null
+  senior_requires_id: null
+  student_discount: true
+  note: Người lớn 20.000 đ; trẻ em/học sinh 10.000 đ; trẻ nhỏ dưới 1,0m miễn phí.
 
-extra_costs:
-  - item: hdv_co_do
+options:
+  - id: tham-quan-tieu-chuan
+    name_vi: Tham quan Đền vua Đinh Tiên Hoàng – Đền vua Lê Đại Hành
+    duration_min: 75
+    duration_range: [60, 100]
+    latest_start: "15:45"
+    physical_level: null
+    rain_ok: null
+    is_default: true
+    costs:
+      - cost_type: admission
+        label_vi: Vé vào cổng Khu di tích Cố đô Hoa Lư
+        billing_unit: per_person
+        rounding_rule: exact
+        mandatory: true
+        price_adult: 20000
+        price_child: 10000
+        price_senior: null
+        price_student: 10000
+    highlights:
+      - Đền vua Đinh Tiên Hoàng & long sàng đá
+      - Đền vua Lê Đại Hành & kiến trúc gỗ chạm khắc
+
+ancillary_costs:
+  - cost_type: guide
     label_vi: Thuyết minh viên tại điểm (tuỳ chọn)
-    unit: per_group
+    billing_unit: per_group
+    group_size: 20
+    rounding_rule: ceil
+    mandatory: false
     price_min: 300000
     price_max: 300000
+  - cost_type: parking_motorbike
+    label_vi: Gửi xe máy tại quảng trường Cố đô
+    billing_unit: per_vehicle
+    group_size: 2
+    rounding_rule: ceil
     mandatory: false
+    price_min: 10000
+    price_max: 10000
+  - cost_type: parking_car
+    label_vi: Gửi ô tô tại quảng trường Cố đô
+    billing_unit: per_vehicle
+    group_size: 5
+    rounding_rule: ceil
+    mandatory: false
+    price_min: 20000
+    price_max: 40000
 
-options: []
-
-avg_visit_min: 75
-visit_min_range: [60, 105]
-best_time_of_day:
-  - sang
-  - chieu
-best_months: [1, 2, 3, 4, 10, 11, 12]
+best_time_of_day: [sang, chieu]
+month_scores:
+  1: 4
+  2: 5
+  3: 5
+  4: 5
+  5: 4
+  6: 3
+  7: 3
+  8: 3
+  9: 4
+  10: 5
+  11: 5
+  12: 4
 crowd_pattern:
   weekday: { sang: 2, trua: 1, chieu: 1 }
   weekend: { sang: 3, trua: 2, chieu: 2 }
   holiday: { sang: 3, trua: 3, chieu: 3 }
-  note: Rất đông dịp Lễ hội Hoa Lư (khoảng mùng 8–10 tháng 3 âm lịch).
+queue_wait_min:
+  weekday: 2
+  weekend: 5
+  holiday: 15
+closure_conditions:
+  - condition: storm
+    impact: caution
+    note: Sân ngoài trời ngập cục bộ khi mưa bão lớn; các gian điện vẫn có mái che.
+
 indoor_outdoor: mixed
 physical_level: 1
-suitable_for:
-  - gia_dinh
-  - tre_nho
-  - nguoi_lon_tuoi
-  - cap_doi
-  - nhom_ban
-  - mot_minh
-  - khach_nuoc_ngoai
-not_suitable_for: []
-interests:
-  - lich_su
-  - tam_linh
-  - van_hoa
 rain_ok: true
+suitable_for: [gia_dinh, tre_nho, nguoi_lon_tuoi, cap_doi, nhom_ban, mot_minh, khach_nuoc_ngoai]
+not_suitable_for: []
+accessibility:
+  wheelchair_accessible: true
+  elderly_friendly: true
+  stroller_friendly: true
+  step_count_approx: 10
+  note: Khuôn viên quảng trường và lối đi giữa hai đền bằng phẳng, rất thân thiện với xe lăn và người lớn tuổi.
 popularity: 4
 parking_info: Bãi đỗ xe rộng trước quảng trường Cố đô.
 dress_code: Ăn mặc lịch sự khi vào đền thờ.
-notes: Địa hình bằng phẳng, đi bộ nhẹ nhàng, rất phù hợp người lớn tuổi và gia đình có trẻ nhỏ. Rất gần Động Am Tiên (~1 km) và Tràng An (~4 km).
+notes: Rất gần Động Am Tiên (~1 km) và Tràng An (~4,8 km).
 tips:
-  - Nên ghép Cố đô Hoa Lư + Động Am Tiên + Tràng An trong cùng một buổi hoặc một ngày để tối ưu di chuyển.
+  - Ghép Cố đô Hoa Lư + Động Am Tiên + Tràng An trong cùng một ngày để tối ưu đường đi.
 
 osm_id: way/1362974362
 wikidata_id: Q2421186
@@ -87,7 +157,7 @@ sources:
   osm:
     url: https://www.openstreetmap.org/way/1362974362
     type: osm
-    title: Cố đô Hoa Lư (OpenStreetMap)
+    title: Cố đô Hoa Lư & Đền vua Đinh (OpenStreetMap)
     accessed_at: 2026-12-05
   visitnb:
     url: https://visitninhbinh.com.vn
@@ -101,33 +171,48 @@ sources:
     accessed_at: 2026-12-05
   derived_review:
     type: derived
-    title: Tổng hợp thời lượng (1–1,5h) và độ vận động phẳng (level 1)
+    title: Tổng hợp thời lượng (1–1,5h), địa hình phẳng và mức đông
     accessed_at: 2026-12-05
 
 field_sources:
   coordinates: [osm]
+  entry_points: [osm]
   address: [osm]
-  ticket: [visitnb, ninhbinhbooking]
   open_hours: [ninhbinhbooking]
-  avg_visit_min: [derived_review]
-  physical_level: [derived_review]
+  pricing_policy: [visitnb, ninhbinhbooking]
+  options: [visitnb, ninhbinhbooking]
+  ancillary_costs: [ninhbinhbooking, derived_review]
   crowd_pattern: [derived_review]
-  rain_ok: [derived_review]
+  queue_wait_min: [derived_review]
+  month_scores: [derived_review]
+  accessibility: [derived_review]
+
+field_confidence:
+  coordinates: medium
+  entry_points: medium
+  open_hours: medium
+  costs: medium
+  pricing_policy: medium
+  ancillary_costs: low
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
+  accessibility: medium
 
 meta:
   collected_at: 2026-12-05
   last_verified: null
-  confidence: high
+  confidence: medium
   needs_review: true
   derived_fields:
-    - avg_visit_min
-    - visit_min_range
     - best_time_of_day
+    - month_scores
     - crowd_pattern
+    - queue_wait_min
     - physical_level
     - suitable_for
     - rain_ok
     - popularity
-    - interests
-  review_notes: Kiểm tra mức giảm vé cho người cao tuổi tại quầy vé Cố đô Hoa Lư.
+    - accessibility
+  review_notes: Xác minh mức giảm vé người cao tuổi và phí gửi xe ô tô tại quảng trường Cố đô.
   status: active

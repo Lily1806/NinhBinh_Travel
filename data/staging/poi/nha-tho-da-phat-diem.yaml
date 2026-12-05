@@ -8,10 +8,14 @@ region: ninh_binh_cu
 zone_id: kim_son
 category: lich_su
 tags:
+  - nha_tho
   - kien_truc
+  - kien_truc_co
   - tam_linh
   - lich_su
+  - van_hoa
   - chup_anh
+  - mien_phi
 description_vi: >-
   Quần thể kiến trúc Công giáo xây dựng cuối thế kỷ XIX bằng đá xanh và gỗ lim, kết hợp độc đáo
   giữa bố cục đình chùa truyền thống Việt Nam với kiến trúc thánh đường phương Tây (Phương Đình,
@@ -19,68 +23,120 @@ description_vi: >-
 
 lat: 20.093051
 lon: 106.079435
+entry_points:
+  - id: cong-nha-tho-phat-diem
+    type: main_gate
+    name_vi: Cổng Ao Hồ – Phương Đình Nhà thờ đá Phát Diệm
+    lat: 20.092994
+    lon: 106.079580
+    is_primary: true
+
 address: Khu vực Phát Diệm (Thượng Kiệm / thị trấn Phát Diệm cũ), Tỉnh Ninh Bình
 ward_new: Xã Phát Diệm
 commune_old: Thị trấn Phát Diệm
 district_old: Huyện Kim Sơn
 
+phone: null
+website: null
+booking_url: null
+
 open_hours:
-  default:
-    - ["06:30", "17:30"]
-  note: Cơ sở tôn giáo đang sinh hoạt bình thường; giờ mở có thể thay đổi theo lịch Thánh lễ, nên tránh làm ồn khi đang cử hành lễ.
+  seasons:
+    - name: all_year
+      months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+      weekday: [["06:30", "17:30"]]
+      weekend: [["06:30", "17:30"]]
+      entry_close: "16:30"
+      site_close: "17:30"
+      note: Cơ sở tôn giáo đang sinh hoạt; tránh vào bên trong chụp ảnh khi đang cử hành Thánh lễ.
 
-ticket:
-  adult: 0
-  child: 0
-  senior: 0
-  child_policy: Miễn phí hoàn toàn vé vào cổng.
-  included_in_options: false
+pricing_policy:
+  note: Miễn phí hoàn toàn vé vào cổng cho mọi đối tượng.
 
-extra_costs:
-  - item: gui_xe_phat_diem
-    label_vi: Gửi xe tại khu vực xung quanh nhà thờ (tuỳ chọn)
-    unit: per_vehicle
-    capacity: 2
-    price_min: 5000
-    price_max: 20000
+options:
+  - id: tham-quan-tu-do
+    name_vi: Tham quan quần thể Phương Đình – Nhà thờ Lớn – Nhà thờ Đá
+    duration_min: 75
+    duration_range: [60, 90]
+    latest_start: "16:15"
+    physical_level: null
+    rain_ok: null
+    is_default: true
+    costs:
+      - cost_type: admission
+        label_vi: Vé vào cổng Nhà thờ đá Phát Diệm (miễn phí)
+        billing_unit: per_person
+        rounding_rule: exact
+        mandatory: true
+        price_adult: 0
+        price_child: 0
+        price_senior: 0
+    highlights:
+      - Phương Đình bằng đá xanh và chuông đồng lớn
+      - Nhà thờ Trái tim Đức Mẹ chế tác hoàn toàn bằng đá
+
+ancillary_costs:
+  - cost_type: parking_motorbike
+    label_vi: Gửi xe máy quanh khuôn viên nhà thờ
+    billing_unit: per_vehicle
+    group_size: 2
+    rounding_rule: ceil
     mandatory: false
+    price_min: 5000
+    price_max: 10000
+  - cost_type: parking_car
+    label_vi: Gửi ô tô quanh khuôn viên nhà thờ
+    billing_unit: per_vehicle
+    group_size: 5
+    rounding_rule: ceil
+    mandatory: false
+    price_min: 20000
+    price_max: 30000
 
-options: []
-
-avg_visit_min: 75
-visit_min_range: [60, 90]
-best_time_of_day:
-  - sang
-  - chieu
-best_months: [1, 2, 3, 4, 10, 11, 12]
+best_time_of_day: [sang, chieu]
+month_scores:
+  1: 4
+  2: 4
+  3: 4
+  4: 4
+  5: 4
+  6: 3
+  7: 3
+  8: 3
+  9: 4
+  10: 4
+  11: 5
+  12: 5
 crowd_pattern:
   weekday: { sang: 1, trua: 1, chieu: 1 }
   weekend: { sang: 2, trua: 1, chieu: 2 }
-  holiday: { sang: 2, trua: 2, chieu: 3 }
-  note: Dịp lễ Giáng sinh (24–25/12) cực kỳ đông vào buổi tối.
+  holiday: { sang: 2, trua: 2, chieu: 3, toi: 3 }
+queue_wait_min:
+  weekday: 0
+  weekend: 0
+  holiday: 10
+closure_conditions:
+  - condition: religious_ceremony
+    impact: reduced_service
+    note: Hạn chế tham quan bên trong Nhà thờ Lớn vào khung giờ có Thánh lễ lớn hoặc đêm Giáng sinh 24/12.
+
 indoor_outdoor: mixed
 physical_level: 1
-suitable_for:
-  - gia_dinh
-  - tre_nho
-  - nguoi_lon_tuoi
-  - cap_doi
-  - nhom_ban
-  - mot_minh
-  - khach_nuoc_ngoai
-not_suitable_for: []
-interests:
-  - lich_su
-  - van_hoa
-  - tam_linh
-  - chup_anh
 rain_ok: true
+suitable_for: [gia_dinh, tre_nho, nguoi_lon_tuoi, cap_doi, nhom_ban, mot_minh, khach_nuoc_ngoai]
+not_suitable_for: []
+accessibility:
+  wheelchair_accessible: true
+  elderly_friendly: true
+  stroller_friendly: true
+  step_count_approx: 10
+  note: Sân khuôn viên rộng bằng phẳng, dễ di chuyển cho xe lăn và người cao tuổi.
 popularity: 4
-parking_info: Có chỗ đỗ xe máy và ô tô phía ngoài khuôn viên.
-dress_code: Trang phục lịch sự, kín đáo (quần/váy qua gối, không áo sát nách), giữ trật tự khi vào nhà thờ.
-notes: Cách trung tâm Ninh Bình ~28–30 km (~40–45 phút ô tô), phù hợp chuyến 2–3 ngày hoặc ghép với ẩm thực gỏi cá nhệch Kim Sơn và làng chiếu cói.
+parking_info: Có chỗ gửi xe máy và ô tô phía ngoài cổng.
+dress_code: Trang phục lịch sự, kín đáo (quần/váy qua gối, không áo sát nách), giữ trật tự trong thánh đường.
+notes: Cách trung tâm Ninh Bình ~27 km (~36 phút ô tô); phù hợp lịch trình 2–3 ngày kết hợp ẩm thực Kim Sơn.
 tips:
-  - Rất hợp làm phương án thay thế khi trời mưa nhẹ vì có các nhà thờ và Phương Đình có mái che.
+  - Phương án thay thế rất tốt khi trời mưa nhẹ vì nhiều nhà thờ có mái che.
 
 osm_id: way/161664822
 wikidata_id: Q782099
@@ -99,37 +155,50 @@ sources:
   vietjet:
     url: https://www.vietjetair.com
     type: blog
-    title: Thông tin giá vé miễn phí và giờ mở cửa Nhà thờ đá Phát Diệm
+    title: Thông tin miễn phí vé và giờ mở cửa Nhà thờ đá Phát Diệm
     accessed_at: 2026-12-05
   derived_review:
     type: derived
-    title: Tổng hợp thời lượng tham quan (~1–1,5h), độ vận động phẳng và quy định trang phục
+    title: Tổng hợp thời lượng, mức độ tiếp cận và lưu ý giờ Thánh lễ
     accessed_at: 2026-12-05
 
 field_sources:
   coordinates: [osm, wiki]
+  entry_points: [osm]
   address: [osm]
-  ticket: [vietjet]
   open_hours: [vietjet]
-  avg_visit_min: [derived_review]
-  physical_level: [derived_review]
+  options: [vietjet]
+  ancillary_costs: [derived_review]
   crowd_pattern: [derived_review]
-  rain_ok: [derived_review]
+  queue_wait_min: [derived_review]
+  month_scores: [derived_review]
+  accessibility: [derived_review]
+
+field_confidence:
+  coordinates: medium
+  entry_points: medium
+  open_hours: medium
+  costs: medium
+  ancillary_costs: low
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
+  accessibility: medium
 
 meta:
   collected_at: 2026-12-05
   last_verified: null
-  confidence: high
+  confidence: medium
   needs_review: true
   derived_fields:
-    - avg_visit_min
-    - visit_min_range
     - best_time_of_day
+    - month_scores
     - crowd_pattern
+    - queue_wait_min
     - physical_level
     - suitable_for
     - rain_ok
     - popularity
-    - interests
-  review_notes: Xác nhận tên xã mới chính xác sau sáp nhập 07/2025 (Nominatim hiện ghi Thượng Kiệm) và giờ mở cửa nhà thờ Lớn vào buổi trưa.
+    - accessibility
+  review_notes: Xác nhận tên xã mới chính xác sau 07/2025 (Thượng Kiệm / Phát Diệm) và khung giờ đóng cửa nghỉ trưa của Nhà thờ Lớn nếu có.
   status: active

@@ -28,7 +28,7 @@ def build_matrix(modes: tuple[str, ...] = ("car", "motorbike", "walk")) -> None:
     points: list[tuple[str, float, float]] = list(HUBS)
     with get_conn() as conn:
         with conn.cursor() as cur:
-            for pid, lat, lon in cur.execute("SELECT id, lat, lon FROM poi ORDER BY id").fetchall():
+            for pid, lat, lon in cur.execute("SELECT id, routing_lat, routing_lon FROM poi ORDER BY id").fetchall():
                 points.append((pid, float(lat), float(lon)))
             for zid, lat, lon in cur.execute("SELECT id, lat, lon FROM zone ORDER BY id").fetchall():
                 points.append((f"zone_{zid}", float(lat), float(lon)))

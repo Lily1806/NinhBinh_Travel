@@ -12,7 +12,7 @@ tags:
   - thuyen
   - hang_dong
   - sinh_thai
-  - gia_dinh
+  - nghi_duong
   - chup_anh
 description_vi: >-
   Khu du lịch sinh thái rộng lớn nằm gần Chùa Bích Động, nổi tiếng với vườn chim tự nhiên quy tụ hàng chục
@@ -20,98 +20,152 @@ description_vi: >-
 
 lat: 20.220482
 lon: 105.889196
+entry_points:
+  - id: cong-thung-nham
+    type: main_gate
+    name_vi: Cổng soát vé Khu du lịch sinh thái Thung Nham
+    lat: 20.220377
+    lon: 105.892609
+    is_primary: true
+
 address: Thôn Hải Nham, Phường Nam Hoa Lư, Tỉnh Ninh Bình
 ward_new: Phường Nam Hoa Lư
 commune_old: Xã Ninh Hải
 district_old: Huyện Hoa Lư
 
+phone: "0912 900 887"
+website: https://thungnham.com
+booking_url: https://thungnham.com
+
 open_hours:
-  default:
-    - ["07:00", "22:00"]
-  seasonal:
-    - months: [4, 5, 6, 7, 8, 9, 10]
-      intervals: [["06:30", "22:00"]]
-      note: Mùa hè mở cửa sớm từ 06:30 theo thông báo thungnham.com.
-    - months: [11, 12, 1, 2, 3]
-      intervals: [["07:00", "22:00"]]
-      note: Mùa đông mở cửa từ 07:00.
-  note: Khung ngắm chim về tổ đẹp nhất từ khoảng 16:30–18:00 (tùy mùa).
+  seasons:
+    - name: summer
+      months: [4, 5, 6, 7, 8, 9, 10]
+      weekday: [["06:30", "22:00"]]
+      weekend: [["06:30", "22:00"]]
+      entry_close: "17:00"
+      site_close: "22:00"
+    - name: winter
+      months: [11, 12, 1, 2, 3]
+      weekday: [["07:00", "22:00"]]
+      weekend: [["07:00", "22:00"]]
+      entry_close: "16:30"
+      site_close: "22:00"
 
-ticket:
-  adult: 250000
-  child: 150000
-  senior: null
-  child_policy: Trẻ dưới 1,0m miễn phí; 1,0m–1,3m vé 150.000 đ; trên 1,3m tính vé người lớn 250.000 đ.
-  included_in_options: false
-  note: Vé vào cổng 250.000 đ đã bao gồm vé thuyền Vườn chim (ghép 10–12 khách) và thuyền Hang Bụt (ghép 4–5 khách) cùng các điểm hang, vườn hoa.
-
-extra_costs:
-  - item: xe_dien_thung_nham
-    label_vi: Vé xe điện di chuyển nội khu (tối đa 6 lượt/ngày, tuỳ chọn)
-    unit: per_person
-    price_min: 40000
-    price_max: 40000
-    mandatory: false
-  - item: thuyen_rieng_vuon_chim
-    label_vi: Phụ thu thuê riêng thuyền vườn chim (nếu đoàn dưới 10 khách không muốn ghép)
-    unit: per_boat
-    capacity: 10
-    price_min: 300000
-    price_max: 300000
-    mandatory: false
+pricing_policy:
+  child_free_below_cm: 100
+  child_range_cm: [100, 130]
+  senior_min_age: null
+  senior_requires_id: null
+  note: Trẻ dưới 1,0m miễn phí; 1,0–1,3m vé 150k; trên 1,3m vé 250k (đã gồm thuyền Hang Bụt & thuyền Vườn chim).
 
 options:
   - id: tron-goi-ngam-chim
     name_vi: Tham quan toàn khu + Thuyền Hang Bụt + Thuyền ngắm Vườn chim buổi chiều
     duration_min: 180
     duration_range: [150, 210]
-    physical_level: 2
-    rain_ok: false
+    latest_start_by_season:
+      summer: "15:30"
+      winter: "15:00"
+    physical_level: null
+    rain_ok: null
     is_default: true
-    cost_items:
-      - item: ve_thung_nham
+    costs:
+      - cost_type: admission_boat_combo
         label_vi: Vé tham quan Thung Nham (đã gồm thuyền Hang Bụt & Vườn chim)
-        unit: per_adult
-        price_min: 250000
-        price_max: 250000
+        billing_unit: per_person
+        group_size: 10
+        rounding_rule: shared_with_others
         mandatory: true
+        price_adult: 250000
+        price_child: 150000
+        price_senior: null
+        note: Thuyền Vườn chim ghép 10–12 khách; thuyền Hang Bụt ghép 4–5 khách.
     highlights:
-      - Ngắm đàn chim bay về tổ lúc chiều muộn
+      - Ngắm đàn chim bay về tổ lúc chiều muộn (16:30–17:45)
       - Hang Bụt, Động Vái Giời, cây đa di chuyển
 
-avg_visit_min: 180
-visit_min_range: [150, 240]
-best_time_of_day:
-  - chieu
-  - hoang_hon
-best_months: [3, 4, 5, 8, 9, 10, 11]
+ancillary_costs:
+  - cost_type: electric_car
+    label_vi: Vé xe điện di chuyển nội khu (tối đa 6 lượt/ngày, tuỳ chọn)
+    billing_unit: per_person
+    rounding_rule: exact
+    mandatory: false
+    price_adult: 40000
+    price_child: 40000
+    price_senior: 40000
+  - cost_type: boat_private_surcharge
+    label_vi: Phụ thu thuê riêng thuyền Vườn chim (nếu đoàn < 10 khách không muốn ghép)
+    billing_unit: per_boat
+    group_size: 10
+    rounding_rule: ceil
+    mandatory: false
+    price_min: 300000
+    price_max: 300000
+  - cost_type: parking_motorbike
+    label_vi: Gửi xe máy tại cổng Thung Nham
+    billing_unit: per_vehicle
+    group_size: 2
+    rounding_rule: ceil
+    mandatory: false
+    price_min: 10000
+    price_max: 15000
+  - cost_type: parking_car
+    label_vi: Gửi ô tô tại cổng Thung Nham
+    billing_unit: per_vehicle
+    group_size: 5
+    rounding_rule: ceil
+    mandatory: false
+    price_min: 30000
+    price_max: 50000
+
+best_time_of_day: [chieu, hoang_hon]
+month_scores:
+  1: 3
+  2: 4
+  3: 4
+  4: 5
+  5: 5
+  6: 4
+  7: 3
+  8: 4
+  9: 5
+  10: 5
+  11: 5
+  12: 4
 crowd_pattern:
-  weekday: { sang: 1, trua: 1, chieu: 2 }
-  weekend: { sang: 2, trua: 2, chieu: 3 }
-  holiday: { sang: 3, trua: 3, chieu: 3 }
-  note: Đông nhất vào cuối giờ chiều lúc du khách tập trung xem chim về tổ.
+  weekday: { sang: 1, trua: 1, chieu: 2, hoang_hon: 2 }
+  weekend: { sang: 2, trua: 2, chieu: 3, hoang_hon: 3 }
+  holiday: { sang: 3, trua: 3, chieu: 3, hoang_hon: 3 }
+queue_wait_min:
+  weekday: 5
+  weekend: 15
+  holiday: 30
+closure_conditions:
+  - condition: storm
+    impact: closed
+    note: Tạm dừng thuyền vườn chim và Hang Bụt khi có bão lớn.
+  - condition: heavy_rain
+    impact: reduced_service
+    note: Chim ít bay về tổ khi mưa to và đường lên Động Vái Giời trơn.
+
 indoor_outdoor: outdoor
 physical_level: 2
-suitable_for:
-  - gia_dinh
-  - tre_nho
-  - nguoi_lon_tuoi
-  - cap_doi
-  - nhom_ban
-  - mot_minh
-  - khach_nuoc_ngoai
-not_suitable_for: []
-interests:
-  - thien_nhien
-  - chup_anh
-  - nghi_duong
 rain_ok: false
+suitable_for: [gia_dinh, tre_nho, nguoi_lon_tuoi, cap_doi, nhom_ban, mot_minh, khach_nuoc_ngoai]
+not_suitable_for: []
+accessibility:
+  wheelchair_accessible: false
+  elderly_friendly: true
+  stroller_friendly: true
+  step_count_approx: 50
+  note: Đường nội khu có xe điện hỗ trợ; chỉ riêng Động Vái Giời phải leo ~439 bậc (có thể bỏ qua với người lớn tuổi).
 popularity: 4
 parking_info: Bãi đỗ xe rộng trước cổng Khu du lịch Thung Nham.
-notes: Trong khu du lịch có luôn resort/lưu trú và nhà hàng, thuận tiện cho gia đình có trẻ nhỏ nghỉ trưa hoặc ở lại qua đêm.
+notes: Có khu resort và nhà hàng ngay bên trong, thuận tiện cho gia đình có trẻ nhỏ nghỉ trưa.
 tips:
-  - Nên sắp xếp Thung Nham vào buổi chiều (bắt đầu khoảng 14:00–14:30) để kết thúc đúng khung giờ chim bay về tổ (16:30–17:45).
-  - Nếu có người lớn tuổi hoặc trẻ nhỏ, nên mua thêm vé xe điện nội khu (40.000 đ/người).
+  - Sắp xếp vào buổi chiều (14:00–17:45) để kịp ngắm đàn chim bay về tổ.
+  - Gia đình có trẻ nhỏ/người lớn tuổi nên mua thêm vé xe điện nội khu (40.000 đ/người).
 
 osm_id: way/1362964177
 
@@ -119,12 +173,12 @@ sources:
   osm:
     url: https://www.openstreetmap.org/way/1362964177
     type: osm
-    title: Khu du lịch sinh thái Thung Nham (OpenStreetMap)
+    title: Khu du lịch sinh thái Thung Nham & Thung Nham Resort (OpenStreetMap)
     accessed_at: 2026-12-05
   official:
     url: https://thungnham.com
     type: official
-    title: Trang chính thức Khu du lịch sinh thái Thung Nham – bảng giá 250k, xe điện 40k, giờ mở cửa
+    title: Trang chính thức Thung Nham – giá vé 250k, xe điện 40k, giờ mở cửa, hotline 0912 900 887
     accessed_at: 2026-12-05
   visitnb:
     url: https://visitninhbinh.com.vn
@@ -133,35 +187,49 @@ sources:
     accessed_at: 2026-12-05
   derived_review:
     type: derived
-    title: Tổng hợp thời lượng tham quan (2,5–3,5h) và khung giờ ngắm chim về tổ
+    title: Tổng hợp thời lượng, khung ngắm chim về tổ và mức độ tiếp cận
     accessed_at: 2026-12-05
 
 field_sources:
   coordinates: [osm]
+  entry_points: [osm]
   address: [osm]
-  ticket: [official, visitnb]
-  extra_costs: [official]
+  phone: [official]
   open_hours: [official]
-  avg_visit_min: [derived_review]
-  physical_level: [derived_review]
+  pricing_policy: [official, visitnb]
+  options: [official, visitnb]
+  ancillary_costs: [official, derived_review]
   crowd_pattern: [derived_review]
-  rain_ok: [derived_review]
+  queue_wait_min: [derived_review]
+  month_scores: [derived_review]
+  accessibility: [derived_review]
+
+field_confidence:
+  coordinates: medium
+  entry_points: medium
+  open_hours: medium
+  costs: medium
+  pricing_policy: medium
+  ancillary_costs: medium
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
+  accessibility: low
 
 meta:
   collected_at: 2026-12-05
   last_verified: null
-  confidence: high
+  confidence: medium
   needs_review: true
   derived_fields:
-    - avg_visit_min
-    - visit_min_range
     - best_time_of_day
-    - best_months
+    - month_scores
     - crowd_pattern
+    - queue_wait_min
     - physical_level
     - suitable_for
     - rain_ok
     - popularity
-    - interests
-  review_notes: Kiểm tra giờ chuyến thuyền vườn chim cuối cùng trong ngày (thường khoảng 17:30–18:00).
+    - accessibility
+  review_notes: Kiểm tra giờ chuyến thuyền vườn chim cuối cùng mùa hè/đông và phí gửi xe ô tô tại cổng.
   status: active

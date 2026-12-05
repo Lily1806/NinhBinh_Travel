@@ -14,6 +14,7 @@ tags:
   - chup_anh
   - hoang_hon
   - vooc_mong_trang
+  - nghi_duong
 description_vi: >-
   Khu bảo tồn đất ngập nước lớn nhất đồng bằng Bắc Bộ, được mệnh danh là "vịnh không sóng"
   với mặt nước phẳng như gương phản chiếu núi đá vôi. Là nơi sinh sống của quần thể voọc mông trắng
@@ -21,99 +22,143 @@ description_vi: >-
 
 lat: 20.375278
 lon: 105.860000
+entry_points:
+  - id: ben-thuyen-van-long
+    type: boat_pier
+    name_vi: Bến thuyền Đầm Vân Long (Tập Ninh, Gia Vân)
+    lat: 20.375278
+    lon: 105.860000
+    is_primary: true
+
 address: Thôn Tập Ninh, Xã Gia Vân, Tỉnh Ninh Bình
 ward_new: Xã Gia Vân
 commune_old: Xã Gia Vân
 district_old: Huyện Gia Viễn
 
+phone: null
+website: https://dulichvanlong.vn
+booking_url: null
+
 open_hours:
-  default:
-    - ["07:00", "17:00"]
-  last_entry: "16:00"
-  seasonal:
-    - months: [11, 12, 1, 2]
-      intervals: [["07:30", "16:30"]]
-      last_entry: "15:30"
-      note: Mùa đông trời tối sớm nên bến đò nghỉ sớm hơn.
-  note: Nên đến trước 16:00 (mùa hè) hoặc 15:30 (mùa đông) để kịp chuyến đò cuối.
+  seasons:
+    - name: summer
+      months: [4, 5, 6, 7, 8, 9, 10]
+      weekday: [["07:00", "17:00"]]
+      weekend: [["07:00", "17:00"]]
+      entry_close: "16:00"
+      site_close: "18:00"
+    - name: winter
+      months: [11, 12, 1, 2, 3]
+      weekday: [["07:30", "16:30"]]
+      weekend: [["07:30", "16:30"]]
+      entry_close: "15:30"
+      site_close: "17:30"
 
-ticket:
-  adult: 20000
-  child: 0
-  senior: null
-  child_policy: Vé thắng cảnh 20.000 đ/người lớn; trẻ em nhỏ (dưới 1,0m–1,2m) miễn phí.
-  included_in_options: false
-
-extra_costs:
-  - item: thue_do_van_long
-    label_vi: Vé thuyền nan chèo tay Đầm Vân Long (2–4 khách/đò)
-    unit: per_boat
-    capacity: 2
-    price_min: 80000
-    price_max: 100000
-    mandatory: true
-    note: Nguồn ghi dao động 80.000–100.000 đ/đò (hoặc ~100.000 đ/người ghép thuyền); tổng ~100–120k/người. Cần xác minh bảng giá tại bến.
+pricing_policy:
+  child_free_below_cm: 100
+  child_range_cm: null
+  senior_min_age: null
+  senior_requires_id: null
+  note: Vé thắng cảnh 20.000 đ/người; thuyền nan tính theo thuyền (tối đa 2 người lớn/thuyền).
 
 options:
   - id: thuyen-van-long
     name_vi: Đi thuyền nan khám phá Đầm Vân Long – Hang Cá (~1–1,5h)
     duration_min: 80
     duration_range: [60, 90]
-    physical_level: 1
-    rain_ok: false
+    latest_start_by_season:
+      summer: "16:00"
+      winter: "15:30"
+    physical_level: null
+    rain_ok: null
     is_default: true
-    cost_items:
-      - item: ve_thang_canh
-        label_vi: Vé thắng cảnh Vân Long
-        unit: per_adult
-        price_min: 20000
-        price_max: 20000
+    costs:
+      - cost_type: admission
+        label_vi: Vé thắng cảnh Khu bảo tồn Vân Long
+        billing_unit: per_person
+        rounding_rule: exact
         mandatory: true
-      - item: thue_do_van_long
-        label_vi: Thuyền nan Đầm Vân Long
-        unit: per_boat
-        capacity: 2
-        price_min: 100000
+        price_adult: 20000
+        price_child: 0
+        price_senior: null
+      - cost_type: boat
+        label_vi: Vé thuê thuyền nan Đầm Vân Long
+        billing_unit: per_boat
+        group_size: 2
+        rounding_rule: ceil
+        mandatory: true
+        price_min: 80000
         price_max: 100000
-        mandatory: true
+        note: Tính theo chuyến đò (2 khách lớn/đò; khách lẻ 1 người vẫn tính 1 đò). Cần xác minh giá mới nhất tại bến.
     highlights:
       - Mặt nước phẳng phản chiếu núi Mèo Cào
       - Ngắm voọc mông trắng và chim về tổ lúc chiều tà
 
-avg_visit_min: 85
-visit_min_range: [60, 105]
-best_time_of_day:
-  - sang_som
-  - chieu
-  - hoang_hon
-best_months: [1, 2, 3, 4, 10, 11, 12]
+ancillary_costs:
+  - cost_type: parking_motorbike
+    label_vi: Gửi xe máy tại bến thuyền Vân Long
+    billing_unit: per_vehicle
+    group_size: 2
+    rounding_rule: ceil
+    mandatory: false
+    price_min: 10000
+    price_max: 10000
+  - cost_type: parking_car
+    label_vi: Gửi ô tô tại bến thuyền Vân Long
+    billing_unit: per_vehicle
+    group_size: 5
+    rounding_rule: ceil
+    mandatory: false
+    price_min: 20000
+    price_max: 30000
+
+best_time_of_day: [sang_som, chieu, hoang_hon]
+month_scores:
+  1: 5
+  2: 5
+  3: 4
+  4: 4
+  5: 3
+  6: 3
+  7: 2
+  8: 2
+  9: 3
+  10: 5
+  11: 5
+  12: 5
 crowd_pattern:
-  weekday: { sang: 1, trua: 1, chieu: 1 }
-  weekend: { sang: 2, trua: 1, chieu: 2 }
-  holiday: { sang: 2, trua: 2, chieu: 2 }
-  note: Yên bình và ít đông hơn nhiều so với Tràng An và Tam Cốc.
+  weekday: { sang_som: 1, sang: 1, trua: 1, chieu: 1, hoang_hon: 2 }
+  weekend: { sang_som: 1, sang: 2, trua: 1, chieu: 2, hoang_hon: 2 }
+  holiday: { sang_som: 2, sang: 2, trua: 2, chieu: 2, hoang_hon: 3 }
+queue_wait_min:
+  weekday: 5
+  weekend: 10
+  holiday: 20
+closure_conditions:
+  - condition: heavy_rain
+    impact: reduced_service
+    note: Thuyền nan mở không mái che; mưa lớn làm giảm trải nghiệm và hạn chế ra đầm.
+  - condition: storm
+    impact: closed
+    note: Tạm dừng đò khi có giông gió lớn.
+
 indoor_outdoor: outdoor
 physical_level: 1
-suitable_for:
-  - gia_dinh
-  - tre_nho
-  - nguoi_lon_tuoi
-  - cap_doi
-  - nhom_ban
-  - mot_minh
-  - khach_nuoc_ngoai
-not_suitable_for: []
-interests:
-  - thien_nhien
-  - chup_anh
-  - nghi_duong
 rain_ok: false
+suitable_for: [gia_dinh, tre_nho, nguoi_lon_tuoi, cap_doi, nhom_ban, mot_minh, khach_nuoc_ngoai]
+not_suitable_for: []
+accessibility:
+  wheelchair_accessible: false
+  elderly_friendly: true
+  stroller_friendly: false
+  step_count_approx: 5
+  note: Chỉ cần bước lên xuống thuyền nan từ bờ đê; không cần đi bộ nhiều.
 popularity: 4
 parking_info: Bãi đỗ xe ngay cạnh bến thuyền Vân Long.
-notes: Thuyền nan mở hoàn toàn, không mái che; không lý tưởng khi mưa lớn hoặc nắng trưa gắt.
+notes: Yên tĩnh, ít thương mại hoá hơn Tràng An và Tam Cốc.
 tips:
-  - Khung giờ 15:30–17:00 có cơ hội cao nhất thấy voọc mông trắng và đàn cò về tổ.
-  - Mùa đông có sương sớm trên mặt đầm rất đẹp cho chụp ảnh.
+  - Khung giờ 15:30–17:00 có xác suất cao nhất ngắm voọc mông trắng và đàn cò về tổ.
+  - Mùa đông có sương sớm trên mặt đầm rất đẹp.
 
 osm_id: relation/13552106
 
@@ -131,23 +176,35 @@ sources:
   vinabooker:
     url: https://vinabooker.com
     type: blog
-    title: Cập nhật giá vé thắng cảnh 20k + vé đò 80–100k và giờ mở cửa Vân Long
+    title: Giá vé thắng cảnh 20k + vé đò 80–100k và giờ mở cửa mùa hè/đông Vân Long
     accessed_at: 2026-12-05
   derived_review:
     type: derived
-    title: Tổng hợp thời điểm ngắm chim/voọc, độ vận động và mức đông
+    title: Tổng hợp thời điểm ngắm voọc/chim, queue_wait_min và month_scores
     accessed_at: 2026-12-05
 
 field_sources:
   coordinates: [osm]
+  entry_points: [dulichvanlong]
   address: [osm]
-  ticket: [dulichvanlong, vinabooker]
-  extra_costs: [dulichvanlong, vinabooker]
   open_hours: [vinabooker]
-  avg_visit_min: [derived_review]
-  physical_level: [derived_review]
+  pricing_policy: [dulichvanlong, vinabooker]
+  options: [dulichvanlong, vinabooker]
+  ancillary_costs: [derived_review]
   crowd_pattern: [derived_review]
-  rain_ok: [derived_review]
+  queue_wait_min: [derived_review]
+  month_scores: [derived_review]
+
+field_confidence:
+  coordinates: medium
+  entry_points: low
+  open_hours: medium
+  costs: low
+  pricing_policy: low
+  ancillary_costs: low
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
 
 meta:
   collected_at: 2026-12-05
@@ -155,14 +212,14 @@ meta:
   confidence: medium
   needs_review: true
   derived_fields:
-    - avg_visit_min
-    - visit_min_range
     - best_time_of_day
+    - month_scores
     - crowd_pattern
+    - queue_wait_min
     - physical_level
     - suitable_for
     - rain_ok
     - popularity
-    - interests
-  review_notes: Xác minh cách tính vé đò Vân Long (theo thuyền 2 khách hay theo người) và tọa độ chính xác của bến thuyền khi duyệt.
+    - accessibility
+  review_notes: Xác minh bảng giá đò tại bến Tập Ninh (80k hay 100k/đò, tối đa 2 hay 4 khách) và tọa độ chính xác của quầy vé bến thuyền.
   status: active

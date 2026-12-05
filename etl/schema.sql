@@ -1,5 +1,5 @@
--- Schema PostgreSQL 16 cho hệ thống AI cá nhân hoá hành trình du lịch Ninh Bình
--- Tương thích chạy trực tiếp trên PostgreSQL 16 (không bắt buộc PostGIS), sẵn sàng mở rộng.
+-- Schema PostgreSQL 16 (v2) cho hệ thống AI cá nhân hoá hành trình du lịch Ninh Bình
+-- Chuẩn hoá rõ 3 bảng: `poi`, `poi_option`, `poi_cost` (một nguồn giá duy nhất).
 
 CREATE OR REPLACE FUNCTION haversine_km(
     lat1 double precision,
@@ -27,89 +27,121 @@ CREATE TABLE IF NOT EXISTS zone (
     note            text
 );
 
--- 2. Điểm tham quan (POI)
+-- 2. Điểm tham quan (POI) — không lặp cột giá vé (giá nằm ở bảng `poi_cost`)
 CREATE TABLE IF NOT EXISTS poi (
-    id                text PRIMARY KEY,
-    parent_id         text REFERENCES poi(id) ON DELETE SET NULL,
-    name_vi           text NOT NULL,
-    name_en           text,
-    aliases           text[] NOT NULL DEFAULT '{}',
-    region            text NOT NULL DEFAULT 'ninh_binh_cu',
-    zone_id           text REFERENCES zone(id) ON DELETE SET NULL,
-    category          text NOT NULL,
-    tags              text[] NOT NULL DEFAULT '{}',
-    description_vi    text,
+    id                  text PRIMARY KEY,
+    parent_id           text REFERENCES poi(id) ON DELETE SET NULL,
+    name_vi             text NOT NULL,
+    name_en             text,
+    aliases             text[] NOT NULL DEFAULT '{}',
+    region              text NOT NULL DEFAULT 'ninh_binh_cu',
+    zone_id             text REFERENCES zone(id) ON DELETE SET NULL,
+    category            text NOT NULL,
+    tags                text[] NOT NULL DEFAULT '{}',
+    description_vi      text,
 
-    lat               double precision NOT NULL,
-    lon               double precision NOT NULL,
-    address           text,
-    ward_new          text,
-    commune_old       text,
-    district_old      text,
+    lat                 double precision NOT NULL,
+    lon                 double precision NOT NULL,
+    routing_lat         double precision NOT NULL,
+    routing_lon         double precision NOT NULL,
+    entry_points        jsonb NOT NULL DEFAULT '[]'::jsonb,
+    address             text,
+    ward_new            text,
+    commune_old         text,
+    district_old        text,
 
-    open_hours        jsonb NOT NULL,
-    ticket_adult      integer,
-    ticket_child      integer,
-    ticket_senior     integer,
-    ticket_meta       jsonb NOT NULL DEFAULT '{}'::jsonb,
-    extra_costs       jsonb NOT NULL DEFAULT '[]'::jsonb,
+    phone               text,
+    website             text,
+    booking_url         text,
 
-    avg_visit_min     integer,
-    visit_min_range   integer[],
-    best_time_of_day  text[] NOT NULL DEFAULT '{}',
-    best_months       integer[] NOT NULL DEFAULT '{}',
-    crowd_pattern     jsonb,
-    indoor_outdoor    text,
-    physical_level    integer CHECK (physical_level IS NULL OR (physical_level BETWEEN 1 AND 5)),
-    suitable_for      text[] NOT NULL DEFAULT '{}',
-    not_suitable_for  text[] NOT NULL DEFAULT '{}',
-    interests         text[] NOT NULL DEFAULT '{}',
-    rain_ok           boolean,
-    popularity        integer CHECK (popularity IS NULL OR (popularity BETWEEN 1 AND 5)),
-    parking_info      text,
-    dress_code        text,
-    notes             text,
-    tips              text[] NOT NULL DEFAULT '{}',
+    open_hours          jsonb NOT NULL,
+    pricing_policy      jsonb NOT NULL DEFAULT '{}'::jsonb,
+    best_time_of_day    text[] NOT NULL DEFAULT '{}',
+    month_scores        jsonb NOT NULL DEFAULT '{}'::jsonb,
+    crowd_pattern       jsonb,
+    queue_wait_min      jsonb,
+    closure_conditions  jsonb NOT NULL DEFAULT '[]'::jsonb,
 
-    osm_id            text,
-    wikidata_id       text,
-    google_place_id   text,
+    indoor_outdoor      text,
+    physical_level      integer NOT NULL CHECK (physical_level BETWEEN 1 AND 5),
+    rain_ok             boolean NOT NULL,
+    suitable_for        text[] NOT NULL DEFAULT '{}',
+    not_suitable_for    text[] NOT NULL DEFAULT '{}',
+    accessibility       jsonb NOT NULL DEFAULT '{}'::jsonb,
+    popularity          integer NOT NULL CHECK (popularity BETWEEN 1 AND 5),
+    parking_info        text,
+    dress_code          text,
+    notes               text,
+    tips                text[] NOT NULL DEFAULT '{}',
 
-    -- Provenance & metadata
-    source_url        text,
-    source_type       text,
-    sources           jsonb NOT NULL DEFAULT '{}'::jsonb,
-    field_sources     jsonb NOT NULL DEFAULT '{}'::jsonb,
-    derived_fields    text[] NOT NULL DEFAULT '{}',
-    collected_at      date NOT NULL,
-    last_verified     date,
-    confidence        text NOT NULL CHECK (confidence IN ('high', 'medium', 'low')),
-    needs_review      boolean NOT NULL DEFAULT true,
-    review_notes      text,
-    status            text NOT NULL DEFAULT 'active'
+    osm_id              text,
+    wikidata_id         text,
+    google_place_id     text,
+
+    -- Provenance & field-level confidence
+    source_url          text,
+    source_type         text,
+    sources             jsonb NOT NULL DEFAULT '{}'::jsonb,
+    field_sources       jsonb NOT NULL DEFAULT '{}'::jsonb,
+    field_confidence    jsonb NOT NULL DEFAULT '{}'::jsonb,
+    derived_fields      text[] NOT NULL DEFAULT '{}',
+    collected_at        date NOT NULL,
+    last_verified       date,
+    confidence          text NOT NULL CHECK (confidence IN ('high', 'medium', 'low')),
+    needs_review        boolean NOT NULL DEFAULT true,
+    review_notes        text,
+    status              text NOT NULL DEFAULT 'active',
+
+    CHECK (confidence <> 'high' OR last_verified IS NOT NULL),
+    CHECK (confidence <> 'low' OR needs_review = true)
 );
 
 CREATE INDEX IF NOT EXISTS idx_poi_region ON poi(region);
 CREATE INDEX IF NOT EXISTS idx_poi_zone ON poi(zone_id);
 CREATE INDEX IF NOT EXISTS idx_poi_category ON poi(category);
 
--- 3. Biến thể hoạt động trong một POI (tuyến thuyền, leo đỉnh / không leo, xe điện...)
+-- 3. Biến thể tham quan của POI (kế thừa physical_level và rain_ok từ poi nếu NULL)
 CREATE TABLE IF NOT EXISTS poi_option (
-    id              text NOT NULL,
-    poi_id          text NOT NULL REFERENCES poi(id) ON DELETE CASCADE,
-    name_vi         text NOT NULL,
-    duration_min    integer,
-    duration_range  integer[],
-    physical_level  integer CHECK (physical_level IS NULL OR (physical_level BETWEEN 1 AND 5)),
-    rain_ok         boolean,
-    cost_items      jsonb NOT NULL DEFAULT '[]'::jsonb,
-    highlights      text[] NOT NULL DEFAULT '{}',
-    is_default      boolean NOT NULL DEFAULT false,
-    note            text,
+    poi_id                  text NOT NULL REFERENCES poi(id) ON DELETE CASCADE,
+    id                      text NOT NULL,
+    name_vi                 text NOT NULL,
+    duration_min            integer NOT NULL CHECK (duration_min > 0),
+    duration_range          integer[],
+    latest_start            text,
+    latest_start_by_season  jsonb NOT NULL DEFAULT '{}'::jsonb,
+    physical_level          integer CHECK (physical_level IS NULL OR (physical_level BETWEEN 1 AND 5)),
+    rain_ok                 boolean,
+    highlights              text[] NOT NULL DEFAULT '{}',
+    is_default              boolean NOT NULL DEFAULT false,
+    note                    text,
     PRIMARY KEY (poi_id, id)
 );
 
--- 4. Nhà hàng / quán ăn
+-- 4. Bảng chi phí chuẩn hoá (option_id NULL = phụ phí cấp POI như gửi xe/HDV; có option_id = giá của option)
+CREATE TABLE IF NOT EXISTS poi_cost (
+    id              serial PRIMARY KEY,
+    poi_id          text NOT NULL REFERENCES poi(id) ON DELETE CASCADE,
+    option_id       text,
+    cost_type       text NOT NULL,
+    label_vi        text NOT NULL,
+    billing_unit    text NOT NULL,
+    group_size      integer CHECK (group_size IS NULL OR group_size >= 1),
+    rounding_rule   text NOT NULL DEFAULT 'exact',
+    mandatory       boolean NOT NULL DEFAULT true,
+    price_adult     integer CHECK (price_adult IS NULL OR price_adult >= 0),
+    price_child     integer CHECK (price_child IS NULL OR price_child >= 0),
+    price_senior    integer CHECK (price_senior IS NULL OR price_senior >= 0),
+    price_student   integer CHECK (price_student IS NULL OR price_student >= 0),
+    price_min       integer CHECK (price_min IS NULL OR price_min >= 0),
+    price_max       integer CHECK (price_max IS NULL OR price_max >= 0),
+    note            text,
+    FOREIGN KEY (poi_id, option_id) REFERENCES poi_option(poi_id, id) ON DELETE CASCADE
+);
+
+CREATE INDEX IF NOT EXISTS idx_poi_cost_poi ON poi_cost(poi_id);
+CREATE INDEX IF NOT EXISTS idx_poi_cost_opt ON poi_cost(poi_id, option_id);
+
+-- 5. Nhà hàng / quán ăn
 CREATE TABLE IF NOT EXISTS restaurant (
     id                    text PRIMARY KEY,
     name                  text NOT NULL,
@@ -140,6 +172,7 @@ CREATE TABLE IF NOT EXISTS restaurant (
     source_type           text,
     sources               jsonb NOT NULL DEFAULT '{}'::jsonb,
     field_sources         jsonb NOT NULL DEFAULT '{}'::jsonb,
+    field_confidence      jsonb NOT NULL DEFAULT '{}'::jsonb,
     derived_fields        text[] NOT NULL DEFAULT '{}',
     collected_at          date NOT NULL,
     last_verified         date,
@@ -151,7 +184,7 @@ CREATE TABLE IF NOT EXISTS restaurant (
 
 CREATE INDEX IF NOT EXISTS idx_restaurant_zone ON restaurant(zone_id);
 
--- 5. Cơ sở lưu trú
+-- 6. Cơ sở lưu trú
 CREATE TABLE IF NOT EXISTS lodging (
     id                    text PRIMARY KEY,
     name                  text NOT NULL,
@@ -181,6 +214,7 @@ CREATE TABLE IF NOT EXISTS lodging (
     source_type           text,
     sources               jsonb NOT NULL DEFAULT '{}'::jsonb,
     field_sources         jsonb NOT NULL DEFAULT '{}'::jsonb,
+    field_confidence      jsonb NOT NULL DEFAULT '{}'::jsonb,
     derived_fields        text[] NOT NULL DEFAULT '{}',
     collected_at          date NOT NULL,
     last_verified         date,
@@ -192,7 +226,7 @@ CREATE TABLE IF NOT EXISTS lodging (
 
 CREATE INDEX IF NOT EXISTS idx_lodging_zone ON lodging(zone_id);
 
--- 6. Ma trận di chuyển
+-- 7. Ma trận di chuyển
 CREATE TABLE IF NOT EXISTS travel_matrix (
     from_id         text NOT NULL,
     to_id           text NOT NULL,
@@ -205,13 +239,14 @@ CREATE TABLE IF NOT EXISTS travel_matrix (
     PRIMARY KEY (from_id, to_id, mode)
 );
 
--- 7. Mô hình chi phí chung
+-- 8. Mô hình chi phí chung
 CREATE TABLE IF NOT EXISTS cost_model (
     id              text PRIMARY KEY,
     category        text NOT NULL,
     label_vi        text NOT NULL,
-    unit            text NOT NULL,
-    capacity        integer,
+    billing_unit    text NOT NULL,
+    group_size      integer,
+    rounding_rule   text NOT NULL DEFAULT 'ceil',
     price_min       integer,
     price_max       integer,
     conditions      text,
@@ -219,13 +254,14 @@ CREATE TABLE IF NOT EXISTS cost_model (
     source_type     text,
     sources         jsonb NOT NULL DEFAULT '{}'::jsonb,
     field_sources   jsonb NOT NULL DEFAULT '{}'::jsonb,
+    field_confidence jsonb NOT NULL DEFAULT '{}'::jsonb,
     collected_at    date NOT NULL,
     last_verified   date,
     confidence      text NOT NULL CHECK (confidence IN ('high', 'medium', 'low')),
     needs_review    boolean NOT NULL DEFAULT true
 );
 
--- 8. Mùa vụ & lễ hội
+-- 9. Mùa vụ & lễ hội
 CREATE TABLE IF NOT EXISTS season_event (
     id              text PRIMARY KEY,
     name_vi         text NOT NULL,
@@ -240,13 +276,14 @@ CREATE TABLE IF NOT EXISTS season_event (
     source_type     text,
     sources         jsonb NOT NULL DEFAULT '{}'::jsonb,
     field_sources   jsonb NOT NULL DEFAULT '{}'::jsonb,
+    field_confidence jsonb NOT NULL DEFAULT '{}'::jsonb,
     collected_at    date NOT NULL,
     last_verified   date,
     confidence      text NOT NULL CHECK (confidence IN ('high', 'medium', 'low')),
     needs_review    boolean NOT NULL DEFAULT true
 );
 
--- 9. Khí hậu trung bình theo tháng
+-- 10. Khí hậu trung bình theo tháng
 CREATE TABLE IF NOT EXISTS weather_climate (
     month           integer PRIMARY KEY CHECK (month BETWEEN 1 AND 12),
     region          text NOT NULL DEFAULT 'ninh_binh_cu',
@@ -262,7 +299,7 @@ CREATE TABLE IF NOT EXISTS weather_climate (
     collected_at    date NOT NULL
 );
 
--- 10. Lịch ngày lễ dương lịch (2026-2028)
+-- 11. Lịch ngày lễ dương lịch (2026-2028)
 CREATE TABLE IF NOT EXISTS holiday_calendar (
     date            date PRIMARY KEY,
     name            text NOT NULL,
@@ -271,7 +308,7 @@ CREATE TABLE IF NOT EXISTS holiday_calendar (
     note            text
 );
 
--- 11. Lịch xe khách / tàu Hà Nội - Ninh Bình
+-- 12. Lịch xe khách / tàu Hà Nội - Ninh Bình
 CREATE TABLE IF NOT EXISTS transport_schedule (
     id              text PRIMARY KEY,
     mode            text NOT NULL,
@@ -286,7 +323,7 @@ CREATE TABLE IF NOT EXISTS transport_schedule (
     last_verified   date
 );
 
--- 12. Hồ sơ persona & lịch trình tham chiếu
+-- 13. Hồ sơ persona & lịch trình tham chiếu
 CREATE TABLE IF NOT EXISTS persona_test_case (
     id                  text PRIMARY KEY,
     title               text NOT NULL,
@@ -298,7 +335,7 @@ CREATE TABLE IF NOT EXISTS persona_test_case (
     notes               text
 );
 
--- 13. Log yêu cầu & phản hồi (ẩn danh, phục vụ nghiên cứu sau này)
+-- 14. Log yêu cầu & phản hồi (ẩn danh)
 CREATE TABLE IF NOT EXISTS request_log (
     id              uuid PRIMARY KEY,
     created_at      timestamptz NOT NULL DEFAULT now(),

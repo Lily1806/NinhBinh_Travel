@@ -14,115 +14,155 @@ tags:
   - hoang_hon
   - binh_minh
   - sen
+  - phieu_luu
 description_vi: >-
   Điểm ngắm toàn cảnh thung lũng Tam Cốc nổi tiếng nhất Ninh Bình với gần 500 bậc đá dẫn lên
   đỉnh Ngọa Long có tượng rồng đá. Dưới chân núi có Hang Múa, đầm sen nở rộ vào tháng 6–7 và tiểu cảnh chụp ảnh.
 
 lat: 20.228670
 lon: 105.935161
+entry_points:
+  - id: cong-hang-mua
+    type: main_gate
+    name_vi: Cổng soát vé Khu du lịch Hang Múa
+    lat: 20.228670
+    lon: 105.935161
+    is_primary: true
+
 address: Thôn Khê Đầu Hạ, Phường Nam Hoa Lư, Tỉnh Ninh Bình
 ward_new: Phường Nam Hoa Lư
 commune_old: Xã Ninh Xuân
 district_old: Huyện Hoa Lư
 
+phone: "0378 699 330"
+website: https://hangmua.vn
+booking_url: null
+
 open_hours:
-  default:
-    - ["06:00", "19:00"]
-  note: Mở cửa tất cả các ngày kể cả lễ, Tết.
+  seasons:
+    - name: all_year
+      months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+      weekday: [["06:00", "19:00"]]
+      weekend: [["06:00", "19:00"]]
+      entry_close: "18:00"
+      site_close: "19:00"
 
-ticket:
-  adult: 150000
-  child: 150000
-  senior: null
-  child_policy: Trẻ em cao dưới 1,0m miễn phí; cao trên 1,0m tính như vé phổ thông (150.000 đ).
-  included_in_options: false
-  note: Giá vé cập nhật 2025–2026 là 150.000 đ/người (tăng so với mức 100.000 đ trước đây); cần xác nhận lại khi duyệt.
-
-extra_costs:
-  - item: gui_xe_may
-    label_vi: Phí gửi xe máy (bãi chính thức)
-    unit: per_vehicle
-    capacity: 2
-    price_min: 10000
-    price_max: 15000
-    mandatory: false
-  - item: gui_o_to
-    label_vi: Phí gửi ô tô
-    unit: per_vehicle
-    capacity: 7
-    price_min: 30000
-    price_max: 50000
-    mandatory: false
+pricing_policy:
+  child_free_below_cm: 100
+  child_range_cm: null
+  senior_min_age: null
+  senior_requires_id: null
+  note: Trẻ cao dưới 1,0m miễn phí; cao từ 1,0m trở lên tính vé phổ thông (150.000 đ).
 
 options:
   - id: leo-dinh-ngoa-long
     name_vi: Leo ~500 bậc đá lên đỉnh Ngọa Long + đầm sen dưới chân núi
     duration_min: 90
     duration_range: [75, 120]
-    physical_level: 4
-    rain_ok: false
+    latest_start: "17:15"
+    physical_level: null
+    rain_ok: null
     is_default: true
-    cost_items:
-      - item: ve_hang_mua
+    costs:
+      - cost_type: admission
         label_vi: Vé vào cổng Hang Múa
-        unit: per_adult
-        price_min: 150000
-        price_max: 150000
+        billing_unit: per_person
+        rounding_rule: exact
         mandatory: true
+        price_adult: 150000
+        price_child: 150000
+        price_senior: null
     highlights:
-      - Toàn cảnh cánh đồng lúa Tam Cốc từ trên cao
-      - Tượng rồng đá đỉnh Ngọa Long và tháp nhỏ bên nhánh còn lại
+      - Toàn cảnh cánh đồng lúa Tam Cốc từ đỉnh Ngọa Long
+      - Tượng rồng đá và tháp nhỏ trên nhánh núi đối diện
 
   - id: tham-quan-chan-nui
     name_vi: Chỉ dạo khuôn viên chân núi, Hang Múa & đầm sen (không leo đỉnh)
     duration_min: 50
     duration_range: [40, 60]
+    latest_start: "18:00"
     physical_level: 1
     rain_ok: false
     is_default: false
-    cost_items:
-      - item: ve_hang_mua
+    costs:
+      - cost_type: admission
         label_vi: Vé vào cổng Hang Múa
-        unit: per_adult
-        price_min: 150000
-        price_max: 150000
+        billing_unit: per_person
+        rounding_rule: exact
         mandatory: true
+        price_adult: 150000
+        price_child: 150000
+        price_senior: null
     highlights:
-      - Đầm sen (mùa hè), cầu gỗ, chân Hang Múa
-    note: Phù hợp cho nhóm có người lớn tuổi hoặc trẻ nhỏ đi cùng.
+      - Đầm sen mùa hè, cầu gỗ, chân Hang Múa
+    note: Ghi đè physical_level=1, phù hợp nhóm có người lớn tuổi hoặc trẻ nhỏ đi cùng.
 
-avg_visit_min: 90
-visit_min_range: [60, 120]
-best_time_of_day:
-  - sang_som
-  - hoang_hon
-best_months: [3, 4, 5, 6, 7, 10, 11]
+ancillary_costs:
+  - cost_type: parking_motorbike
+    label_vi: Phí gửi xe máy (bãi chính thức gần cổng)
+    billing_unit: per_vehicle
+    group_size: 2
+    rounding_rule: ceil
+    mandatory: false
+    price_min: 10000
+    price_max: 15000
+  - cost_type: parking_car
+    label_vi: Phí gửi ô tô
+    billing_unit: per_vehicle
+    group_size: 5
+    rounding_rule: ceil
+    mandatory: false
+    price_min: 30000
+    price_max: 50000
+
+best_time_of_day: [sang_som, hoang_hon]
+month_scores:
+  1: 3
+  2: 4
+  3: 4
+  4: 5
+  5: 5
+  6: 5
+  7: 4
+  8: 2
+  9: 3
+  10: 5
+  11: 5
+  12: 4
 crowd_pattern:
-  weekday: { sang: 2, trua: 1, chieu: 2 }
-  weekend: { sang: 3, trua: 2, chieu: 3 }
-  holiday: { sang: 3, trua: 3, chieu: 3 }
-  note: Khung giờ 16:30–18:00 săn hoàng hôn rất đông ở đoạn mỏm đá tượng rồng.
+  weekday: { sang_som: 1, sang: 2, trua: 1, chieu: 2, hoang_hon: 3 }
+  weekend: { sang_som: 2, sang: 3, trua: 2, chieu: 3, hoang_hon: 3 }
+  holiday: { sang_som: 3, sang: 3, trua: 3, chieu: 3, hoang_hon: 3 }
+queue_wait_min:
+  weekday: 5
+  weekend: 15
+  holiday: 30
+  note: Thường phải xếp hàng chụp ảnh tại mỏm đá tượng rồng lúc hoàng hôn cuối tuần.
+closure_conditions:
+  - condition: slippery_steps
+    impact: caution
+    note: Bậc đá dốc rất trơn khi mưa; nên đổi phương án trong nhà/có mái che nếu trời mưa.
+  - condition: storm
+    impact: closed
+    note: Nguy hiểm do sét và gió mạnh trên đỉnh núi đá vôi khi có dông bão.
+
 indoor_outdoor: outdoor
 physical_level: 4
-suitable_for:
-  - cap_doi
-  - nhom_ban
-  - mot_minh
-  - khach_nuoc_ngoai
-not_suitable_for:
-  - nguoi_lon_tuoi
-  - tre_nho
-interests:
-  - chup_anh
-  - thien_nhien
-  - phieu_luu
 rain_ok: false
+suitable_for: [cap_doi, nhom_ban, mot_minh, khach_nuoc_ngoai]
+not_suitable_for: [nguoi_lon_tuoi, tre_nho]
+accessibility:
+  wheelchair_accessible: false
+  elderly_friendly: false
+  stroller_friendly: false
+  step_count_approx: 486
+  note: Khu chân núi bằng phẳng nhưng điểm nhấn chính là leo ~486 bậc đá dốc lên đỉnh Ngọa Long.
 popularity: 5
-parking_info: Bãi đỗ xe ngay sát cổng chính; lưu ý tránh bị chèo kéo gửi xe xa cổng.
-notes: Bậc đá dốc và rất trơn khi trời mưa. Tránh leo lúc trưa nắng gắt (11:30–14:30) mùa hè.
+parking_info: Bãi đỗ xe ngay sát cổng chính; lưu ý tránh bị chèo kéo gửi xe từ xa.
+notes: Tránh leo lúc trưa nắng gắt (11:30–14:30) mùa hè.
 tips:
-  - Mang giày thể thao bám tốt và ít nhất 1 chai nước uống.
-  - Đẹp nhất là sáng sớm (06:00–08:00) hoặc chiều muộn ngắm hoàng hôn (16:30–17:45).
+  - Mang giày thể thao bám tốt và nước uống cá nhân.
+  - Sáng sớm (06:00–08:00) mát và vắng; chiều 16:30–17:45 đẹp để săn hoàng hôn.
 
 osm_id: node/9942272682
 wikidata_id: Q65172044
@@ -138,6 +178,11 @@ sources:
     type: wiki
     title: Hang Múa – Wikipedia tiếng Việt
     accessed_at: 2026-12-05
+  official_web:
+    url: https://hangmua.vn
+    type: official
+    title: Hang Múa Ecolodge – hotline 0378 699 330
+    accessed_at: 2026-12-05
   vietsense:
     url: https://vietsensetravel.com
     type: blog
@@ -146,23 +191,38 @@ sources:
   jungleboss:
     url: https://junglebosstours.com
     type: blog
-    title: Thông tin giờ mở cửa 06:00–19:00 và gửi xe Hang Múa
+    title: Giờ mở cửa 06:00–19:00 và phí gửi xe Hang Múa
     accessed_at: 2026-12-05
   derived_review:
     type: derived
-    title: Tổng hợp đánh giá về độ dốc (~500 bậc), rain_ok=false và giờ ngắm hoàng hôn
+    title: Tổng hợp ~486 bậc đá, rain_ok=false, month_scores (mùa lúa & mùa sen)
     accessed_at: 2026-12-05
 
 field_sources:
   coordinates: [osm, wiki]
+  entry_points: [osm]
   address: [osm]
-  ticket: [vietsense]
+  phone: [official_web]
   open_hours: [jungleboss]
-  extra_costs: [jungleboss]
-  avg_visit_min: [derived_review]
-  physical_level: [derived_review]
+  pricing_policy: [vietsense]
+  options: [vietsense]
+  ancillary_costs: [jungleboss]
   crowd_pattern: [derived_review]
-  rain_ok: [derived_review]
+  queue_wait_min: [derived_review]
+  month_scores: [derived_review]
+  accessibility: [derived_review]
+
+field_confidence:
+  coordinates: medium
+  entry_points: medium
+  open_hours: medium
+  costs: low
+  pricing_policy: low
+  ancillary_costs: low
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
+  accessibility: medium
 
 meta:
   collected_at: 2026-12-05
@@ -170,16 +230,15 @@ meta:
   confidence: medium
   needs_review: true
   derived_fields:
-    - avg_visit_min
-    - visit_min_range
     - best_time_of_day
-    - best_months
+    - month_scores
     - crowd_pattern
+    - queue_wait_min
     - physical_level
     - suitable_for
     - not_suitable_for
     - rain_ok
     - popularity
-    - interests
-  review_notes: Giá vé 150.000 đ mới chỉ từ nguồn đại lý du lịch (trước đây 100.000 đ); cần xác minh lại bằng ảnh bảng giá thực tế hoặc fanpage chính thức.
+    - accessibility
+  review_notes: Giá vé 150.000 đ mới lấy từ nguồn đại lý (trước đây 100.000 đ) nên để field_confidence.costs=low; cần xác minh trực tiếp qua hotline 0378 699 330.
   status: active

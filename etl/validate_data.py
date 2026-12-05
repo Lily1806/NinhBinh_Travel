@@ -1,11 +1,12 @@
-"""Kiểm tra chất lượng dữ liệu tự động và sinh `data/quality_report.md`.
+"""Kiểm tra chất lượng dữ liệu tự động (v2) và sinh `data/quality_report.md`.
 
 Kiểm tra:
-1. Hợp lệ theo Pydantic schema (`engine/models.py`)
-2. Tọa độ nằm trong ranh giới Ninh Bình cũ (`data/raw/boundary/ninh_binh_cu.geojson`, có đệm 1.5 km cho vùng ven)
-3. Không trùng ID, cảnh báo trùng tên + tọa độ (< 100 m)
-4. Đủ trường theo hạng mục và kiểm tra `field_sources`
-5. Giá không âm, giờ mở cửa hợp lệ, `confidence == low` => `needs_review == true`
+1. Hợp lệ theo Pydantic schema v2 & từ vựng `config/vocab.yaml`
+2. Tọa độ POI & mọi `entry_points` nằm trong ranh giới Ninh Bình cũ (`ninh_binh_cu.geojson`)
+3. Nhất quán giờ mở cửa & `latest_start + duration_min <= site_close`
+4. Nhất quán độ tin cậy (`high` chỉ được phép khi có `last_verified`)
+5. Không trùng ID, cảnh báo trùng tên + tọa độ (< 100 m)
+6. Nguồn theo từng trường (`field_sources`) & độ tin cậy theo từng trường (`field_confidence`)
 """
 
 from __future__ import annotations
@@ -65,7 +66,6 @@ def load_boundary():
         return None
     gj = json.loads(BOUNDARY_PATH.read_text(encoding="utf-8"))
     geoms = [shape(f["geometry"]) for f in gj["features"]]
-    # đệm ~0.015 độ (~1.5 km) để tránh loại điểm sát ranh giới (vd Cúc Phương, Cồn Nổi)
     return unary_union(geoms).buffer(0.015)
 
 
@@ -120,26 +120,31 @@ def validate_all(base_dir: Path = STAGING) -> ValidationReport:
             rep.errors.append(f"{path}: trùng poi id '{p.id}'")
         seen_poi_ids.add(p.id)
 
-        if p.region == "ninh_binh_cu" and boundary is not None and not boundary.contains(Point(p.lon, p.lat)):
-            rep.errors.append(
-                f"{path} ({p.id}): tọa độ ({p.lat}, {p.lon}) nằm ngoài ranh giới Ninh Bình cũ"
-            )
+        if p.region == "ninh_binh_cu" and boundary is not None:
+            if not boundary.contains(Point(p.lon, p.lat)):
+                rep.errors.append(f"{path} ({p.id}): tọa độ ({p.lat}, {p.lon}) ngoài ranh giới Ninh Bình cũ")
+            for ep in p.entry_points:
+                if not boundary.contains(Point(ep.lon, ep.lat)):
+                    rep.errors.append(f"{path} ({p.id}): entry_point '{ep.id}' ngoài ranh giới Ninh Bình cũ")
+
         if p.zone_id and zone_ids and p.zone_id not in zone_ids:
             rep.errors.append(f"{path} ({p.id}): zone_id '{p.zone_id}' không tồn tại trong zones.yaml")
         if not p.sources:
             rep.errors.append(f"{path} ({p.id}): thiếu sources")
-        if "coordinates" not in p.field_sources and "lat" not in p.field_sources:
+        if "coordinates" not in p.field_sources:
             rep.warnings.append(f"{path} ({p.id}): chưa ghi nguồn tọa độ trong field_sources")
+        if not p.field_confidence:
+            rep.warnings.append(f"{path} ({p.id}): thiếu field_confidence theo từng trường")
         if p.open_hours.unknown:
             rep.warnings.append(f"{path} ({p.id}): open_hours đang unknown")
-        if p.ticket.adult is None and not p.ticket.included_in_options and not p.options:
-            rep.warnings.append(f"{path} ({p.id}): chưa có ticket.adult")
-        # kiểm tra giá bất thường (> 5 triệu/vé)
-        if p.ticket.adult is not None and p.ticket.adult > 5_000_000:
-            rep.warnings.append(f"{path} ({p.id}): ticket.adult={p.ticket.adult:,} bất thường")
+        for opt in p.options:
+            for c in opt.costs:
+                for val in (c.price_adult, c.price_child, c.price_senior, c.price_min, c.price_max):
+                    if val is not None and val > 5_000_000:
+                        rep.warnings.append(f"{path} ({p.id}/{opt.id}): giá {val:,} bất thường")
         rep.pois.append(p)
 
-    # Kiểm tra trùng POI gần nhau (<100m & tên tương tự)
+    # Trùng POI gần nhau (< 100 m & tên tương tự)
     for i in range(len(rep.pois)):
         for j in range(i + 1, len(rep.pois)):
             a, b = rep.pois[i], rep.pois[j]
@@ -179,14 +184,12 @@ def validate_all(base_dir: Path = STAGING) -> ValidationReport:
             rep.errors.append(f"{path} ({l.id}): tọa độ ngoài ranh giới Ninh Bình cũ")
         rep.lodgings.append(l)
 
-    # 5. Cost model
+    # 5. Cost model & Season events
     for path, raw in load_yaml_items(base_dir / "cost_model"):
         try:
             rep.cost_items.append(CostModelItem.model_validate(raw))
         except ValidationError as e:
             rep.errors.append(f"{path}: {e}")
-
-    # 6. Season events
     for path, raw in load_yaml_items(base_dir / "season_event"):
         try:
             rep.events.append(SeasonEvent.model_validate(raw))
@@ -194,6 +197,28 @@ def validate_all(base_dir: Path = STAGING) -> ValidationReport:
             rep.errors.append(f"{path}: {e}")
 
     return rep
+
+
+def _summarize_default_cost(p: Poi) -> str:
+    opt = p.default_option()
+    mand = [c for c in opt.costs if c.mandatory]
+    if not mand:
+        return "0 đ"
+    total_adult = sum(c.estimate_vnd(num_adults=1) for c in mand)
+    return f"{total_adult:,} đ"
+
+
+def _summarize_hours(p: Poi) -> str:
+    if p.open_hours.always_open:
+        return "24/7"
+    if p.open_hours.unknown:
+        return "chưa rõ"
+    parts = []
+    for s in p.open_hours.seasons:
+        iv = ",".join(f"{a}-{b}" for a, b in s.weekday)
+        tag = f"{s.name}: " if len(p.open_hours.seasons) > 1 else ""
+        parts.append(f"{tag}{iv}")
+    return " / ".join(parts)
 
 
 def write_quality_report(rep: ValidationReport, out_path: Path = QUALITY_REPORT) -> None:
@@ -206,18 +231,20 @@ def write_quality_report(rep: ValidationReport, out_path: Path = QUALITY_REPORT)
     poi_conf = conf_dist(rep.pois)
     res_conf = conf_dist(rep.restaurants)
     lod_conf = conf_dist(rep.lodgings)
-
     poi_review = [p for p in rep.pois if p.meta.needs_review]
+    total_opts = sum(len(p.options) for p in rep.pois)
+    total_costs = sum(len(p.ancillary_costs) + sum(len(o.costs) for o in p.options) for p in rep.pois)
+
     lines = [
-        "# Báo cáo chất lượng dữ liệu",
+        "# Báo cáo chất lượng dữ liệu (Schema v2)",
         "",
-        f"Ngày sinh báo cáo: **{date.today()}**",
+        f"Ngày sinh báo cáo: **{date.today()}** · Quy ước: `high` chỉ được đặt sau khi người duyệt xác nhận (`last_verified` != null).",
         "",
         "## 1. Tổng quan khối lượng & mức tin cậy",
         "",
-        "| Bộ dữ liệu | Hiện có | Mục tiêu tối thiểu | High | Medium | Low | Cần duyệt (`needs_review`) |",
+        "| Bộ dữ liệu | Hiện có | Mục tiêu tối thiểu | High | Medium | Low | Cần duyệt |",
         "|---|---:|---:|---:|---:|---:|---:|",
-        f"| POI | {len(rep.pois)} | 40 | {poi_conf['high']} | {poi_conf['medium']} | {poi_conf['low']} | {len(poi_review)} |",
+        f"| POI | {len(rep.pois)} ({total_opts} options, {total_costs} dòng giá) | 40 | {poi_conf['high']} | {poi_conf['medium']} | {poi_conf['low']} | {len(poi_review)} |",
         f"| Quán ăn | {len(rep.restaurants)} | 80 | {res_conf['high']} | {res_conf['medium']} | {res_conf['low']} | {sum(1 for x in rep.restaurants if x.meta.needs_review)} |",
         f"| Lưu trú | {len(rep.lodgings)} | 60 | {lod_conf['high']} | {lod_conf['medium']} | {lod_conf['low']} | {sum(1 for x in rep.lodgings if x.meta.needs_review)} |",
         f"| Cost model | {len(rep.cost_items)} | 30 | — | — | — | {sum(1 for x in rep.cost_items if x.meta.needs_review)} |",
@@ -242,29 +269,21 @@ def write_quality_report(rep: ValidationReport, out_path: Path = QUALITY_REPORT)
 
     lines.append("## 4. Bảng chi tiết POI")
     lines.append("")
-    lines.append("| ID | Tên | Vùng | Tọa độ | Vé người lớn | Giờ mở cửa | Tin cậy | Cần duyệt |")
-    lines.append("|---|---|---|---|---:|---|---|---|")
+    lines.append("| ID | Tên | Vùng | Options | Giá mặc định (1 NL) | Giờ mở cửa | Độ tin cậy trường (giá / giờ / đông) | Cần duyệt |")
+    lines.append("|---|---|---|---:|---:|---|---|---|")
     for p in rep.pois:
-        ticket_str = (
-            "theo option"
-            if p.ticket.included_in_options
-            else ("chưa rõ" if p.ticket.adult is None else f"{p.ticket.adult:,} đ")
-        )
-        oh_str = (
-            "24/7"
-            if p.open_hours.always_open
-            else ("chưa rõ" if p.open_hours.unknown else ", ".join(f"{a}-{b}" for a, b in p.open_hours.default))
-        )
+        fc = p.field_confidence
+        fc_str = f"{fc.get('costs', '-')} / {fc.get('open_hours', '-')} / {fc.get('crowd_pattern', '-')}"
         lines.append(
-            f"| `{p.id}` | {p.name_vi} | `{p.zone_id or '-'}` | {p.lat:.5f}, {p.lon:.5f} | {ticket_str} | {oh_str} | `{p.meta.confidence}` | {'Có' if p.meta.needs_review else 'Không'} |"
+            f"| `{p.id}` | {p.name_vi} | `{p.zone_id or '-'}` | {len(p.options)} | {_summarize_default_cost(p)} | {_summarize_hours(p)} | `{fc_str}` | {'Có' if p.meta.needs_review else 'Không'} |"
         )
     lines.append("")
 
     if poi_review:
-        lines.append("## 5. Danh sách POI cần người duyệt kiểm tra")
+        lines.append("## 5. Danh sách POI chờ người duyệt xác minh")
         for p in poi_review:
-            note = p.meta.review_notes or "Cần xác minh lần cuối trước khi chuyển sang final."
-            lines.append(f"- **`{p.id}`** ({p.name_vi}, `{p.meta.confidence}`): {note}")
+            note = p.meta.review_notes or "Cần xác minh lần cuối trước khi gắn last_verified."
+            lines.append(f"- **`{p.id}`** (`{p.meta.confidence}`): {note}")
         lines.append("")
 
     out_path.write_text("\n".join(lines), encoding="utf-8")
