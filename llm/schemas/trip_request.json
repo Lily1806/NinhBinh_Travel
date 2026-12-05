@@ -1,0 +1,241 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "budget_vnd": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Budget Vnd"
+    },
+    "budget_scope": {
+      "default": "total",
+      "enum": [
+        "total",
+        "per_person"
+      ],
+      "title": "Budget Scope",
+      "type": "string"
+    },
+    "num_days": {
+      "anyOf": [
+        {
+          "maximum": 7,
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Num Days"
+    },
+    "num_people": {
+      "anyOf": [
+        {
+          "maximum": 40,
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Num People"
+    },
+    "must_visit": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Must Visit",
+      "type": "array"
+    },
+    "wish_visit": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Wish Visit",
+      "type": "array"
+    },
+    "avoid": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Avoid",
+      "type": "array"
+    },
+    "num_children": {
+      "default": 0,
+      "title": "Num Children",
+      "type": "integer"
+    },
+    "num_seniors": {
+      "default": 0,
+      "title": "Num Seniors",
+      "type": "integer"
+    },
+    "start_date": {
+      "anyOf": [
+        {
+          "format": "date",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Start Date"
+    },
+    "origin": {
+      "default": "ha_noi",
+      "title": "Origin",
+      "type": "string"
+    },
+    "budget_includes_intercity": {
+      "default": true,
+      "title": "Budget Includes Intercity",
+      "type": "boolean"
+    },
+    "transport_mode": {
+      "anyOf": [
+        {
+          "enum": [
+            "motorbike",
+            "car",
+            "rental_car_driver",
+            "bus_train"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Transport Mode"
+    },
+    "group_type": {
+      "anyOf": [
+        {
+          "enum": [
+            "gia_dinh_tre_nho",
+            "nguoi_lon_tuoi",
+            "cap_doi",
+            "nhom_ban",
+            "mot_minh",
+            "gia_dinh"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Group Type"
+    },
+    "interests": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Interests",
+      "type": "array"
+    },
+    "activity_level": {
+      "anyOf": [
+        {
+          "maximum": 5,
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Activity Level"
+    },
+    "pace": {
+      "default": "vua",
+      "enum": [
+        "thong_tha",
+        "vua",
+        "day"
+      ],
+      "title": "Pace",
+      "type": "string"
+    },
+    "vegetarian": {
+      "default": false,
+      "title": "Vegetarian",
+      "type": "boolean"
+    },
+    "allergies": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Allergies",
+      "type": "array"
+    },
+    "lodging_pref": {
+      "default": "any",
+      "enum": [
+        "homestay",
+        "resort",
+        "khach_san",
+        "any"
+      ],
+      "title": "Lodging Pref",
+      "type": "string"
+    },
+    "day_start": {
+      "default": "07:30",
+      "title": "Day Start",
+      "type": "string"
+    },
+    "day_end": {
+      "default": "21:00",
+      "title": "Day End",
+      "type": "string"
+    },
+    "max_leg_min": {
+      "default": 90,
+      "title": "Max Leg Min",
+      "type": "integer"
+    },
+    "language": {
+      "default": "vi",
+      "enum": [
+        "vi",
+        "en"
+      ],
+      "title": "Language",
+      "type": "string"
+    },
+    "missing_fields": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Missing Fields",
+      "type": "array"
+    },
+    "unmatched_places": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Unmatched Places",
+      "type": "array"
+    }
+  },
+  "title": "TripRequest",
+  "type": "object"
+}

@@ -1,0 +1,655 @@
+{
+  "$defs": {
+    "Alternative": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "rain",
+            "swap",
+            "cheaper",
+            "crowd"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "for_ref_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "For Ref Id"
+        },
+        "candidates": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Candidates",
+          "type": "array"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "kind",
+        "candidates"
+      ],
+      "title": "Alternative",
+      "type": "object"
+    },
+    "DayPlan": {
+      "additionalProperties": false,
+      "properties": {
+        "day_index": {
+          "title": "Day Index",
+          "type": "integer"
+        },
+        "date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Date"
+        },
+        "items": {
+          "items": {
+            "$ref": "#/$defs/ItineraryItem"
+          },
+          "title": "Items",
+          "type": "array"
+        },
+        "lodging_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lodging Id"
+        }
+      },
+      "required": [
+        "day_index",
+        "items"
+      ],
+      "title": "DayPlan",
+      "type": "object"
+    },
+    "ItineraryItem": {
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": [
+            "start",
+            "poi",
+            "meal",
+            "travel",
+            "lodging",
+            "rest",
+            "end",
+            "intercity"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "start": {
+          "title": "Start",
+          "type": "string"
+        },
+        "end": {
+          "title": "End",
+          "type": "string"
+        },
+        "ref_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ref Id"
+        },
+        "option_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Option Id"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "cost_vnd": {
+          "default": 0,
+          "title": "Cost Vnd",
+          "type": "integer"
+        },
+        "cost_detail": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "title": "Cost Detail",
+          "type": "object"
+        },
+        "from_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "From Id"
+        },
+        "to_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "To Id"
+        },
+        "mode": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mode"
+        },
+        "distance_km": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Distance Km"
+        },
+        "maps_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Maps Url"
+        },
+        "why": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Why",
+          "type": "array"
+        },
+        "notes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Notes",
+          "type": "array"
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "enum": [
+                "high",
+                "medium",
+                "low"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Confidence"
+        }
+      },
+      "required": [
+        "type",
+        "start",
+        "end",
+        "name"
+      ],
+      "title": "ItineraryItem",
+      "type": "object"
+    },
+    "TripRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "budget_vnd": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Budget Vnd"
+        },
+        "budget_scope": {
+          "default": "total",
+          "enum": [
+            "total",
+            "per_person"
+          ],
+          "title": "Budget Scope",
+          "type": "string"
+        },
+        "num_days": {
+          "anyOf": [
+            {
+              "maximum": 7,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Num Days"
+        },
+        "num_people": {
+          "anyOf": [
+            {
+              "maximum": 40,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Num People"
+        },
+        "must_visit": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Must Visit",
+          "type": "array"
+        },
+        "wish_visit": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Wish Visit",
+          "type": "array"
+        },
+        "avoid": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Avoid",
+          "type": "array"
+        },
+        "num_children": {
+          "default": 0,
+          "title": "Num Children",
+          "type": "integer"
+        },
+        "num_seniors": {
+          "default": 0,
+          "title": "Num Seniors",
+          "type": "integer"
+        },
+        "start_date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Start Date"
+        },
+        "origin": {
+          "default": "ha_noi",
+          "title": "Origin",
+          "type": "string"
+        },
+        "budget_includes_intercity": {
+          "default": true,
+          "title": "Budget Includes Intercity",
+          "type": "boolean"
+        },
+        "transport_mode": {
+          "anyOf": [
+            {
+              "enum": [
+                "motorbike",
+                "car",
+                "rental_car_driver",
+                "bus_train"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Transport Mode"
+        },
+        "group_type": {
+          "anyOf": [
+            {
+              "enum": [
+                "gia_dinh_tre_nho",
+                "nguoi_lon_tuoi",
+                "cap_doi",
+                "nhom_ban",
+                "mot_minh",
+                "gia_dinh"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Group Type"
+        },
+        "interests": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Interests",
+          "type": "array"
+        },
+        "activity_level": {
+          "anyOf": [
+            {
+              "maximum": 5,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Activity Level"
+        },
+        "pace": {
+          "default": "vua",
+          "enum": [
+            "thong_tha",
+            "vua",
+            "day"
+          ],
+          "title": "Pace",
+          "type": "string"
+        },
+        "vegetarian": {
+          "default": false,
+          "title": "Vegetarian",
+          "type": "boolean"
+        },
+        "allergies": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Allergies",
+          "type": "array"
+        },
+        "lodging_pref": {
+          "default": "any",
+          "enum": [
+            "homestay",
+            "resort",
+            "khach_san",
+            "any"
+          ],
+          "title": "Lodging Pref",
+          "type": "string"
+        },
+        "day_start": {
+          "default": "07:30",
+          "title": "Day Start",
+          "type": "string"
+        },
+        "day_end": {
+          "default": "21:00",
+          "title": "Day End",
+          "type": "string"
+        },
+        "max_leg_min": {
+          "default": 90,
+          "title": "Max Leg Min",
+          "type": "integer"
+        },
+        "language": {
+          "default": "vi",
+          "enum": [
+            "vi",
+            "en"
+          ],
+          "title": "Language",
+          "type": "string"
+        },
+        "missing_fields": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Missing Fields",
+          "type": "array"
+        },
+        "unmatched_places": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Unmatched Places",
+          "type": "array"
+        }
+      },
+      "title": "TripRequest",
+      "type": "object"
+    },
+    "Warning": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "severity": {
+          "enum": [
+            "info",
+            "warning",
+            "critical"
+          ],
+          "title": "Severity",
+          "type": "string"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        },
+        "ref_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ref Id"
+        }
+      },
+      "required": [
+        "code",
+        "severity",
+        "message"
+      ],
+      "title": "Warning",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "ok",
+        "infeasible",
+        "partial"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "request": {
+      "$ref": "#/$defs/TripRequest"
+    },
+    "days": {
+      "items": {
+        "$ref": "#/$defs/DayPlan"
+      },
+      "title": "Days",
+      "type": "array"
+    },
+    "cost_breakdown": {
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "title": "Cost Breakdown",
+      "type": "object"
+    },
+    "total_cost": {
+      "default": 0,
+      "title": "Total Cost",
+      "type": "integer"
+    },
+    "budget": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Budget"
+    },
+    "warnings": {
+      "items": {
+        "$ref": "#/$defs/Warning"
+      },
+      "title": "Warnings",
+      "type": "array"
+    },
+    "alternatives": {
+      "items": {
+        "$ref": "#/$defs/Alternative"
+      },
+      "title": "Alternatives",
+      "type": "array"
+    },
+    "infeasible_reasons": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Infeasible Reasons",
+      "type": "array"
+    },
+    "suggestions": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Suggestions",
+      "type": "array"
+    },
+    "repair_log": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Repair Log",
+      "type": "array"
+    },
+    "data_version": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Data Version"
+    }
+  },
+  "required": [
+    "id",
+    "status",
+    "request"
+  ],
+  "title": "Itinerary",
+  "type": "object"
+}
