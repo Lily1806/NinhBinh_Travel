@@ -115,7 +115,9 @@ def test_staging_v2_validates_and_inheritance_works() -> None:
     rep = validate_all()
     assert len(rep.errors) == 0, f"Validation errors: {rep.errors}"
     assert len(rep.warnings) == 0, f"Validation warnings: {rep.warnings}"
-    assert len(rep.pois) == 15
+    assert len(rep.pois) >= 40
+    assert len(rep.restaurants) >= 80
+    assert len(rep.lodgings) >= 60
 
     by_id = {p.id: p for p in rep.pois}
     # Kế thừa & ghi đè physical_level trên Hang Múa

@@ -1,0 +1,173 @@
+id: bao-tang-tam-coc
+parent_id: null
+name_vi: Không gian trưng bày – Bảo tàng Tam Cốc
+name_en: Tam Coc Museum
+aliases: []
+region: ninh_binh_cu
+zone_id: tam_coc_bich_dong
+category: van_hoa
+tags:
+- van_hoa
+- lich_su
+- giao_duc
+description_vi: Không gian trưng bày văn hoá bản địa và lịch sử vùng Tam Cốc – Bích
+  Động ngay gần bến thuyền, phù hợp ghé tránh nắng hoặc trú mưa.
+lat: 20.216014
+lon: 105.9326
+entry_points:
+- id: cong-bao-tang-tam-coc
+  type: main_gate
+  name_vi: Lối vào Không gian trưng bày – Bảo tàng Tam Cốc
+  lat: 20.216014
+  lon: 105.9326
+  is_primary: true
+address: Phường Nam Hoa Lư, Tỉnh Ninh Bình
+ward_new: Phường Nam Hoa Lư
+commune_old: Xã Ninh Hải
+district_old: Huyện Hoa Lư
+phone: null
+website: null
+booking_url: null
+open_hours:
+  seasons:
+  - name: all_year
+    months:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    weekday:
+    - - 08:00
+      - '17:00'
+    weekend:
+    - - 08:00
+      - '17:00'
+    entry_close: '16:15'
+    site_close: '17:00'
+  closed_weekdays: []
+  note: null
+pricing_policy: {}
+options:
+- id: tham-quan-bao-tang-tam-coc
+  name_vi: Tham quan khu trưng bày Tam Cốc
+  duration_min: 40
+  duration_range:
+  - 30
+  - 50
+  latest_start: '16:15'
+  is_default: true
+  costs:
+  - cost_type: admission
+    label_vi: Tham quan (cần xác minh giá vé riêng nếu có)
+    billing_unit: per_person
+    rounding_rule: exact
+    mandatory: true
+    price_adult: 0
+    price_child: 0
+    price_senior: 0
+ancillary_costs: []
+best_time_of_day:
+- sang
+- chieu
+month_scores:
+  1: 4
+  2: 4
+  3: 5
+  4: 5
+  5: 4
+  6: 3
+  7: 3
+  8: 3
+  9: 4
+  10: 5
+  11: 5
+  12: 4
+crowd_pattern:
+  weekday:
+    sang: 1
+    trua: 1
+    chieu: 1
+  weekend:
+    sang: 2
+    trua: 1
+    chieu: 2
+  holiday:
+    sang: 2
+    trua: 2
+    chieu: 2
+queue_wait_min:
+  weekday: 0
+  weekend: 5
+  holiday: 10
+closure_conditions: []
+indoor_outdoor: indoor
+physical_level: 1
+rain_ok: true
+suitable_for:
+- gia_dinh
+- cap_doi
+- nhom_ban
+- mot_minh
+- khach_nuoc_ngoai
+not_suitable_for: []
+accessibility:
+  wheelchair_accessible: true
+  elderly_friendly: true
+  stroller_friendly: true
+  step_count_approx: 0
+popularity: 2
+parking_info: null
+dress_code: null
+notes: null
+tips: []
+osm_id: way/1167351211
+wikidata_id: null
+sources:
+  osm:
+    url: https://www.openstreetmap.org/way/1167351211
+    type: osm
+    accessed_at: '2026-12-05'
+  derived_review:
+    type: derived
+    title: Tổng hợp thời lượng, mức đông, mức vận động và điểm theo tháng
+    accessed_at: '2026-12-05'
+field_sources:
+  coordinates:
+  - osm
+  crowd_pattern:
+  - derived_review
+  queue_wait_min:
+  - derived_review
+  month_scores:
+  - derived_review
+  accessibility:
+  - derived_review
+field_confidence:
+  coordinates: medium
+  open_hours: low
+  costs: low
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
+meta:
+  collected_at: '2026-12-05'
+  last_verified: null
+  confidence: low
+  needs_review: true
+  derived_fields:
+  - best_time_of_day
+  - month_scores
+  - crowd_pattern
+  - queue_wait_min
+  - physical_level
+  - rain_ok
+  review_notes: Xác minh giờ mở cửa cố định và phí vào cửa hiện hành.
+  status: active

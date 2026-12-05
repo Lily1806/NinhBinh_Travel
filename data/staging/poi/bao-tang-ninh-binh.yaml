@@ -1,0 +1,198 @@
+id: bao-tang-ninh-binh
+parent_id: null
+name_vi: Bảo tàng tỉnh Ninh Bình
+name_en: Ninh Binh Provincial Museum
+aliases: []
+region: ninh_binh_cu
+zone_id: tp_ninh_binh
+category: van_hoa
+tags:
+- lich_su
+- van_hoa
+- giao_duc
+- mien_phi
+description_vi: Bảo tàng trưng bày hiện vật khảo cổ học, di sản triều Đinh – Tiền
+  Lê và văn hoá lịch sử tỉnh Ninh Bình, tọa lạc cạnh Công viên Thúy Sơn – Núi Non
+  Nước. Điểm trong nhà lý tưởng khi trời mưa.
+lat: 20.25879
+lon: 105.98071
+entry_points:
+- id: cong-bao-tang-ninh-binh
+  type: main_gate
+  name_vi: Lối vào Bảo tàng tỉnh Ninh Bình
+  lat: 20.25879
+  lon: 105.98071
+  is_primary: true
+address: Đường Lê Đại Hành, Phường Hoa Lư, Tỉnh Ninh Bình
+ward_new: Phường Hoa Lư
+commune_old: Phường Thanh Bình
+district_old: Thành phố Ninh Bình
+phone: null
+website: null
+booking_url: null
+open_hours:
+  seasons:
+  - name: summer
+    months:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    weekday:
+    - - 07:00
+      - '11:00'
+    - - '13:30'
+      - '17:30'
+    entry_close: '16:30'
+    site_close: '17:30'
+  - name: winter
+    months:
+    - 11
+    - 12
+    - 1
+    - 2
+    - 3
+    weekday:
+    - - 07:30
+      - '11:30'
+    - - '13:00'
+      - '17:00'
+    entry_close: '16:00'
+    site_close: '17:00'
+  closed_weekdays:
+  - sat
+  - sun
+  note: Mở cửa hành chính Thứ 2–Thứ 6; đoàn tham quan cuối tuần cần liên hệ đặt trước.
+pricing_policy:
+  note: Miễn phí vé vào cửa cho tất cả khách tham quan.
+options:
+- id: tham-quan-bao-tang
+  name_vi: Tham quan các gian trưng bày lịch sử – khảo cổ Ninh Bình
+  duration_min: 60
+  duration_range:
+  - 45
+  - 75
+  latest_start_by_season:
+    summer: '16:15'
+    winter: '15:45'
+  is_default: true
+  costs:
+  - cost_type: admission
+    label_vi: Vé vào Bảo tàng tỉnh Ninh Bình (miễn phí)
+    billing_unit: per_person
+    rounding_rule: exact
+    mandatory: true
+    price_adult: 0
+    price_child: 0
+    price_senior: 0
+ancillary_costs: []
+best_time_of_day:
+- sang
+- chieu
+month_scores:
+  1: 4
+  2: 4
+  3: 5
+  4: 5
+  5: 4
+  6: 3
+  7: 3
+  8: 3
+  9: 4
+  10: 5
+  11: 5
+  12: 4
+crowd_pattern:
+  weekday:
+    sang: 1
+    trua: 1
+    chieu: 1
+  weekend:
+    sang: 2
+    trua: 1
+    chieu: 2
+  holiday:
+    sang: 2
+    trua: 2
+    chieu: 2
+queue_wait_min:
+  weekday: 0
+  weekend: 5
+  holiday: 10
+closure_conditions: []
+indoor_outdoor: indoor
+physical_level: 1
+rain_ok: true
+suitable_for:
+- gia_dinh
+- tre_nho
+- nguoi_lon_tuoi
+- cap_doi
+- nhom_ban
+- mot_minh
+- khach_nuoc_ngoai
+not_suitable_for: []
+accessibility:
+  wheelchair_accessible: true
+  elderly_friendly: true
+  stroller_friendly: true
+  step_count_approx: 10
+popularity: 3
+parking_info: null
+dress_code: null
+notes: null
+tips: []
+osm_id: way/1275484622
+wikidata_id: null
+sources:
+  osm:
+    url: https://www.openstreetmap.org/way/1275484622
+    type: osm
+    accessed_at: '2026-12-05'
+  ninhbinhgov:
+    url: https://ninhbinh.gov.vn
+    type: government
+    accessed_at: '2026-12-05'
+  derived_review:
+    type: derived
+    title: Tổng hợp thời lượng, mức đông, mức vận động và điểm theo tháng
+    accessed_at: '2026-12-05'
+field_sources:
+  coordinates:
+  - osm
+  open_hours:
+  - ninhbinhgov
+  options:
+  - ninhbinhgov
+  crowd_pattern:
+  - derived_review
+  queue_wait_min:
+  - derived_review
+  month_scores:
+  - derived_review
+  accessibility:
+  - derived_review
+field_confidence:
+  coordinates: medium
+  open_hours: medium
+  costs: medium
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
+meta:
+  collected_at: '2026-12-05'
+  last_verified: null
+  confidence: medium
+  needs_review: true
+  derived_fields:
+  - best_time_of_day
+  - month_scores
+  - crowd_pattern
+  - queue_wait_min
+  - physical_level
+  - rain_ok
+  review_notes: POI Tier B/C chờ kiểm tra thực tế trước khi gắn last_verified.
+  status: active

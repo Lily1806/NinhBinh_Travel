@@ -1,0 +1,1317 @@
+items:
+- id: U001
+  text: Mình với người yêu muốn đi Ninh Bình 2N1Đ ngân sách 3 củ, thích Tràng An và
+    Hang Múa, đi xe máy từ Hà Nội.
+  expected:
+    budget_vnd: 3000000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit:
+    - trang-an
+    - hang-mua
+    transport_mode: motorbike
+    group_type: cap_doi
+    missing_fields: []
+- id: U002
+  text: Nhà mình 4 người có 2 bé nhỏ, định đi Ninh Bình trong ngày bằng ô tô nhà,
+    tầm 3 triệu, cho đi Tràng An với Cố đô Hoa Lư nhé.
+  expected:
+    budget_vnd: 3000000
+    budget_scope: total
+    num_days: 1
+    num_people: 4
+    num_children: 2
+    must_visit:
+    - trang-an
+    - co-do-hoa-lu
+    transport_mode: car
+    group_type: gia_dinh_tre_nho
+    missing_fields: []
+- id: U003
+  text: Nhóm 6 đứa tụi mình đi Ninh Bình 3 ngày 2 đêm, mỗi đứa khoảng 2 triệu rưỡi,
+    thích ăn dê núi với chụp ảnh Hang Múa, tối chơi Phố cổ Hoa Lư.
+  expected:
+    budget_vnd: 2500000
+    budget_scope: per_person
+    num_days: 3
+    num_people: 6
+    must_visit:
+    - hang-mua
+    - pho-co-hoa-lu
+    group_type: nhom_ban
+    interests:
+    - am_thuc
+    - chup_anh
+    - giai_tri_dem
+    missing_fields: []
+- id: U004
+  text: Đưa bố mẹ 65 tuổi đi chùa Bái Đính và Nhà thờ đá Phát Diệm, tổng 4 người đi
+    2 ngày, thuê xe có tài xế, ngân sách 8tr.
+  expected:
+    budget_vnd: 8000000
+    budget_scope: total
+    num_days: 2
+    num_people: 4
+    num_seniors: 2
+    must_visit:
+    - chua-bai-dinh
+    - nha-tho-da-phat-diem
+    transport_mode: rental_car_driver
+    group_type: nguoi_lon_tuoi
+    missing_fields: []
+- id: U005
+  text: Đi một mình 2 ngày bằng tàu hỏa từ Hà Nội, kinh phí khoảng 1tr8, thích chỗ
+    yên tĩnh như Đầm Vân Long với Chùa Bích Động.
+  expected:
+    budget_vnd: 1800000
+    budget_scope: total
+    num_days: 2
+    num_people: 1
+    must_visit:
+    - dam-van-long
+    - chua-bich-dong
+    transport_mode: bus_train
+    group_type: mot_minh
+    missing_fields: []
+- id: U006
+  text: 2 vợ chồng ăn chay trường, đi Ninh Bình 2 ngày 1 đêm tầm 4 củ, muốn ghé chùa
+    Bái Đính và Tuyệt Tình Cốc.
+  expected:
+    budget_vnd: 4000000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit:
+    - chua-bai-dinh
+    - tuyet-tinh-coc-am-tien
+    group_type: cap_doi
+    vegetarian: true
+    missing_fields: []
+- id: U007
+  text: Mình đi 1 ngày cho 2 người, ngân sách 1500k, đi xe khách từ HN, muốn xem vườn
+    chim Thung Nham.
+  expected:
+    budget_vnd: 1500000
+    budget_scope: total
+    num_days: 1
+    num_people: 2
+    must_visit:
+    - thung-nham
+    transport_mode: bus_train
+    missing_fields: []
+- id: U008
+  text: Gia đình 5 người đi 3 ngày, ngân sách 12 triệu, muốn đi rừng Cúc Phương và
+    trại bảo tồn gấu, tránh leo Hang Múa vì có ông bà.
+  expected:
+    budget_vnd: 12000000
+    budget_scope: total
+    num_days: 3
+    num_people: 5
+    must_visit:
+    - vuon-quoc-gia-cuc-phuong
+    - co-so-bao-ton-gau-ninh-binh
+    avoid:
+    - hang-mua
+    missing_fields: []
+- id: U009
+  text: 2 đứa đi Tam Cốc mùa lúa chín cuối tháng 5, 2 ngày 3tr5, ở homestay, đi xe
+    limousine.
+  expected:
+    budget_vnd: 3500000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit:
+    - tam-coc
+    transport_mode: bus_train
+    lodging_pref: homestay
+    missing_fields: []
+- id: U010
+  text: Nghỉ dưỡng 2N1Đ cho 2 người ở resort Kênh Gà, ngân sách 7 củ, đi ô tô riêng,
+    lịch thong thả thôi nhé.
+  expected:
+    budget_vnd: 7000000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit:
+    - minawa-kenh-ga
+    transport_mode: car
+    lodging_pref: resort
+    pace: thong_tha
+    missing_fields: []
+- id: U011
+  text: Gợi ý giúp mình lịch trình đi Tràng An và Hang Múa 2 ngày nhé.
+  expected:
+    num_days: 2
+    must_visit:
+    - trang-an
+    - hang-mua
+    missing_fields:
+    - budget_vnd
+    - num_people
+- id: U012
+  text: Nhóm mình 4 người muốn đi Ninh Bình, có khoảng 5 triệu.
+  expected:
+    budget_vnd: 5000000
+    budget_scope: total
+    num_people: 4
+    missing_fields:
+    - num_days
+- id: U013
+  text: Muốn đi Tam Cốc cuối tuần này 2 ngày 1 đêm với bạn gái.
+  expected:
+    num_days: 2
+    num_people: 2
+    must_visit:
+    - tam-coc
+    group_type: cap_doi
+    missing_fields:
+    - budget_vnd
+- id: U014
+  text: Đi Ninh Bình chơi gì đẹp?
+  expected:
+    missing_fields:
+    - budget_vnd
+    - num_days
+    - num_people
+- id: U015
+  text: Ngân sách 2 triệu mỗi người đi 3 ngày, muốn thăm Cúc Phương.
+  expected:
+    budget_vnd: 2000000
+    budget_scope: per_person
+    num_days: 3
+    must_visit:
+    - vuon-quoc-gia-cuc-phuong
+    missing_fields:
+    - num_people
+- id: U016
+  text: 2 người đi 2 ngày tầm 4 triệu, muốn đi Tràng An và Chùa Tam Chúc.
+  expected:
+    budget_vnd: 4000000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit:
+    - trang-an
+    unmatched_places:
+    - Chùa Tam Chúc
+    missing_fields: []
+- id: U017
+  text: Nhóm 4 bạn 2N1Đ ngân sách 6 củ, đi Đền Trần Nam Định và Bái Đính.
+  expected:
+    budget_vnd: 6000000
+    budget_scope: total
+    num_days: 2
+    num_people: 4
+    must_visit:
+    - chua-bai-dinh
+    unmatched_places:
+    - Đền Trần Nam Định
+    missing_fields: []
+- id: U018
+  text: Đi 1 ngày 2 người 2 triệu, ghé Phủ Dày và Nhà thờ Phát Diệm.
+  expected:
+    budget_vnd: 2000000
+    budget_scope: total
+    num_days: 1
+    num_people: 2
+    must_visit:
+    - nha-tho-da-phat-diem
+    unmatched_places:
+    - Phủ Dày
+    missing_fields: []
+- id: U019
+  text: 2 người đi 2N1Đ 3tr5, thích đi Hạ Long với Tràng An.
+  expected:
+    budget_vnd: 3500000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit:
+    - trang-an
+    unmatched_places:
+    - Hạ Long
+    missing_fields: []
+- id: U020
+  text: Gia đình 3 người 2 ngày 5 triệu, muốn thăm Biển Quất Lâm và Tam Cốc.
+  expected:
+    budget_vnd: 5000000
+    budget_scope: total
+    num_days: 2
+    num_people: 3
+    must_visit:
+    - tam-coc
+    unmatched_places:
+    - Biển Quất Lâm
+    missing_fields: []
+- id: U021
+  text: Lập lịch Ninh Bình 1 ngày đi sáng về tối cho cặp đôi, kinh phí 2 triệu, đi
+    xe máy, muốn đi Tràng An và Đền Thái Vi.
+  expected:
+    budget_vnd: 2000000
+    budget_scope: total
+    num_days: 1
+    num_people: 2
+    must_visit: &id001
+    - trang-an
+    - den-thai-vi
+    transport_mode: motorbike
+    group_type: cap_doi
+    missing_fields: []
+- id: U022
+  text: Lập lịch Ninh Bình đi trong ngày cho nhóm 4 bạn, kinh phí 1tr2 mỗi người,
+    thuê xe có tài xế, muốn đi Nhà thờ đá Phát Diệm, mình ăn chay nhé.
+  expected:
+    budget_vnd: 1200000
+    budget_scope: per_person
+    num_days: 1
+    num_people: 4
+    must_visit: &id003
+    - nha-tho-da-phat-diem
+    transport_mode: rental_car_driver
+    group_type: nhom_ban
+    missing_fields: []
+    vegetarian: true
+- id: U023
+  text: Lập lịch Ninh Bình 2 ngày 1 đêm cho gia đình 3 người có 1 bé, kinh phí 1.5
+    triệu/người, đi xe limousine, muốn đi Đầm Vân Long và Chùa Địch Lộng, thích chụp
+    ảnh với ẩm thực.
+  expected:
+    budget_vnd: 1500000
+    budget_scope: per_person
+    num_days: 2
+    num_people: 3
+    must_visit: &id004
+    - dam-van-long
+    - chua-dich-long
+    transport_mode: bus_train
+    group_type: gia_dinh_tre_nho
+    missing_fields: []
+    num_children: 1
+    interests: &id002
+    - chup_anh
+    - am_thuc
+- id: U024
+  text: Lập lịch Ninh Bình 4 ngày 3 đêm cho đi một mình, kinh phí 10 triệu, đi ô tô
+    nhà, muốn đi Tam Cốc, Chùa Bích Động, đi thong thả không cần vội.
+  expected:
+    budget_vnd: 10000000
+    budget_scope: total
+    num_days: 4
+    num_people: 1
+    must_visit: &id005
+    - tam-coc
+    - chua-bich-dong
+    transport_mode: car
+    group_type: mot_minh
+    missing_fields: []
+    pace: thong_tha
+- id: U025
+  text: Lập lịch Ninh Bình 3N2Đ cho nhóm 6 người, kinh phí 4tr5, đi tàu hỏa từ ga
+    Hà Nội, muốn đi Hồ Đồng Chương và Động Thiên Hà, muốn ở homestay gần Tam Cốc.
+  expected:
+    budget_vnd: 4500000
+    budget_scope: total
+    num_days: 3
+    num_people: 6
+    must_visit: &id006
+    - ho-dong-chuong
+    - dong-thien-ha
+    transport_mode: bus_train
+    group_type: nhom_ban
+    missing_fields: []
+    lodging_pref: homestay
+- id: U026
+  text: Lập lịch Ninh Bình 2N1Đ cho 2 vợ chồng, kinh phí 5 triệu rưỡi, đi xe máy,
+    muốn đi Vườn quốc gia Cúc Phương, thích đi lịch dày cho bõ công.
+  expected:
+    budget_vnd: 5500000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit: &id008
+    - vuon-quoc-gia-cuc-phuong
+    transport_mode: motorbike
+    group_type: cap_doi
+    missing_fields: []
+    pace: day
+- id: U027
+  text: Lập lịch Ninh Bình cuối tuần 2 ngày cho đoàn 5 người có 2 bác lớn tuổi, kinh
+    phí 900k/đứa, thuê xe có tài xế, muốn đi Hang Múa và Tuyệt Tình Cốc, tránh Chùa
+    Bái Đính vì đã đi rồi.
+  expected:
+    budget_vnd: 900000
+    budget_scope: per_person
+    num_days: 2
+    num_people: 5
+    must_visit: &id010
+    - hang-mua
+    - tuyet-tinh-coc-am-tien
+    transport_mode: rental_car_driver
+    group_type: nguoi_lon_tuoi
+    missing_fields: []
+    avoid: &id007
+    - chua-bai-dinh
+- id: U028
+  text: Lập lịch Ninh Bình 3 ngày 2 đêm cho 3 chị em, kinh phí 3 củ, đi xe limousine,
+    muốn đi Thung Ui Đàn Kính Thiên và Núi Non Nước, thích tìm hiểu lịch sử và làng
+    nghề.
+  expected:
+    budget_vnd: 3000000
+    budget_scope: total
+    num_days: 3
+    num_people: 3
+    must_visit: &id011
+    - dan-kinh-thien-trang-an
+    - nui-non-nuoc
+    transport_mode: bus_train
+    group_type: nhom_ban
+    missing_fields: []
+    interests: &id009
+    - lich_su
+    - lang_nghe
+- id: U029
+  text: Ngân sách tầm 800k/người cho cặp đôi, đi ô tô nhà, muốn đi Vườn chim Thung
+    Nham và Phố cổ Hoa Lư.
+  expected:
+    budget_vnd: 800000
+    budget_scope: per_person
+    num_people: 2
+    must_visit: &id012
+    - thung-nham
+    - pho-co-hoa-lu
+    transport_mode: car
+    group_type: cap_doi
+    missing_fields:
+    - num_days
+- id: U030
+  text: Mình định đi Ninh Bình đi trong ngày cho nhóm 4 bạn, đi tàu hỏa từ ga Hà Nội,
+    ghé Chùa Bái Đính với Cố đô Hoa Lư, mình ăn chay nhé.
+  expected:
+    num_days: 1
+    num_people: 4
+    must_visit: &id013
+    - chua-bai-dinh
+    - co-do-hoa-lu
+    transport_mode: bus_train
+    group_type: nhom_ban
+    missing_fields:
+    - budget_vnd
+    vegetarian: true
+- id: U031
+  text: Lập lịch Ninh Bình 2 ngày 1 đêm cho gia đình 3 người có 1 bé, kinh phí 2 triệu,
+    đi xe máy, muốn đi Tràng An và Đền Thái Vi, thích chụp ảnh với ẩm thực.
+  expected:
+    budget_vnd: 2000000
+    budget_scope: total
+    num_days: 2
+    num_people: 3
+    must_visit: *id001
+    transport_mode: motorbike
+    group_type: gia_dinh_tre_nho
+    missing_fields: []
+    num_children: 1
+    interests: *id002
+- id: U032
+  text: Lập lịch Ninh Bình 4 ngày 3 đêm cho đi một mình, kinh phí 1tr2 mỗi người,
+    thuê xe có tài xế, muốn đi Nhà thờ đá Phát Diệm, đi thong thả không cần vội.
+  expected:
+    budget_vnd: 1200000
+    budget_scope: per_person
+    num_days: 4
+    num_people: 1
+    must_visit: *id003
+    transport_mode: rental_car_driver
+    group_type: mot_minh
+    missing_fields: []
+    pace: thong_tha
+- id: U033
+  text: Lập lịch Ninh Bình 3N2Đ cho nhóm 6 người, kinh phí 1.5 triệu/người, đi xe
+    limousine, muốn đi Đầm Vân Long và Chùa Địch Lộng, muốn ở homestay gần Tam Cốc.
+  expected:
+    budget_vnd: 1500000
+    budget_scope: per_person
+    num_days: 3
+    num_people: 6
+    must_visit: *id004
+    transport_mode: bus_train
+    group_type: nhom_ban
+    missing_fields: []
+    lodging_pref: homestay
+- id: U034
+  text: Lập lịch Ninh Bình 2N1Đ cho 2 vợ chồng, kinh phí 10 triệu, đi ô tô nhà, muốn
+    đi Tam Cốc, Chùa Bích Động, thích đi lịch dày cho bõ công.
+  expected:
+    budget_vnd: 10000000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit: *id005
+    transport_mode: car
+    group_type: cap_doi
+    missing_fields: []
+    pace: day
+- id: U035
+  text: Lập lịch Ninh Bình cuối tuần 2 ngày cho đoàn 5 người có 2 bác lớn tuổi, kinh
+    phí 4tr5, đi tàu hỏa từ ga Hà Nội, muốn đi Hồ Đồng Chương và Động Thiên Hà, tránh
+    Chùa Bái Đính vì đã đi rồi.
+  expected:
+    budget_vnd: 4500000
+    budget_scope: total
+    num_days: 2
+    num_people: 5
+    must_visit: *id006
+    transport_mode: bus_train
+    group_type: nguoi_lon_tuoi
+    missing_fields: []
+    avoid: *id007
+- id: U036
+  text: Lập lịch Ninh Bình 3 ngày 2 đêm cho 3 chị em, kinh phí 5 triệu rưỡi, đi xe
+    máy, muốn đi Vườn quốc gia Cúc Phương, thích tìm hiểu lịch sử và làng nghề.
+  expected:
+    budget_vnd: 5500000
+    budget_scope: total
+    num_days: 3
+    num_people: 3
+    must_visit: *id008
+    transport_mode: motorbike
+    group_type: nhom_ban
+    missing_fields: []
+    interests: *id009
+- id: U037
+  text: Lập lịch Ninh Bình 1 ngày đi sáng về tối cho cặp đôi, kinh phí 900k/đứa, thuê
+    xe có tài xế, muốn đi Hang Múa và Tuyệt Tình Cốc.
+  expected:
+    budget_vnd: 900000
+    budget_scope: per_person
+    num_days: 1
+    num_people: 2
+    must_visit: *id010
+    transport_mode: rental_car_driver
+    group_type: cap_doi
+    missing_fields: []
+- id: U038
+  text: Lập lịch Ninh Bình đi trong ngày cho nhóm 4 bạn, kinh phí 3 củ, đi xe limousine,
+    muốn đi Thung Ui Đàn Kính Thiên và Núi Non Nước, mình ăn chay nhé.
+  expected:
+    budget_vnd: 3000000
+    budget_scope: total
+    num_days: 1
+    num_people: 4
+    must_visit: *id011
+    transport_mode: bus_train
+    group_type: nhom_ban
+    missing_fields: []
+    vegetarian: true
+- id: U039
+  text: Ngân sách tầm 800k/người cho gia đình 3 người có 1 bé, đi ô tô nhà, muốn đi
+    Vườn chim Thung Nham và Phố cổ Hoa Lư, thích chụp ảnh với ẩm thực.
+  expected:
+    budget_vnd: 800000
+    budget_scope: per_person
+    num_people: 3
+    must_visit: *id012
+    transport_mode: car
+    group_type: gia_dinh_tre_nho
+    missing_fields:
+    - num_days
+    num_children: 1
+    interests: *id002
+- id: U040
+  text: Mình định đi Ninh Bình 4 ngày 3 đêm cho đi một mình, đi tàu hỏa từ ga Hà Nội,
+    ghé Chùa Bái Đính với Cố đô Hoa Lư, đi thong thả không cần vội.
+  expected:
+    num_days: 4
+    num_people: 1
+    must_visit: *id013
+    transport_mode: bus_train
+    group_type: mot_minh
+    missing_fields:
+    - budget_vnd
+    pace: thong_tha
+- id: U041
+  text: Lập lịch Ninh Bình 3N2Đ cho nhóm 6 người, kinh phí 2 triệu, đi xe máy, muốn
+    đi Tràng An và Đền Thái Vi, muốn ở homestay gần Tam Cốc.
+  expected:
+    budget_vnd: 2000000
+    budget_scope: total
+    num_days: 3
+    num_people: 6
+    must_visit: *id001
+    transport_mode: motorbike
+    group_type: nhom_ban
+    missing_fields: []
+    lodging_pref: homestay
+- id: U042
+  text: Lập lịch Ninh Bình 2N1Đ cho 2 vợ chồng, kinh phí 1tr2 mỗi người, thuê xe có
+    tài xế, muốn đi Nhà thờ đá Phát Diệm, thích đi lịch dày cho bõ công.
+  expected:
+    budget_vnd: 1200000
+    budget_scope: per_person
+    num_days: 2
+    num_people: 2
+    must_visit: *id003
+    transport_mode: rental_car_driver
+    group_type: cap_doi
+    missing_fields: []
+    pace: day
+- id: U043
+  text: Lập lịch Ninh Bình cuối tuần 2 ngày cho đoàn 5 người có 2 bác lớn tuổi, kinh
+    phí 1.5 triệu/người, đi xe limousine, muốn đi Đầm Vân Long và Chùa Địch Lộng,
+    tránh Chùa Bái Đính vì đã đi rồi.
+  expected:
+    budget_vnd: 1500000
+    budget_scope: per_person
+    num_days: 2
+    num_people: 5
+    must_visit: *id004
+    transport_mode: bus_train
+    group_type: nguoi_lon_tuoi
+    missing_fields: []
+    avoid: *id007
+- id: U044
+  text: Lập lịch Ninh Bình 3 ngày 2 đêm cho 3 chị em, kinh phí 10 triệu, đi ô tô nhà,
+    muốn đi Tam Cốc, Chùa Bích Động, thích tìm hiểu lịch sử và làng nghề.
+  expected:
+    budget_vnd: 10000000
+    budget_scope: total
+    num_days: 3
+    num_people: 3
+    must_visit: *id005
+    transport_mode: car
+    group_type: nhom_ban
+    missing_fields: []
+    interests: *id009
+- id: U045
+  text: Lập lịch Ninh Bình 1 ngày đi sáng về tối cho cặp đôi, kinh phí 4tr5, đi tàu
+    hỏa từ ga Hà Nội, muốn đi Hồ Đồng Chương và Động Thiên Hà.
+  expected:
+    budget_vnd: 4500000
+    budget_scope: total
+    num_days: 1
+    num_people: 2
+    must_visit: *id006
+    transport_mode: bus_train
+    group_type: cap_doi
+    missing_fields: []
+- id: U046
+  text: Lập lịch Ninh Bình đi trong ngày cho nhóm 4 bạn, kinh phí 5 triệu rưỡi, đi
+    xe máy, muốn đi Vườn quốc gia Cúc Phương, mình ăn chay nhé.
+  expected:
+    budget_vnd: 5500000
+    budget_scope: total
+    num_days: 1
+    num_people: 4
+    must_visit: *id008
+    transport_mode: motorbike
+    group_type: nhom_ban
+    missing_fields: []
+    vegetarian: true
+- id: U047
+  text: Lập lịch Ninh Bình 2 ngày 1 đêm cho gia đình 3 người có 1 bé, kinh phí 900k/đứa,
+    thuê xe có tài xế, muốn đi Hang Múa và Tuyệt Tình Cốc, thích chụp ảnh với ẩm thực.
+  expected:
+    budget_vnd: 900000
+    budget_scope: per_person
+    num_days: 2
+    num_people: 3
+    must_visit: *id010
+    transport_mode: rental_car_driver
+    group_type: gia_dinh_tre_nho
+    missing_fields: []
+    num_children: 1
+    interests: *id002
+- id: U048
+  text: Lập lịch Ninh Bình 4 ngày 3 đêm cho đi một mình, kinh phí 3 củ, đi xe limousine,
+    muốn đi Thung Ui Đàn Kính Thiên và Núi Non Nước, đi thong thả không cần vội.
+  expected:
+    budget_vnd: 3000000
+    budget_scope: total
+    num_days: 4
+    num_people: 1
+    must_visit: *id011
+    transport_mode: bus_train
+    group_type: mot_minh
+    missing_fields: []
+    pace: thong_tha
+- id: U049
+  text: Ngân sách tầm 800k/người cho nhóm 6 người, đi ô tô nhà, muốn đi Vườn chim
+    Thung Nham và Phố cổ Hoa Lư, muốn ở homestay gần Tam Cốc.
+  expected:
+    budget_vnd: 800000
+    budget_scope: per_person
+    num_people: 6
+    must_visit: *id012
+    transport_mode: car
+    group_type: nhom_ban
+    missing_fields:
+    - num_days
+    lodging_pref: homestay
+- id: U050
+  text: Mình định đi Ninh Bình 2N1Đ cho 2 vợ chồng, đi tàu hỏa từ ga Hà Nội, ghé Chùa
+    Bái Đính với Cố đô Hoa Lư, thích đi lịch dày cho bõ công.
+  expected:
+    num_days: 2
+    num_people: 2
+    must_visit: *id013
+    transport_mode: bus_train
+    group_type: cap_doi
+    missing_fields:
+    - budget_vnd
+    pace: day
+- id: U051
+  text: Lập lịch Ninh Bình cuối tuần 2 ngày cho đoàn 5 người có 2 bác lớn tuổi, kinh
+    phí 2 triệu, đi xe máy, muốn đi Tràng An và Đền Thái Vi, tránh Chùa Bái Đính vì
+    đã đi rồi.
+  expected:
+    budget_vnd: 2000000
+    budget_scope: total
+    num_days: 2
+    num_people: 5
+    must_visit: *id001
+    transport_mode: motorbike
+    group_type: nguoi_lon_tuoi
+    missing_fields: []
+    avoid: *id007
+- id: U052
+  text: Lập lịch Ninh Bình 3 ngày 2 đêm cho 3 chị em, kinh phí 1tr2 mỗi người, thuê
+    xe có tài xế, muốn đi Nhà thờ đá Phát Diệm, thích tìm hiểu lịch sử và làng nghề.
+  expected:
+    budget_vnd: 1200000
+    budget_scope: per_person
+    num_days: 3
+    num_people: 3
+    must_visit: *id003
+    transport_mode: rental_car_driver
+    group_type: nhom_ban
+    missing_fields: []
+    interests: *id009
+- id: U053
+  text: Lập lịch Ninh Bình 1 ngày đi sáng về tối cho cặp đôi, kinh phí 1.5 triệu/người,
+    đi xe limousine, muốn đi Đầm Vân Long và Chùa Địch Lộng.
+  expected:
+    budget_vnd: 1500000
+    budget_scope: per_person
+    num_days: 1
+    num_people: 2
+    must_visit: *id004
+    transport_mode: bus_train
+    group_type: cap_doi
+    missing_fields: []
+- id: U054
+  text: Lập lịch Ninh Bình đi trong ngày cho nhóm 4 bạn, kinh phí 10 triệu, đi ô tô
+    nhà, muốn đi Tam Cốc, Chùa Bích Động, mình ăn chay nhé.
+  expected:
+    budget_vnd: 10000000
+    budget_scope: total
+    num_days: 1
+    num_people: 4
+    must_visit: *id005
+    transport_mode: car
+    group_type: nhom_ban
+    missing_fields: []
+    vegetarian: true
+- id: U055
+  text: Lập lịch Ninh Bình 2 ngày 1 đêm cho gia đình 3 người có 1 bé, kinh phí 4tr5,
+    đi tàu hỏa từ ga Hà Nội, muốn đi Hồ Đồng Chương và Động Thiên Hà, thích chụp ảnh
+    với ẩm thực.
+  expected:
+    budget_vnd: 4500000
+    budget_scope: total
+    num_days: 2
+    num_people: 3
+    must_visit: *id006
+    transport_mode: bus_train
+    group_type: gia_dinh_tre_nho
+    missing_fields: []
+    num_children: 1
+    interests: *id002
+- id: U056
+  text: Lập lịch Ninh Bình 4 ngày 3 đêm cho đi một mình, kinh phí 5 triệu rưỡi, đi
+    xe máy, muốn đi Vườn quốc gia Cúc Phương, đi thong thả không cần vội.
+  expected:
+    budget_vnd: 5500000
+    budget_scope: total
+    num_days: 4
+    num_people: 1
+    must_visit: *id008
+    transport_mode: motorbike
+    group_type: mot_minh
+    missing_fields: []
+    pace: thong_tha
+- id: U057
+  text: Lập lịch Ninh Bình 3N2Đ cho nhóm 6 người, kinh phí 900k/đứa, thuê xe có tài
+    xế, muốn đi Hang Múa và Tuyệt Tình Cốc, muốn ở homestay gần Tam Cốc.
+  expected:
+    budget_vnd: 900000
+    budget_scope: per_person
+    num_days: 3
+    num_people: 6
+    must_visit: *id010
+    transport_mode: rental_car_driver
+    group_type: nhom_ban
+    missing_fields: []
+    lodging_pref: homestay
+- id: U058
+  text: Lập lịch Ninh Bình 2N1Đ cho 2 vợ chồng, kinh phí 3 củ, đi xe limousine, muốn
+    đi Thung Ui Đàn Kính Thiên và Núi Non Nước, thích đi lịch dày cho bõ công.
+  expected:
+    budget_vnd: 3000000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit: *id011
+    transport_mode: bus_train
+    group_type: cap_doi
+    missing_fields: []
+    pace: day
+- id: U059
+  text: Ngân sách tầm 800k/người cho đoàn 5 người có 2 bác lớn tuổi, đi ô tô nhà,
+    muốn đi Vườn chim Thung Nham và Phố cổ Hoa Lư, tránh Chùa Bái Đính vì đã đi rồi.
+  expected:
+    budget_vnd: 800000
+    budget_scope: per_person
+    num_people: 5
+    must_visit: *id012
+    transport_mode: car
+    group_type: nguoi_lon_tuoi
+    missing_fields:
+    - num_days
+    avoid: *id007
+- id: U060
+  text: Mình định đi Ninh Bình 3 ngày 2 đêm cho 3 chị em, đi tàu hỏa từ ga Hà Nội,
+    ghé Chùa Bái Đính với Cố đô Hoa Lư, thích tìm hiểu lịch sử và làng nghề.
+  expected:
+    num_days: 3
+    num_people: 3
+    must_visit: *id013
+    transport_mode: bus_train
+    group_type: nhom_ban
+    missing_fields:
+    - budget_vnd
+    interests: *id009
+- id: U061
+  text: Lập lịch Ninh Bình 1 ngày đi sáng về tối cho cặp đôi, kinh phí 2 triệu, đi
+    xe máy, muốn đi Tràng An và Đền Thái Vi.
+  expected:
+    budget_vnd: 2000000
+    budget_scope: total
+    num_days: 1
+    num_people: 2
+    must_visit: *id001
+    transport_mode: motorbike
+    group_type: cap_doi
+    missing_fields: []
+- id: U062
+  text: Lập lịch Ninh Bình đi trong ngày cho nhóm 4 bạn, kinh phí 1tr2 mỗi người,
+    thuê xe có tài xế, muốn đi Nhà thờ đá Phát Diệm, mình ăn chay nhé.
+  expected:
+    budget_vnd: 1200000
+    budget_scope: per_person
+    num_days: 1
+    num_people: 4
+    must_visit: *id003
+    transport_mode: rental_car_driver
+    group_type: nhom_ban
+    missing_fields: []
+    vegetarian: true
+- id: U063
+  text: Lập lịch Ninh Bình 2 ngày 1 đêm cho gia đình 3 người có 1 bé, kinh phí 1.5
+    triệu/người, đi xe limousine, muốn đi Đầm Vân Long và Chùa Địch Lộng, thích chụp
+    ảnh với ẩm thực.
+  expected:
+    budget_vnd: 1500000
+    budget_scope: per_person
+    num_days: 2
+    num_people: 3
+    must_visit: *id004
+    transport_mode: bus_train
+    group_type: gia_dinh_tre_nho
+    missing_fields: []
+    num_children: 1
+    interests: *id002
+- id: U064
+  text: Lập lịch Ninh Bình 4 ngày 3 đêm cho đi một mình, kinh phí 10 triệu, đi ô tô
+    nhà, muốn đi Tam Cốc, Chùa Bích Động, đi thong thả không cần vội.
+  expected:
+    budget_vnd: 10000000
+    budget_scope: total
+    num_days: 4
+    num_people: 1
+    must_visit: *id005
+    transport_mode: car
+    group_type: mot_minh
+    missing_fields: []
+    pace: thong_tha
+- id: U065
+  text: Lập lịch Ninh Bình 3N2Đ cho nhóm 6 người, kinh phí 4tr5, đi tàu hỏa từ ga
+    Hà Nội, muốn đi Hồ Đồng Chương và Động Thiên Hà, muốn ở homestay gần Tam Cốc.
+  expected:
+    budget_vnd: 4500000
+    budget_scope: total
+    num_days: 3
+    num_people: 6
+    must_visit: *id006
+    transport_mode: bus_train
+    group_type: nhom_ban
+    missing_fields: []
+    lodging_pref: homestay
+- id: U066
+  text: Lập lịch Ninh Bình 2N1Đ cho 2 vợ chồng, kinh phí 5 triệu rưỡi, đi xe máy,
+    muốn đi Vườn quốc gia Cúc Phương, thích đi lịch dày cho bõ công.
+  expected:
+    budget_vnd: 5500000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit: *id008
+    transport_mode: motorbike
+    group_type: cap_doi
+    missing_fields: []
+    pace: day
+- id: U067
+  text: Lập lịch Ninh Bình cuối tuần 2 ngày cho đoàn 5 người có 2 bác lớn tuổi, kinh
+    phí 900k/đứa, thuê xe có tài xế, muốn đi Hang Múa và Tuyệt Tình Cốc, tránh Chùa
+    Bái Đính vì đã đi rồi.
+  expected:
+    budget_vnd: 900000
+    budget_scope: per_person
+    num_days: 2
+    num_people: 5
+    must_visit: *id010
+    transport_mode: rental_car_driver
+    group_type: nguoi_lon_tuoi
+    missing_fields: []
+    avoid: *id007
+- id: U068
+  text: Lập lịch Ninh Bình 3 ngày 2 đêm cho 3 chị em, kinh phí 3 củ, đi xe limousine,
+    muốn đi Thung Ui Đàn Kính Thiên và Núi Non Nước, thích tìm hiểu lịch sử và làng
+    nghề.
+  expected:
+    budget_vnd: 3000000
+    budget_scope: total
+    num_days: 3
+    num_people: 3
+    must_visit: *id011
+    transport_mode: bus_train
+    group_type: nhom_ban
+    missing_fields: []
+    interests: *id009
+- id: U069
+  text: Ngân sách tầm 800k/người cho cặp đôi, đi ô tô nhà, muốn đi Vườn chim Thung
+    Nham và Phố cổ Hoa Lư.
+  expected:
+    budget_vnd: 800000
+    budget_scope: per_person
+    num_people: 2
+    must_visit: *id012
+    transport_mode: car
+    group_type: cap_doi
+    missing_fields:
+    - num_days
+- id: U070
+  text: Mình định đi Ninh Bình đi trong ngày cho nhóm 4 bạn, đi tàu hỏa từ ga Hà Nội,
+    ghé Chùa Bái Đính với Cố đô Hoa Lư, mình ăn chay nhé.
+  expected:
+    num_days: 1
+    num_people: 4
+    must_visit: *id013
+    transport_mode: bus_train
+    group_type: nhom_ban
+    missing_fields:
+    - budget_vnd
+    vegetarian: true
+- id: U071
+  text: Lập lịch Ninh Bình 2 ngày 1 đêm cho gia đình 3 người có 1 bé, kinh phí 2 triệu,
+    đi xe máy, muốn đi Tràng An và Đền Thái Vi, thích chụp ảnh với ẩm thực.
+  expected:
+    budget_vnd: 2000000
+    budget_scope: total
+    num_days: 2
+    num_people: 3
+    must_visit: *id001
+    transport_mode: motorbike
+    group_type: gia_dinh_tre_nho
+    missing_fields: []
+    num_children: 1
+    interests: *id002
+- id: U072
+  text: Lập lịch Ninh Bình 4 ngày 3 đêm cho đi một mình, kinh phí 1tr2 mỗi người,
+    thuê xe có tài xế, muốn đi Nhà thờ đá Phát Diệm, đi thong thả không cần vội.
+  expected:
+    budget_vnd: 1200000
+    budget_scope: per_person
+    num_days: 4
+    num_people: 1
+    must_visit: *id003
+    transport_mode: rental_car_driver
+    group_type: mot_minh
+    missing_fields: []
+    pace: thong_tha
+- id: U073
+  text: Lập lịch Ninh Bình 3N2Đ cho nhóm 6 người, kinh phí 1.5 triệu/người, đi xe
+    limousine, muốn đi Đầm Vân Long và Chùa Địch Lộng, muốn ở homestay gần Tam Cốc.
+  expected:
+    budget_vnd: 1500000
+    budget_scope: per_person
+    num_days: 3
+    num_people: 6
+    must_visit: *id004
+    transport_mode: bus_train
+    group_type: nhom_ban
+    missing_fields: []
+    lodging_pref: homestay
+- id: U074
+  text: Lập lịch Ninh Bình 2N1Đ cho 2 vợ chồng, kinh phí 10 triệu, đi ô tô nhà, muốn
+    đi Tam Cốc, Chùa Bích Động, thích đi lịch dày cho bõ công.
+  expected:
+    budget_vnd: 10000000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit: *id005
+    transport_mode: car
+    group_type: cap_doi
+    missing_fields: []
+    pace: day
+- id: U075
+  text: Lập lịch Ninh Bình cuối tuần 2 ngày cho đoàn 5 người có 2 bác lớn tuổi, kinh
+    phí 4tr5, đi tàu hỏa từ ga Hà Nội, muốn đi Hồ Đồng Chương và Động Thiên Hà, tránh
+    Chùa Bái Đính vì đã đi rồi.
+  expected:
+    budget_vnd: 4500000
+    budget_scope: total
+    num_days: 2
+    num_people: 5
+    must_visit: *id006
+    transport_mode: bus_train
+    group_type: nguoi_lon_tuoi
+    missing_fields: []
+    avoid: *id007
+- id: U076
+  text: Lập lịch Ninh Bình 3 ngày 2 đêm cho 3 chị em, kinh phí 5 triệu rưỡi, đi xe
+    máy, muốn đi Vườn quốc gia Cúc Phương, thích tìm hiểu lịch sử và làng nghề.
+  expected:
+    budget_vnd: 5500000
+    budget_scope: total
+    num_days: 3
+    num_people: 3
+    must_visit: *id008
+    transport_mode: motorbike
+    group_type: nhom_ban
+    missing_fields: []
+    interests: *id009
+- id: U077
+  text: Lập lịch Ninh Bình 1 ngày đi sáng về tối cho cặp đôi, kinh phí 900k/đứa, thuê
+    xe có tài xế, muốn đi Hang Múa và Tuyệt Tình Cốc.
+  expected:
+    budget_vnd: 900000
+    budget_scope: per_person
+    num_days: 1
+    num_people: 2
+    must_visit: *id010
+    transport_mode: rental_car_driver
+    group_type: cap_doi
+    missing_fields: []
+- id: U078
+  text: Lập lịch Ninh Bình đi trong ngày cho nhóm 4 bạn, kinh phí 3 củ, đi xe limousine,
+    muốn đi Thung Ui Đàn Kính Thiên và Núi Non Nước, mình ăn chay nhé.
+  expected:
+    budget_vnd: 3000000
+    budget_scope: total
+    num_days: 1
+    num_people: 4
+    must_visit: *id011
+    transport_mode: bus_train
+    group_type: nhom_ban
+    missing_fields: []
+    vegetarian: true
+- id: U079
+  text: Ngân sách tầm 800k/người cho gia đình 3 người có 1 bé, đi ô tô nhà, muốn đi
+    Vườn chim Thung Nham và Phố cổ Hoa Lư, thích chụp ảnh với ẩm thực.
+  expected:
+    budget_vnd: 800000
+    budget_scope: per_person
+    num_people: 3
+    must_visit: *id012
+    transport_mode: car
+    group_type: gia_dinh_tre_nho
+    missing_fields:
+    - num_days
+    num_children: 1
+    interests: *id002
+- id: U080
+  text: Mình định đi Ninh Bình 4 ngày 3 đêm cho đi một mình, đi tàu hỏa từ ga Hà Nội,
+    ghé Chùa Bái Đính với Cố đô Hoa Lư, đi thong thả không cần vội.
+  expected:
+    num_days: 4
+    num_people: 1
+    must_visit: *id013
+    transport_mode: bus_train
+    group_type: mot_minh
+    missing_fields:
+    - budget_vnd
+    pace: thong_tha
+- id: U081
+  text: Lập lịch Ninh Bình 3N2Đ cho nhóm 6 người, kinh phí 2 triệu, đi xe máy, muốn
+    đi Tràng An và Đền Thái Vi, muốn ở homestay gần Tam Cốc.
+  expected:
+    budget_vnd: 2000000
+    budget_scope: total
+    num_days: 3
+    num_people: 6
+    must_visit: *id001
+    transport_mode: motorbike
+    group_type: nhom_ban
+    missing_fields: []
+    lodging_pref: homestay
+- id: U082
+  text: Lập lịch Ninh Bình 2N1Đ cho 2 vợ chồng, kinh phí 1tr2 mỗi người, thuê xe có
+    tài xế, muốn đi Nhà thờ đá Phát Diệm, thích đi lịch dày cho bõ công.
+  expected:
+    budget_vnd: 1200000
+    budget_scope: per_person
+    num_days: 2
+    num_people: 2
+    must_visit: *id003
+    transport_mode: rental_car_driver
+    group_type: cap_doi
+    missing_fields: []
+    pace: day
+- id: U083
+  text: Lập lịch Ninh Bình cuối tuần 2 ngày cho đoàn 5 người có 2 bác lớn tuổi, kinh
+    phí 1.5 triệu/người, đi xe limousine, muốn đi Đầm Vân Long và Chùa Địch Lộng,
+    tránh Chùa Bái Đính vì đã đi rồi.
+  expected:
+    budget_vnd: 1500000
+    budget_scope: per_person
+    num_days: 2
+    num_people: 5
+    must_visit: *id004
+    transport_mode: bus_train
+    group_type: nguoi_lon_tuoi
+    missing_fields: []
+    avoid: *id007
+- id: U084
+  text: Lập lịch Ninh Bình 3 ngày 2 đêm cho 3 chị em, kinh phí 10 triệu, đi ô tô nhà,
+    muốn đi Tam Cốc, Chùa Bích Động, thích tìm hiểu lịch sử và làng nghề.
+  expected:
+    budget_vnd: 10000000
+    budget_scope: total
+    num_days: 3
+    num_people: 3
+    must_visit: *id005
+    transport_mode: car
+    group_type: nhom_ban
+    missing_fields: []
+    interests: *id009
+- id: U085
+  text: Lập lịch Ninh Bình 1 ngày đi sáng về tối cho cặp đôi, kinh phí 4tr5, đi tàu
+    hỏa từ ga Hà Nội, muốn đi Hồ Đồng Chương và Động Thiên Hà.
+  expected:
+    budget_vnd: 4500000
+    budget_scope: total
+    num_days: 1
+    num_people: 2
+    must_visit: *id006
+    transport_mode: bus_train
+    group_type: cap_doi
+    missing_fields: []
+- id: U086
+  text: Lập lịch Ninh Bình đi trong ngày cho nhóm 4 bạn, kinh phí 5 triệu rưỡi, đi
+    xe máy, muốn đi Vườn quốc gia Cúc Phương, mình ăn chay nhé.
+  expected:
+    budget_vnd: 5500000
+    budget_scope: total
+    num_days: 1
+    num_people: 4
+    must_visit: *id008
+    transport_mode: motorbike
+    group_type: nhom_ban
+    missing_fields: []
+    vegetarian: true
+- id: U087
+  text: Lập lịch Ninh Bình 2 ngày 1 đêm cho gia đình 3 người có 1 bé, kinh phí 900k/đứa,
+    thuê xe có tài xế, muốn đi Hang Múa và Tuyệt Tình Cốc, thích chụp ảnh với ẩm thực.
+  expected:
+    budget_vnd: 900000
+    budget_scope: per_person
+    num_days: 2
+    num_people: 3
+    must_visit: *id010
+    transport_mode: rental_car_driver
+    group_type: gia_dinh_tre_nho
+    missing_fields: []
+    num_children: 1
+    interests: *id002
+- id: U088
+  text: Lập lịch Ninh Bình 4 ngày 3 đêm cho đi một mình, kinh phí 3 củ, đi xe limousine,
+    muốn đi Thung Ui Đàn Kính Thiên và Núi Non Nước, đi thong thả không cần vội.
+  expected:
+    budget_vnd: 3000000
+    budget_scope: total
+    num_days: 4
+    num_people: 1
+    must_visit: *id011
+    transport_mode: bus_train
+    group_type: mot_minh
+    missing_fields: []
+    pace: thong_tha
+- id: U089
+  text: Ngân sách tầm 800k/người cho nhóm 6 người, đi ô tô nhà, muốn đi Vườn chim
+    Thung Nham và Phố cổ Hoa Lư, muốn ở homestay gần Tam Cốc.
+  expected:
+    budget_vnd: 800000
+    budget_scope: per_person
+    num_people: 6
+    must_visit: *id012
+    transport_mode: car
+    group_type: nhom_ban
+    missing_fields:
+    - num_days
+    lodging_pref: homestay
+- id: U090
+  text: Mình định đi Ninh Bình 2N1Đ cho 2 vợ chồng, đi tàu hỏa từ ga Hà Nội, ghé Chùa
+    Bái Đính với Cố đô Hoa Lư, thích đi lịch dày cho bõ công.
+  expected:
+    num_days: 2
+    num_people: 2
+    must_visit: *id013
+    transport_mode: bus_train
+    group_type: cap_doi
+    missing_fields:
+    - budget_vnd
+    pace: day
+- id: U091
+  text: Lập lịch Ninh Bình cuối tuần 2 ngày cho đoàn 5 người có 2 bác lớn tuổi, kinh
+    phí 2 triệu, đi xe máy, muốn đi Tràng An và Đền Thái Vi, tránh Chùa Bái Đính vì
+    đã đi rồi.
+  expected:
+    budget_vnd: 2000000
+    budget_scope: total
+    num_days: 2
+    num_people: 5
+    must_visit: *id001
+    transport_mode: motorbike
+    group_type: nguoi_lon_tuoi
+    missing_fields: []
+    avoid: *id007
+- id: U092
+  text: Lập lịch Ninh Bình 3 ngày 2 đêm cho 3 chị em, kinh phí 1tr2 mỗi người, thuê
+    xe có tài xế, muốn đi Nhà thờ đá Phát Diệm, thích tìm hiểu lịch sử và làng nghề.
+  expected:
+    budget_vnd: 1200000
+    budget_scope: per_person
+    num_days: 3
+    num_people: 3
+    must_visit: *id003
+    transport_mode: rental_car_driver
+    group_type: nhom_ban
+    missing_fields: []
+    interests: *id009
+- id: U093
+  text: Lập lịch Ninh Bình 1 ngày đi sáng về tối cho cặp đôi, kinh phí 1.5 triệu/người,
+    đi xe limousine, muốn đi Đầm Vân Long và Chùa Địch Lộng.
+  expected:
+    budget_vnd: 1500000
+    budget_scope: per_person
+    num_days: 1
+    num_people: 2
+    must_visit: *id004
+    transport_mode: bus_train
+    group_type: cap_doi
+    missing_fields: []
+- id: U094
+  text: Lập lịch Ninh Bình đi trong ngày cho nhóm 4 bạn, kinh phí 10 triệu, đi ô tô
+    nhà, muốn đi Tam Cốc, Chùa Bích Động, mình ăn chay nhé.
+  expected:
+    budget_vnd: 10000000
+    budget_scope: total
+    num_days: 1
+    num_people: 4
+    must_visit: *id005
+    transport_mode: car
+    group_type: nhom_ban
+    missing_fields: []
+    vegetarian: true
+- id: U095
+  text: Lập lịch Ninh Bình 2 ngày 1 đêm cho gia đình 3 người có 1 bé, kinh phí 4tr5,
+    đi tàu hỏa từ ga Hà Nội, muốn đi Hồ Đồng Chương và Động Thiên Hà, thích chụp ảnh
+    với ẩm thực.
+  expected:
+    budget_vnd: 4500000
+    budget_scope: total
+    num_days: 2
+    num_people: 3
+    must_visit: *id006
+    transport_mode: bus_train
+    group_type: gia_dinh_tre_nho
+    missing_fields: []
+    num_children: 1
+    interests: *id002
+- id: U096
+  text: Lập lịch Ninh Bình 4 ngày 3 đêm cho đi một mình, kinh phí 5 triệu rưỡi, đi
+    xe máy, muốn đi Vườn quốc gia Cúc Phương, đi thong thả không cần vội.
+  expected:
+    budget_vnd: 5500000
+    budget_scope: total
+    num_days: 4
+    num_people: 1
+    must_visit: *id008
+    transport_mode: motorbike
+    group_type: mot_minh
+    missing_fields: []
+    pace: thong_tha
+- id: U097
+  text: Lập lịch Ninh Bình 3N2Đ cho nhóm 6 người, kinh phí 900k/đứa, thuê xe có tài
+    xế, muốn đi Hang Múa và Tuyệt Tình Cốc, muốn ở homestay gần Tam Cốc.
+  expected:
+    budget_vnd: 900000
+    budget_scope: per_person
+    num_days: 3
+    num_people: 6
+    must_visit: *id010
+    transport_mode: rental_car_driver
+    group_type: nhom_ban
+    missing_fields: []
+    lodging_pref: homestay
+- id: U098
+  text: Lập lịch Ninh Bình 2N1Đ cho 2 vợ chồng, kinh phí 3 củ, đi xe limousine, muốn
+    đi Thung Ui Đàn Kính Thiên và Núi Non Nước, thích đi lịch dày cho bõ công.
+  expected:
+    budget_vnd: 3000000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit: *id011
+    transport_mode: bus_train
+    group_type: cap_doi
+    missing_fields: []
+    pace: day
+- id: U099
+  text: Ngân sách tầm 800k/người cho đoàn 5 người có 2 bác lớn tuổi, đi ô tô nhà,
+    muốn đi Vườn chim Thung Nham và Phố cổ Hoa Lư, tránh Chùa Bái Đính vì đã đi rồi.
+  expected:
+    budget_vnd: 800000
+    budget_scope: per_person
+    num_people: 5
+    must_visit: *id012
+    transport_mode: car
+    group_type: nguoi_lon_tuoi
+    missing_fields:
+    - num_days
+    avoid: *id007
+- id: U100
+  text: Mình định đi Ninh Bình 3 ngày 2 đêm cho 3 chị em, đi tàu hỏa từ ga Hà Nội,
+    ghé Chùa Bái Đính với Cố đô Hoa Lư, thích tìm hiểu lịch sử và làng nghề.
+  expected:
+    num_days: 3
+    num_people: 3
+    must_visit: *id013
+    transport_mode: bus_train
+    group_type: nhom_ban
+    missing_fields:
+    - budget_vnd
+    interests: *id009

@@ -1,0 +1,194 @@
+id: chua-ban-long
+parent_id: null
+name_vi: Chùa Bàn Long
+name_en: Ban Long Cave Pagoda
+aliases:
+- Bàn Long Tự
+- Động Bàn Long
+region: ninh_binh_cu
+zone_id: trang_an_hoa_lu
+category: tam_linh
+tags:
+- chua
+- hang_dong
+- tam_linh
+- hoang_so
+- lich_su
+- mien_phi
+description_vi: Ngôi chùa cổ hơn 10 thế kỷ nằm ẩn trong hang động tự nhiên trên núi
+  Đại Tượng, không gian thanh tĩnh, ít khách du lịch và rất gần bến thuyền Tràng An.
+lat: 20.25355
+lon: 105.92149
+entry_points:
+- id: cong-chua-ban-long
+  type: main_gate
+  name_vi: Lối vào Chùa Bàn Long
+  lat: 20.25355
+  lon: 105.92149
+  is_primary: true
+address: Phường Hoa Lư (xã Ninh Xuân cũ), Tỉnh Ninh Bình
+ward_new: Phường Hoa Lư
+commune_old: Xã Ninh Xuân
+district_old: Huyện Hoa Lư
+phone: null
+website: null
+booking_url: null
+open_hours:
+  seasons:
+  - name: all_year
+    months:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    weekday:
+    - - 07:00
+      - '17:00'
+    weekend:
+    - - 07:00
+      - '17:00'
+    entry_close: '16:15'
+    site_close: '17:00'
+  closed_weekdays: []
+  note: null
+pricing_policy:
+  note: Miễn phí vào lễ chùa.
+options:
+- id: tham-quan-chua-hang
+  name_vi: Vãn cảnh & chiêm bái Chùa Bàn Long trong hang núi
+  duration_min: 45
+  duration_range:
+  - 30
+  - 60
+  latest_start: '16:00'
+  physical_level: null
+  rain_ok: null
+  is_default: true
+  costs:
+  - cost_type: admission
+    label_vi: Vào cửa Chùa Bàn Long (miễn phí)
+    billing_unit: per_person
+    rounding_rule: exact
+    mandatory: true
+    price_adult: 0
+    price_child: 0
+    price_senior: 0
+  highlights:
+  - Chùa cổ trong động đá tự nhiên
+  - Khối nhũ đá hình rồng uốn lượn
+ancillary_costs: []
+best_time_of_day:
+- sang
+- chieu
+month_scores:
+  1: 4
+  2: 4
+  3: 5
+  4: 5
+  5: 4
+  6: 3
+  7: 3
+  8: 3
+  9: 4
+  10: 5
+  11: 5
+  12: 4
+crowd_pattern:
+  weekday:
+    sang: 1
+    trua: 1
+    chieu: 1
+  weekend:
+    sang: 2
+    trua: 1
+    chieu: 2
+  holiday:
+    sang: 2
+    trua: 2
+    chieu: 2
+queue_wait_min:
+  weekday: 0
+  weekend: 5
+  holiday: 10
+closure_conditions: []
+indoor_outdoor: indoor
+physical_level: 2
+rain_ok: true
+suitable_for:
+- gia_dinh
+- cap_doi
+- nhom_ban
+- mot_minh
+- khach_nuoc_ngoai
+not_suitable_for: []
+accessibility:
+  wheelchair_accessible: false
+  elderly_friendly: true
+  stroller_friendly: false
+  step_count_approx: 45
+popularity: 2
+parking_info: null
+dress_code: Trang phục lịch sự, kín đáo.
+notes: Chùa nằm trọn trong hang đá nên là điểm thay thế rất tốt khi trời mưa gần Tràng
+  An.
+tips: []
+osm_id: node/10220706854
+wikidata_id: null
+sources:
+  osm:
+    url: https://www.openstreetmap.org/node/10220706854
+    type: osm
+    accessed_at: '2026-12-05'
+  dulichnb:
+    url: https://dulichninhbinh.com.vn
+    type: government
+    accessed_at: '2026-12-05'
+  derived_review:
+    type: derived
+    title: Tổng hợp thời lượng, mức đông, mức vận động và điểm theo tháng
+    accessed_at: '2026-12-05'
+field_sources:
+  coordinates:
+  - osm
+  address:
+  - osm
+  - dulichnb
+  options:
+  - dulichnb
+  crowd_pattern:
+  - derived_review
+  queue_wait_min:
+  - derived_review
+  month_scores:
+  - derived_review
+  accessibility:
+  - derived_review
+field_confidence:
+  coordinates: medium
+  open_hours: low
+  costs: medium
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
+meta:
+  collected_at: '2026-12-05'
+  last_verified: null
+  confidence: medium
+  needs_review: true
+  derived_fields:
+  - best_time_of_day
+  - month_scores
+  - crowd_pattern
+  - queue_wait_min
+  - physical_level
+  - rain_ok
+  review_notes: POI Tier B/C chờ kiểm tra thực tế trước khi gắn last_verified.
+  status: active

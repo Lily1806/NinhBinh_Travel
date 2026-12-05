@@ -1,0 +1,198 @@
+id: co-so-bao-ton-gau-ninh-binh
+parent_id: null
+name_vi: Cơ sở Bảo tồn Gấu Ninh Bình (FOUR PAWS)
+name_en: BEAR SANCTUARY Ninh Binh (FOUR PAWS)
+aliases:
+- Trại bảo tồn gấu Ninh Bình
+- FOUR PAWS Ninh Bình
+region: ninh_binh_cu
+zone_id: nho_quan_cuc_phuong
+category: thien_nhien
+tags:
+- dong_vat_hoang_da
+- giao_duc
+- sinh_thai
+- thien_nhien
+description_vi: Cơ sở cứu hộ và bảo tồn gấu theo tiêu chuẩn quốc tế do tổ chức FOUR
+  PAWS vận hành, cách cổng VQG Cúc Phương khoảng 8 km. Có cầu đi bộ trên cao (Skywalk)
+  ngắm gấu trong môi trường bán hoang dã và nhà hàng thuần chay.
+lat: 20.20785
+lon: 105.76336
+entry_points:
+- id: cong-co-so-bao-ton-gau-ninh-binh
+  type: main_gate
+  name_vi: Lối vào Cơ sở Bảo tồn Gấu Ninh Bình (FOUR PAWS)
+  lat: 20.20785
+  lon: 105.76336
+  is_primary: true
+address: Xã Kỳ Phú (cũ), Khu vực Nho Quan, Tỉnh Ninh Bình
+ward_new: null
+commune_old: Xã Kỳ Phú
+district_old: Huyện Nho Quan
+phone: null
+website: https://www.bearsanctuary-ninhbinh.org
+booking_url: https://www.bearsanctuary-ninhbinh.org
+open_hours:
+  seasons:
+  - name: all_year
+    months:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    weekday:
+    - - 09:00
+      - '17:00'
+    weekend:
+    - - 09:00
+      - '17:00'
+    entry_close: '16:00'
+    site_close: '17:00'
+  closed_weekdays:
+  - tue
+  note: Đóng cửa thứ Ba hằng tuần.
+pricing_policy:
+  note: Tham quan cầu trên cao Skywalk ~50.000 đ người lớn, 30.000 đ trẻ em; đóng
+    cửa ngày Thứ Ba.
+options:
+- id: skywalk-ngam-gau
+  name_vi: Tham quan cầu trên cao (Skywalk) & triển lãm bảo tồn gấu
+  duration_min: 90
+  duration_range:
+  - 60
+  - 120
+  latest_start: '15:30'
+  is_default: true
+  costs:
+  - cost_type: admission
+    label_vi: Vé tuyến cầu trên cao Skywalk (FOUR PAWS)
+    billing_unit: per_person
+    rounding_rule: exact
+    mandatory: true
+    price_adult: 50000
+    price_child: 30000
+    price_senior: null
+  highlights:
+  - Quan sát gấu ngựa/gấu chó sống bán hoang dã từ cầu Skywalk
+  - Nhà hàng thuần chay thân thiện môi trường
+ancillary_costs: []
+best_time_of_day:
+- sang
+- chieu
+month_scores:
+  1: 4
+  2: 4
+  3: 5
+  4: 5
+  5: 4
+  6: 3
+  7: 3
+  8: 3
+  9: 4
+  10: 5
+  11: 5
+  12: 4
+crowd_pattern:
+  weekday:
+    sang: 1
+    trua: 1
+    chieu: 1
+  weekend:
+    sang: 2
+    trua: 1
+    chieu: 2
+  holiday:
+    sang: 2
+    trua: 2
+    chieu: 2
+queue_wait_min:
+  weekday: 0
+  weekend: 5
+  holiday: 10
+closure_conditions: []
+indoor_outdoor: mixed
+physical_level: 1
+rain_ok: true
+suitable_for:
+- gia_dinh
+- tre_nho
+- nguoi_lon_tuoi
+- cap_doi
+- nhom_ban
+- mot_minh
+- khach_nuoc_ngoai
+not_suitable_for: []
+accessibility:
+  wheelchair_accessible: true
+  elderly_friendly: true
+  stroller_friendly: true
+  step_count_approx: 5
+popularity: 4
+parking_info: null
+dress_code: null
+notes: null
+tips: []
+osm_id: node/7060605287
+wikidata_id: Q63559191
+sources:
+  osm:
+    url: https://www.openstreetmap.org/node/7060605287
+    type: osm
+    accessed_at: '2026-12-05'
+  official:
+    url: https://www.bearsanctuary-ninhbinh.org
+    type: official
+    accessed_at: '2026-12-05'
+  mia:
+    url: https://mia.vn
+    type: blog
+    accessed_at: '2026-12-05'
+  derived_review:
+    type: derived
+    title: Tổng hợp thời lượng, mức đông, mức vận động và điểm theo tháng
+    accessed_at: '2026-12-05'
+field_sources:
+  coordinates:
+  - osm
+  open_hours:
+  - official
+  options:
+  - mia
+  - official
+  crowd_pattern:
+  - derived_review
+  queue_wait_min:
+  - derived_review
+  month_scores:
+  - derived_review
+  accessibility:
+  - derived_review
+field_confidence:
+  coordinates: medium
+  open_hours: medium
+  costs: medium
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
+meta:
+  collected_at: '2026-12-05'
+  last_verified: null
+  confidence: medium
+  needs_review: true
+  derived_fields:
+  - best_time_of_day
+  - month_scores
+  - crowd_pattern
+  - queue_wait_min
+  - physical_level
+  - rain_ok
+  review_notes: POI Tier B/C chờ kiểm tra thực tế trước khi gắn last_verified.
+  status: active

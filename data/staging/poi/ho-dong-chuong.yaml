@@ -1,0 +1,202 @@
+id: ho-dong-chuong
+parent_id: null
+name_vi: Hồ Đồng Chương (Đồi thông Đồng Chương)
+name_en: Dong Chuong Lake & Pine Hill
+aliases: []
+region: ninh_binh_cu
+zone_id: nho_quan_cuc_phuong
+category: nghi_duong
+tags:
+- ho_nuoc
+- thien_nhien
+- chup_anh
+- sinh_thai
+- nghi_duong
+- xe_dap
+description_vi: Hồ nước ngọt tự nhiên bao quanh bởi đồi thông xanh mướt được ví như
+  'Đà Lạt thu nhỏ' của Ninh Bình, phù hợp dã ngoại, đạp xe, chèo kayak và cắm trại
+  cuối tuần.
+lat: 20.2385
+lon: 105.789
+entry_points:
+- id: cong-ho-dong-chuong
+  type: main_gate
+  name_vi: Lối vào Hồ Đồng Chương (Đồi thông Đồng Chương)
+  lat: 20.2385
+  lon: 105.789
+  is_primary: true
+address: Phú Long / Phú Lộc (cũ), Khu vực Nho Quan, Tỉnh Ninh Bình
+ward_new: null
+commune_old: Xã Phú Long
+district_old: Huyện Nho Quan
+phone: null
+website: https://hodongchuong.com
+booking_url: null
+open_hours:
+  seasons:
+  - name: all_year
+    months:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    weekday:
+    - - 07:30
+      - '18:00'
+    weekend:
+    - - 07:30
+      - '18:00'
+    entry_close: '16:30'
+    site_close: '18:00'
+  closed_weekdays: []
+  note: null
+pricing_policy:
+  child_free_below_cm: 120
+options:
+- id: tham-quan-doi-thong
+  name_vi: Vé tham quan, dạo đồi thông & chụp ảnh Hồ Đồng Chương
+  duration_min: 90
+  duration_range:
+  - 60
+  - 120
+  latest_start: '16:15'
+  is_default: true
+  costs:
+  - cost_type: admission
+    label_vi: Vé tham quan cơ bản Hồ Đồng Chương
+    billing_unit: per_person
+    rounding_rule: exact
+    mandatory: true
+    price_adult: 30000
+    price_child: 0
+    price_senior: null
+- id: combo-vui-choi-xe-dien
+  name_vi: Combo tham quan + xe điện nội khu & khu trò chơi lưới
+  duration_min: 180
+  duration_range:
+  - 150
+  - 240
+  latest_start: '14:30'
+  is_default: false
+  costs:
+  - cost_type: combo
+    label_vi: Combo Đồi thông + xe điện + trò chơi lưới
+    billing_unit: per_person
+    rounding_rule: exact
+    mandatory: true
+    price_adult: 250000
+    price_child: 200000
+    price_senior: null
+ancillary_costs: []
+best_time_of_day:
+- sang
+- chieu
+month_scores:
+  1: 4
+  2: 4
+  3: 5
+  4: 5
+  5: 4
+  6: 3
+  7: 3
+  8: 3
+  9: 4
+  10: 5
+  11: 5
+  12: 4
+crowd_pattern:
+  weekday:
+    sang: 1
+    trua: 1
+    chieu: 1
+  weekend:
+    sang: 2
+    trua: 1
+    chieu: 2
+  holiday:
+    sang: 2
+    trua: 2
+    chieu: 2
+queue_wait_min:
+  weekday: 0
+  weekend: 5
+  holiday: 10
+closure_conditions: []
+indoor_outdoor: outdoor
+physical_level: 2
+rain_ok: false
+suitable_for:
+- gia_dinh
+- tre_nho
+- cap_doi
+- nhom_ban
+- mot_minh
+not_suitable_for: []
+accessibility:
+  wheelchair_accessible: false
+  elderly_friendly: true
+  stroller_friendly: false
+  step_count_approx: 20
+popularity: 3
+parking_info: null
+dress_code: null
+notes: null
+tips: []
+osm_id: null
+wikidata_id: Q10772078
+sources:
+  official:
+    url: https://hodongchuong.com
+    type: official
+    accessed_at: '2026-12-05'
+  vietnamtourism_gov:
+    url: https://vietnamtourism.gov.vn
+    type: government
+    accessed_at: '2026-12-05'
+  derived_review:
+    type: derived
+    title: Tổng hợp thời lượng, mức đông, mức vận động và điểm theo tháng
+    accessed_at: '2026-12-05'
+field_sources:
+  coordinates:
+  - vietnamtourism_gov
+  options:
+  - official
+  crowd_pattern:
+  - derived_review
+  queue_wait_min:
+  - derived_review
+  month_scores:
+  - derived_review
+  accessibility:
+  - derived_review
+field_confidence:
+  coordinates: low
+  open_hours: low
+  costs: medium
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
+meta:
+  collected_at: '2026-12-05'
+  last_verified: null
+  confidence: medium
+  needs_review: true
+  derived_fields:
+  - best_time_of_day
+  - month_scores
+  - crowd_pattern
+  - queue_wait_min
+  - physical_level
+  - rain_ok
+  review_notes: Xác minh tọa độ chính xác cổng bán vé khu du lịch đồi thông (cạnh
+    Trang An Golf & Resort).
+  status: active

@@ -1,0 +1,175 @@
+id: ho-yen-thang
+parent_id: null
+name_vi: Hồ Yên Thắng
+name_en: Yen Thang Lake
+aliases: []
+region: ninh_binh_cu
+zone_id: tam_diep_yen_mo
+category: nghi_duong
+tags:
+- ho_nuoc
+- nghi_duong
+- thien_nhien
+- sinh_thai
+description_vi: Hồ nước ngọt rộng lớn trải dài giữa địa bàn Tam Điệp và Yên Mô cũ,
+  nổi bật với không gian yên tĩnh, sân golf Hoàng Gia và khu nghỉ dưỡng sinh thái
+  ven hồ.
+lat: 20.139672
+lon: 105.950982
+entry_points:
+- id: cong-ho-yen-thang
+  type: main_gate
+  name_vi: Lối vào Hồ Yên Thắng
+  lat: 20.139672
+  lon: 105.950982
+  is_primary: true
+address: Khu vực Tam Điệp – Yên Mô cũ, Tỉnh Ninh Bình
+ward_new: null
+commune_old: Xã Yên Thắng
+district_old: Huyện Yên Mô
+phone: null
+website: null
+booking_url: null
+open_hours:
+  seasons:
+  - name: all_year
+    months:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    weekday:
+    - - 06:00
+      - '18:00'
+    weekend:
+    - - 06:00
+      - '18:00'
+    entry_close: '17:00'
+    site_close: '18:00'
+  closed_weekdays: []
+  note: null
+pricing_policy: {}
+options:
+- id: ngam-canh-ho-yen-thang
+  name_vi: Vãn cảnh ven hồ Yên Thắng & nghỉ dưỡng
+  duration_min: 60
+  duration_range:
+  - 45
+  - 90
+  latest_start: '17:00'
+  is_default: true
+  costs:
+  - cost_type: admission
+    label_vi: Khu vực ven hồ công cộng (miễn phí; dịch vụ resort tính riêng)
+    billing_unit: per_person
+    rounding_rule: exact
+    mandatory: true
+    price_adult: 0
+    price_child: 0
+    price_senior: 0
+ancillary_costs: []
+best_time_of_day:
+- sang
+- chieu
+month_scores:
+  1: 4
+  2: 4
+  3: 5
+  4: 5
+  5: 4
+  6: 3
+  7: 3
+  8: 3
+  9: 4
+  10: 5
+  11: 5
+  12: 4
+crowd_pattern:
+  weekday:
+    sang: 1
+    trua: 1
+    chieu: 1
+  weekend:
+    sang: 2
+    trua: 1
+    chieu: 2
+  holiday:
+    sang: 2
+    trua: 2
+    chieu: 2
+queue_wait_min:
+  weekday: 0
+  weekend: 5
+  holiday: 10
+closure_conditions: []
+indoor_outdoor: outdoor
+physical_level: 1
+rain_ok: false
+suitable_for:
+- gia_dinh
+- cap_doi
+- nhom_ban
+- mot_minh
+- khach_nuoc_ngoai
+not_suitable_for: []
+accessibility:
+  wheelchair_accessible: false
+  elderly_friendly: true
+  stroller_friendly: false
+  step_count_approx: 20
+popularity: 2
+parking_info: null
+dress_code: null
+notes: null
+tips: []
+osm_id: way/24426620
+wikidata_id: Q10772064
+sources:
+  osm:
+    url: https://www.openstreetmap.org/way/24426620
+    type: osm
+    accessed_at: '2026-12-05'
+  derived_review:
+    type: derived
+    title: Tổng hợp thời lượng, mức đông, mức vận động và điểm theo tháng
+    accessed_at: '2026-12-05'
+field_sources:
+  coordinates:
+  - osm
+  crowd_pattern:
+  - derived_review
+  queue_wait_min:
+  - derived_review
+  month_scores:
+  - derived_review
+  accessibility:
+  - derived_review
+field_confidence:
+  coordinates: medium
+  open_hours: low
+  costs: low
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
+meta:
+  collected_at: '2026-12-05'
+  last_verified: null
+  confidence: medium
+  needs_review: true
+  derived_fields:
+  - best_time_of_day
+  - month_scores
+  - crowd_pattern
+  - queue_wait_min
+  - physical_level
+  - rain_ok
+  review_notes: POI Tier B/C chờ kiểm tra thực tế trước khi gắn last_verified.
+  status: active

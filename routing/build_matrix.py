@@ -41,20 +41,35 @@ def build_matrix(modes: tuple[str, ...] = ("car", "motorbike", "walk")) -> None:
             for mode in modes:
                 tm = time.time()
                 rows = []
-                for fid, lat1, lon1 in points:
-                    if mode == "walk" and fid == "hub_ha_noi":
-                        continue
+                # Tính riêng hub_ha_noi -> tất cả (đi vào Ninh Bình) để 58 điểm nội tỉnh không cần giãn Dijkstra lên tới Hà Nội
+                hn_pt = next((p for p in points if p[0] == "hub_ha_noi"), None)
+                nb_points = [p for p in points if p[0] != "hub_ha_noi"]
+
+                if mode != "walk" and hn_pt is not None:
+                    _, hlat, hlon = hn_pt
+                    hn_res = router.route_one_to_many(
+                        hlat, hlon, nb_points, mode=mode, with_geometry=(mode == "car"), cutoff_min=240.0
+                    )
+                    rows.append(("hub_ha_noi", "hub_ha_noi", mode, 0.0, 0.0, None, today, "osm_graph"))
+                    for tid, res in hn_res.items():
+                        geom_json = json.dumps(res.geometry) if res.geometry else None
+                        rev_geom = json.dumps(list(reversed(res.geometry))) if res.geometry else None
+                        rows.append(("hub_ha_noi", tid, mode, res.duration_min, res.distance_km, geom_json, today, res.engine))
+                        # chiều về Ninh Bình -> Hà Nội đối xứng trên cùng trục cao tốc/QL1A
+                        rows.append((tid, "hub_ha_noi", mode, res.duration_min, res.distance_km, rev_geom, today, res.engine))
+
+                for fid, lat1, lon1 in nb_points:
                     targets = []
-                    for tid, lat2, lon2 in points:
+                    for tid, lat2, lon2 in nb_points:
                         if fid == tid:
                             rows.append((fid, tid, mode, 0.0, 0.0, None, today, "osm_graph"))
                             continue
-                        if mode == "walk" and (tid == "hub_ha_noi" or (abs(lat1 - lat2) + abs(lon1 - lon2)) > 0.08):
+                        if mode == "walk" and (abs(lat1 - lat2) + abs(lon1 - lon2)) > 0.08:
                             continue
                         targets.append((tid, lat2, lon2))
                     if not targets:
                         continue
-                    cutoff = 110.0 if mode == "walk" else (240.0 if fid == "hub_ha_noi" else 220.0)
+                    cutoff = 100.0 if mode == "walk" else 130.0
                     res_map = router.route_one_to_many(
                         lat1, lon1, targets, mode=mode, with_geometry=(mode == "car"), cutoff_min=cutoff
                     )

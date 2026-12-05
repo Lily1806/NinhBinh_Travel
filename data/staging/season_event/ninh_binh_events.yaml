@@ -1,0 +1,228 @@
+# Mùa vụ, lễ hội và thời tiết ảnh hưởng trực tiếp tới điểm số & cảnh báo lịch trình (18 sự kiện)
+items:
+  - id: mua-lua-chin-tam-coc
+    name_vi: Mùa lúa chín vàng Tam Cốc (Tuần Du lịch Sắc vàng Tam Cốc – Tràng An)
+    kind: mua_vu
+    solar_months: [5, 6]
+    solar_range: ["05-20", "06-15"]
+    poi_ids: [tam-coc, hang-mua, dong-am-tien-ho-sen-tam-coc, chua-bich-dong]
+    effect: [dep_hon, dong_hon, gia_tang]
+    note: Thời điểm đẹp nhất trong năm để đi thuyền Tam Cốc và leo đỉnh Hang Múa; nên đặt phòng trước 2–3 tuần.
+    sources: { s1: { url: "https://visitninhbinh.com.vn", type: government, accessed_at: "2026-12-05" } }
+    field_sources: { timing: [s1] }
+    field_confidence: { timing: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: mua-sen-hang-mua-bich-dong
+    name_vi: Mùa hoa sen nở tại Hang Múa, Chùa Bích Động & Tràng An
+    kind: mua_vu
+    solar_months: [6, 7]
+    solar_range: ["06-01", "07-20"]
+    poi_ids: [hang-mua, chua-bich-dong, trang-an]
+    effect: [dep_hon, dong_hon]
+    note: Hoa sen nở đẹp nhất vào sáng sớm (06:00–08:30).
+    sources: { s1: { url: "https://dulichninhbinh.com.vn", type: government, accessed_at: "2026-12-05" } }
+    field_sources: { timing: [s1] }
+    field_confidence: { timing: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: mua-buom-cuc-phuong
+    name_vi: Mùa bướm rừng & đom đóm Vườn quốc gia Cúc Phương
+    kind: mua_vu
+    solar_months: [4, 5]
+    solar_range: ["04-15", "05-25"]
+    poi_ids: [vuon-quoc-gia-cuc-phuong, cuc-phuong-cay-cho-ngan-nam, cuc-phuong-dong-nguoi-xua]
+    effect: [dep_hon, dong_hon]
+    note: Hàng triệu cá thể bướm rừng nở rộ vào ngày nắng sau mưa đầu hè; cuối tuần rất đông.
+    sources: { s1: { url: "https://dulichcucphuong.com.vn", type: official, accessed_at: "2026-12-05" } }
+    field_sources: { timing: [s1] }
+    field_confidence: { timing: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: le-hoi-chua-bai-dinh
+    name_vi: Lễ hội xuân Chùa Bái Đính
+    kind: le_hoi
+    solar_months: [2, 3, 4]
+    lunar_range: ["01-06", "03-30"]
+    poi_ids: [chua-bai-dinh, chua-bai-dinh-co]
+    effect: [dong_hon, gia_tang]
+    note: Khai hội mùng 6 tháng Giêng âm lịch, kéo dài hết tháng 3 âm lịch; cao điểm chờ xe điện 30–60 phút.
+    sources: { s1: { url: "https://visitninhbinh.com.vn", type: government, accessed_at: "2026-12-05" } }
+    field_sources: { timing: [s1] }
+    field_confidence: { timing: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: le-hoi-hoa-lu
+    name_vi: Lễ hội Cố đô Hoa Lư (Trường Yên)
+    kind: le_hoi
+    solar_months: [4]
+    lunar_range: ["03-08", "03-10"]
+    poi_ids: [co-do-hoa-lu, chua-nhat-tru, tuyet-tinh-coc-am-tien]
+    effect: [dep_hon, dong_hon]
+    note: Lễ hội cấp tỉnh lớn nhất tưởng nhớ vua Đinh Tiên Hoàng và vua Lê Đại Hành, có rước nước và trò chơi dân gian.
+    sources: { s1: { url: "https://dulichninhbinh.com.vn", type: government, accessed_at: "2026-12-05" } }
+    field_sources: { timing: [s1] }
+    field_confidence: { timing: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: le-hoi-trang-an
+    name_vi: Lễ hội Tràng An (Đức Thánh Quý Minh Đại Vương)
+    kind: le_hoi
+    solar_months: [4, 5]
+    lunar_range: ["03-17", "03-19"]
+    poi_ids: [trang-an, hanh-cung-vu-lam]
+    effect: [dep_hon, dong_hon]
+    note: Lễ hội rước thuyền trên sông Sào Khê mang đậm màu sắc văn hoá di sản.
+    sources: { s1: { url: "https://disantrangan.vn", type: official, accessed_at: "2026-12-05" } }
+    field_sources: { timing: [s1] }
+    field_confidence: { timing: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: le-hoi-den-thai-vi
+    name_vi: Lễ hội Đền Thái Vi
+    kind: le_hoi
+    solar_months: [4]
+    lunar_range: ["03-14", "03-17"]
+    poi_ids: [den-thai-vi, tam-coc]
+    effect: [dep_hon, dong_hon]
+    note: Chính hội ngày 15/3 âm lịch, tưởng nhớ các vị vua triều Trần.
+    sources: { s1: { url: "https://vietnamtourism.gov.vn", type: government, accessed_at: "2026-12-05" } }
+    field_sources: { timing: [s1] }
+    field_confidence: { timing: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: le-hoi-chua-dich-long
+    name_vi: Lễ hội Chùa – Động Địch Lộng
+    kind: le_hoi
+    solar_months: [4]
+    lunar_range: ["03-06", "03-07"]
+    poi_ids: [chua-dich-long]
+    effect: [dong_hon]
+    sources: { s1: { url: "https://dulichninhbinh.com.vn", type: government, accessed_at: "2026-12-05" } }
+    field_sources: { timing: [s1] }
+    field_confidence: { timing: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: giang-sinh-phat-diem
+    name_vi: Lễ Giáng sinh tại Nhà thờ đá Phát Diệm
+    kind: le_hoi
+    solar_months: [12]
+    solar_range: ["12-23", "12-25"]
+    poi_ids: [nha-tho-da-phat-diem]
+    effect: [dep_hon, dong_hon]
+    note: Trang trí hang đá và đèn rất đẹp; tối 24/12 cực kỳ đông và hạn chế tham quan tự do trong thánh đường lúc làm lễ.
+    sources: { s1: { url: "https://visitninhbinh.com.vn", type: government, accessed_at: "2026-12-05" } }
+    field_sources: { timing: [s1] }
+    field_confidence: { timing: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: tet-nguyen-dan
+    name_vi: Kỳ nghỉ Tết Nguyên Đán
+    kind: ngay_le
+    solar_months: [1, 2]
+    lunar_range: ["12-29", "01-06"]
+    poi_ids: [trang-an, tam-coc, chua-bai-dinh, hang-mua, pho-co-hoa-lu]
+    effect: [dong_hon, gia_tang, han_che]
+    note: Mùng 1–2 nhiều quán ăn địa phương đóng cửa; từ mùng 3–6 các điểm tâm linh và Tràng An rất đông, giá phòng tăng 20–50%.
+    sources: { s1: { type: derived, title: "Đặc thù du lịch Tết tại Ninh Bình", accessed_at: "2026-12-05" } }
+    field_sources: { timing: [s1] }
+    field_confidence: { timing: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: le-30-4-1-5
+    name_vi: Kỳ nghỉ lễ 30/4 – 1/5
+    kind: ngay_le
+    solar_months: [4, 5]
+    solar_range: ["04-29", "05-03"]
+    poi_ids: [trang-an, tam-coc, hang-mua, thung-nham, vuon-quoc-gia-cuc-phuong]
+    effect: [dong_hon, gia_tang]
+    note: Cao điểm du lịch nội địa; giá lưu trú tăng và thời gian chờ thuyền Tràng An có thể lên 45–60 phút.
+    sources: { s1: { type: derived, title: "Lịch lễ quốc gia", accessed_at: "2026-12-05" } }
+    field_sources: { timing: [s1] }
+    field_confidence: { timing: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: le-quoc-khanh-2-9
+    name_vi: Kỳ nghỉ lễ Quốc khánh 2/9
+    kind: ngay_le
+    solar_months: [8, 9]
+    solar_range: ["08-30", "09-03"]
+    poi_ids: [trang-an, tam-coc, hang-mua, pho-co-hoa-lu]
+    effect: [dong_hon, gia_tang]
+    sources: { s1: { type: derived, title: "Lịch lễ quốc gia", accessed_at: "2026-12-05" } }
+    field_sources: { timing: [s1] }
+    field_confidence: { timing: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: mua-mua-bao
+    name_vi: Mùa mưa bão miền Bắc (tháng 7 – tháng 9)
+    kind: thoi_tiet
+    solar_months: [7, 8, 9]
+    poi_ids: [trang-an, tam-coc, hang-mua, dam-van-long, vuon-quoc-gia-cuc-phuong]
+    effect: [han_che]
+    note: Lượng mưa trung bình >200 mm/tháng theo Open-Meteo ERA5; dễ có mưa rào bất chợt, bậc đá Hang Múa trơn, thuyền có thể tạm dừng nếu có áp thấp/bão.
+    sources: { s1: { url: "https://archive-api.open-meteo.com/v1/archive", type: official, accessed_at: "2026-12-05" } }
+    field_sources: { timing: [s1] }
+    field_confidence: { timing: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: mua-nang-nong-he
+    name_vi: Cao điểm nắng nóng mùa hè (tháng 6 – tháng 7)
+    kind: thoi_tiet
+    solar_months: [6, 7]
+    poi_ids: [hang-mua, trang-an, tam-coc]
+    effect: [han_che]
+    note: Nhiệt độ cao nhất thường 33–36°C; khuyến nghị tránh leo Hang Múa và đi thuyền lúc 11:30–14:30.
+    sources: { s1: { url: "https://archive-api.open-meteo.com/v1/archive", type: official, accessed_at: "2026-12-05" } }
+    field_sources: { timing: [s1] }
+    field_confidence: { timing: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: mua-dong-suong-van-long
+    name_vi: Mùa đông khô ráo, sương sớm trên Đầm Vân Long & tắm khoáng nóng Kênh Gà
+    kind: thoi_tiet
+    solar_months: [11, 12, 1, 2]
+    poi_ids: [dam-van-long, minawa-kenh-ga, vuon-quoc-gia-cuc-phuong]
+    effect: [dep_hon]
+    note: Ít mưa (<60 mm/tháng), khí hậu mát lạnh 14–22°C rất hợp tắm khoáng nóng Kênh Gà và đi thuyền sương sớm Vân Long (nhưng trời tối sớm trước 17:30).
+    sources: { s1: { url: "https://archive-api.open-meteo.com/v1/archive", type: official, accessed_at: "2026-12-05" } }
+    field_sources: { timing: [s1] }
+    field_confidence: { timing: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: mua-thu-mat-me
+    name_vi: Mùa thu khô ráo (tháng 10 – tháng 11)
+    kind: thoi_tiet
+    solar_months: [10, 11]
+    poi_ids: [trang-an, tam-coc, hang-mua, thung-nham, ho-dong-chuong]
+    effect: [dep_hon]
+    note: Thời tiết đẹp nhất năm cho các hoạt động ngoài trời, leo núi và đạp xe đồng quê.
+    sources: { s1: { url: "https://archive-api.open-meteo.com/v1/archive", type: official, accessed_at: "2026-12-05" } }
+    field_sources: { timing: [s1] }
+    field_confidence: { timing: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: gio-to-hung-vuong
+    name_vi: Kỳ nghỉ Giỗ Tổ Hùng Vương (10/3 âm lịch)
+    kind: ngay_le
+    solar_months: [4]
+    lunar_range: ["03-09", "03-11"]
+    poi_ids: [co-do-hoa-lu, trang-an, chua-bai-dinh]
+    effect: [dong_hon, gia_tang]
+    note: Trùng sát dịp Lễ hội Hoa Lư (8–10/3 âm lịch), lượng khách rất lớn.
+    sources: { s1: { type: derived, title: "Lịch lễ quốc gia", accessed_at: "2026-12-05" } }
+    field_sources: { timing: [s1] }
+    field_confidence: { timing: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: mua-chim-thung-nham
+    name_vi: Mùa chim tập trung đông tại Vườn chim Thung Nham
+    kind: mua_vu
+    solar_months: [8, 9, 10, 11]
+    poi_ids: [thung-nham]
+    effect: [dep_hon]
+    note: Các đàn cò, vạc, diệc về làm tổ và bay về đầm dày đặc nhất vào cuối thu (16:30–17:45).
+    sources: { s1: { url: "https://thungnham.com", type: official, accessed_at: "2026-12-05" } }
+    field_sources: { timing: [s1] }
+    field_confidence: { timing: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }

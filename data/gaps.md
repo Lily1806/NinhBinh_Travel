@@ -15,11 +15,9 @@ Cập nhật: 2026-12-05 (Giai đoạn M0 — 15 POI mẫu đầu tiên)
 | `nha-tho-da-phat-diem` | Tên đơn vị hành chính cấp xã mới sau 01/07/2025 (Nominatim ghi Thượng Kiệm) và lịch nghỉ trưa nhà thờ Lớn | `confidence = medium`, `needs_review = true` | Đối chiếu Nghị quyết sắp xếp xã/phường tỉnh Ninh Bình 2025 |
 | Chung (nhiều POI) | Giá vé ưu đãi người cao tuổi (`price_senior`) ở Tam Cốc, Hang Múa, Cố đô Hoa Lư, Cúc Phương, Thung Nham chưa có thông báo công khai rõ | Để `null` (không điền đoán) | Xác minh trực tiếp khi gọi điện / đi thực địa |
 
-## 2. Dữ liệu chưa thu thập (dành cho M1 — sau khi 15 POI mẫu được duyệt)
+## 2. Trạng thái sau Mốc M1 (đã hoàn thành thu thập v1, chờ đối chiếu mẫu thực tế)
 
-- **POI mở rộng (25–45 điểm còn lại):** các điểm Tier B/C trong `docs/02_danh_sach_dia_diem_ninh_binh.md` (chùa Bàn Long, làng thêu Văn Lâm, làng đá Ninh Vân, hồ Đồng Chương, động Thiên Hà, Minawa Kenhga Resort, hồ Yên Thắng, đền Quang Trung, đền Nguyễn Công Trứ, làng chiếu cói Kim Sơn, các điểm con trong VQG Cúc Phương, điểm cà phê view lúa/núi...).
-- **Quán ăn (mục tiêu 80–150):** đã trích xuất sẵn **359 ứng viên OSM** trong `data/raw/osm/ninh_binh_osm_candidates.json`; cần làm sạch, phân loại món đặc sản (dê núi, cơm cháy, miến lươn, ốc núi, cá rô, chay...) và bổ sung khoảng giá + giờ mở cửa.
-- **Lưu trú (mục tiêu 60–100):** đã trích xuất sẵn **307 ứng viên OSM** trong `data/raw/osm/ninh_binh_osm_candidates.json`; cần làm sạch và bổ sung giá thấp/cao điểm, loại phòng, tiện ích theo từng vùng (`zone_id`).
-- **Bảng phụ trợ:** `cost_model` (30–50 mục), `season_event` (15–30 sự kiện), `holiday_calendar` (2026–2028), `transport_schedule` (xe khách/limousine/tàu HN–NB).
-- **Hiệu chỉnh routing:** đo mẫu 30–50 cặp điểm so với thời gian di chuyển thực tế để hiệu chỉnh `routing_speeds_kmh`.
-- **Bộ đánh giá:** 30–50 persona, 15–20 lịch trình tham chiếu, 100 câu test trích xuất `TripRequest`.
+- **POI (49 điểm — 62 options, 97 dòng `poi_cost`):** đã đạt mục tiêu 40–60 POI. Cần đối chiếu trực tiếp/gọi điện các điểm `confidence = low` (`tuyet-tinh-coc-am-tien`, `thung-nang`, `hang-trau-buffalo-cave`, `bao-tang-tam-coc`, `lang-noi-kenh-ga`, `dong-van-trinh`, `rung-ngap-man-kim-son`) và nâng `last_verified` cho 25+ POI trọng điểm.
+- **Quán ăn (140 quán từ OSM phủ đủ 7 vùng):** tọa độ & tên lấy từ OSM; khoảng giá (`price_per_person_min/max`) và giờ mở cửa chưa ghi trên OSM đang gắn `field_confidence = low`, cần kiểm tra mẫu 20% (~28 quán trọng điểm dê núi / cơm cháy / miến lươn / chay).
+- **Lưu trú (100 cơ sở từ OSM phủ đủ 7 vùng):** tọa độ & tên lấy từ OSM; khoảng giá phòng thấp/cao điểm đang ước lượng theo phân khúc (`field_confidence = low`), cần đối chiếu mẫu 20% (~20 cơ sở tiêu biểu theo tầm giá).
+- **Hiệu chỉnh tốc độ routing:** cần đo mẫu 30–50 cặp điểm so với thời gian di chuyển thực tế (Google Maps) để ghi nhận sai số trong `docs/osrm_calibration.md`.

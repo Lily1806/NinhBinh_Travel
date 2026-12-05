@@ -10,11 +10,21 @@ def test_db_has_normalized_poi_option_cost_tables() -> None:
         poi_cnt = cur.execute("SELECT count(*) FROM poi").fetchone()[0]
         opt_cnt = cur.execute("SELECT count(*) FROM poi_option").fetchone()[0]
         cost_cnt = cur.execute("SELECT count(*) FROM poi_cost").fetchone()[0]
+        res_cnt = cur.execute("SELECT count(*) FROM restaurant").fetchone()[0]
+        lod_cnt = cur.execute("SELECT count(*) FROM lodging").fetchone()[0]
+        cm_cnt = cur.execute("SELECT count(*) FROM cost_model").fetchone()[0]
+        ev_cnt = cur.execute("SELECT count(*) FROM season_event").fetchone()[0]
+        per_cnt = cur.execute("SELECT count(*) FROM persona_test_case").fetchone()[0]
         zone_cnt = cur.execute("SELECT count(*) FROM zone").fetchone()[0]
         clim_cnt = cur.execute("SELECT count(*) FROM weather_climate").fetchone()[0]
-    assert poi_cnt == 15
-    assert opt_cnt >= 20
-    assert cost_cnt >= 40
+    assert poi_cnt >= 40
+    assert opt_cnt >= 50
+    assert cost_cnt >= 80
+    assert res_cnt >= 80
+    assert lod_cnt >= 60
+    assert cm_cnt >= 30
+    assert ev_cnt >= 15
+    assert per_cnt >= 30
     assert zone_cnt >= 7
     assert clim_cnt == 12
 

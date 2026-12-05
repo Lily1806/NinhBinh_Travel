@@ -1,0 +1,33 @@
+# Lịch ngày lễ dương lịch tại Việt Nam (2026–2028) để đánh dấu mức đông & phụ thu cuối tuần/lễ
+items:
+  # 2026 (cuối năm)
+  - { date: "2026-12-24", name: "Đêm Giáng sinh (Phát Diệm rất đông)", kind: le_ton_giao, crowd_level: 3 }
+  - { date: "2026-12-25", name: "Lễ Giáng sinh", kind: le_ton_giao, crowd_level: 2 }
+
+  # 2027
+  - { date: "2027-01-01", name: "Tết Dương lịch 2027", kind: ngay_le, crowd_level: 3 }
+  - { date: "2027-02-04", name: "Nghỉ Tết Nguyên Đán 2027 (28 Chạp)", kind: tet, crowd_level: 2 }
+  - { date: "2027-02-05", name: "Nghỉ Tết Nguyên Đán 2027 (29/30 Tết)", kind: tet, crowd_level: 2 }
+  - { date: "2027-02-06", name: "Mùng 1 Tết Đinh Mùi 2027", kind: tet, crowd_level: 2, note: "Nhiều quán ăn địa phương đóng cửa" }
+  - { date: "2027-02-07", name: "Mùng 2 Tết Đinh Mùi 2027", kind: tet, crowd_level: 3 }
+  - { date: "2027-02-08", name: "Mùng 3 Tết Đinh Mùi 2027", kind: tet, crowd_level: 3 }
+  - { date: "2027-02-09", name: "Mùng 4 Tết Đinh Mùi 2027", kind: tet, crowd_level: 3 }
+  - { date: "2027-02-10", name: "Mùng 5 Tết Đinh Mùi 2027", kind: tet, crowd_level: 3 }
+  - { date: "2027-02-11", name: "Khai hội Chùa Bái Đính (Mùng 6 Tết)", kind: le_hoi, crowd_level: 3 }
+  - { date: "2027-04-16", name: "Giỗ Tổ Hùng Vương 2027 (10/3 ÂL)", kind: ngay_le, crowd_level: 3 }
+  - { date: "2027-04-30", name: "Ngày Giải phóng miền Nam 30/4", kind: ngay_le, crowd_level: 3 }
+  - { date: "2027-05-01", name: "Quốc tế Lao động 1/5", kind: ngay_le, crowd_level: 3 }
+  - { date: "2027-05-02", name: "Nghỉ lễ 30/4–1/5", kind: ngay_le, crowd_level: 3 }
+  - { date: "2027-09-02", name: "Quốc khánh 2/9", kind: ngay_le, crowd_level: 3 }
+  - { date: "2027-09-03", name: "Nghỉ lễ Quốc khánh", kind: ngay_le, crowd_level: 3 }
+  - { date: "2027-12-24", name: "Đêm Giáng sinh", kind: le_ton_giao, crowd_level: 3 }
+
+  # 2028
+  - { date: "2028-01-01", name: "Tết Dương lịch 2028", kind: ngay_le, crowd_level: 3 }
+  - { date: "2028-01-26", name: "Mùng 1 Tết Mậu Thân 2028", kind: tet, crowd_level: 2 }
+  - { date: "2028-01-27", name: "Mùng 2 Tết Mậu Thân 2028", kind: tet, crowd_level: 3 }
+  - { date: "2028-01-28", name: "Mùng 3 Tết Mậu Thân 2028", kind: tet, crowd_level: 3 }
+  - { date: "2028-04-04", name: "Giỗ Tổ Hùng Vương 2028 (10/3 ÂL)", kind: ngay_le, crowd_level: 3 }
+  - { date: "2028-04-30", name: "Ngày Giải phóng miền Nam 30/4", kind: ngay_le, crowd_level: 3 }
+  - { date: "2028-05-01", name: "Quốc tế Lao động 1/5", kind: ngay_le, crowd_level: 3 }
+  - { date: "2028-09-02", name: "Quốc khánh 2/9", kind: ngay_le, crowd_level: 3 }

@@ -1,0 +1,821 @@
+items:
+- id: P01
+  title: Cặp đôi 2N1Đ ngân sách 3 triệu, xe máy, thích chụp ảnh & thiên nhiên
+  category: cap_doi
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 3000000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit:
+    - trang-an
+    - hang-mua
+    wish_visit:
+    - pho-co-hoa-lu
+    start_date: '2027-05-29'
+    transport_mode: motorbike
+    group_type: cap_doi
+    interests:
+    - thien_nhien
+    - chup_anh
+    - am_thuc
+    activity_level: 4
+    lodging_pref: homestay
+- id: P02
+  title: Cặp đôi 1 ngày đi từ Hà Nội bằng limousine, thích Tam Cốc mùa lúa chín
+  category: cap_doi
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 2200000
+    budget_scope: total
+    num_days: 1
+    num_people: 2
+    must_visit:
+    - tam-coc
+    - hang-mua
+    start_date: '2027-05-30'
+    transport_mode: bus_train
+    group_type: cap_doi
+    interests:
+    - chup_anh
+    - thien_nhien
+    activity_level: 4
+- id: P03
+  title: Cặp đôi nghỉ dưỡng 2N1Đ ngân sách 7 triệu, resort & suối khoáng Kênh Gà
+  category: cap_doi
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 7000000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit:
+    - minawa-kenh-ga
+    - dam-van-long
+    start_date: '2027-01-16'
+    transport_mode: car
+    group_type: cap_doi
+    interests:
+    - nghi_duong
+    - thien_nhien
+    activity_level: 2
+    pace: thong_tha
+    lodging_pref: resort
+- id: P04
+  title: Cặp đôi 3N2Đ ô tô cá nhân, khám phá rộng gồm cả Phát Diệm & Cúc Phương
+  category: cap_doi
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 6500000
+    budget_scope: total
+    num_days: 3
+    num_people: 2
+    must_visit:
+    - trang-an
+    - vuon-quoc-gia-cuc-phuong
+    - nha-tho-da-phat-diem
+    start_date: '2027-04-24'
+    transport_mode: car
+    group_type: cap_doi
+    interests:
+    - thien_nhien
+    - lich_su
+    - chup_anh
+    activity_level: 4
+- id: P05
+  title: Cặp đôi ăn chay 2N1Đ, thích tâm linh & yên tĩnh
+  category: cap_doi
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 3500000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit:
+    - chua-bai-dinh
+    - chua-bich-dong
+    start_date: '2027-03-13'
+    transport_mode: motorbike
+    group_type: cap_doi
+    interests:
+    - tam_linh
+    - van_hoa
+    vegetarian: true
+    activity_level: 3
+- id: P06
+  title: Cặp đôi đi dịp mùa mưa tháng 8, cần phương án phù hợp thời tiết
+  category: cap_doi
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 3200000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit:
+    - trang-an
+    start_date: '2027-08-14'
+    transport_mode: car
+    group_type: cap_doi
+    interests:
+    - thien_nhien
+    - van_hoa
+    activity_level: 3
+- id: P07
+  title: Gia đình 4 người (2 bé) đi 1 ngày ô tô cá nhân, vận động nhẹ
+  category: gia_dinh_tre_nho
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 3200000
+    budget_scope: total
+    num_days: 1
+    num_people: 4
+    num_children: 2
+    must_visit:
+    - trang-an
+    wish_visit:
+    - co-do-hoa-lu
+    start_date: '2027-03-20'
+    transport_mode: car
+    group_type: gia_dinh_tre_nho
+    interests:
+    - thien_nhien
+    - lich_su
+    activity_level: 2
+    pace: thong_tha
+- id: P08
+  title: 'Gia đình 4 người (2 bé) 2N1Đ, thích động vật: Thung Nham + Bảo tồn Gấu'
+  category: gia_dinh_tre_nho
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 6000000
+    budget_scope: total
+    num_days: 2
+    num_people: 4
+    num_children: 2
+    must_visit:
+    - thung-nham
+    - co-so-bao-ton-gau-ninh-binh
+    start_date: '2027-04-10'
+    transport_mode: car
+    group_type: gia_dinh_tre_nho
+    interests:
+    - thien_nhien
+    - van_hoa
+    activity_level: 2
+    day_start: 08:00
+    day_end: '20:00'
+- id: P09
+  title: Gia đình 5 người (2 bé, 1 ông bà) 2N1Đ thuê xe 7 chỗ có tài xế
+  category: gia_dinh_tre_nho
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 10000000
+    budget_scope: total
+    num_days: 2
+    num_people: 5
+    num_children: 2
+    num_seniors: 1
+    must_visit:
+    - trang-an
+    - chua-bai-dinh
+    - pho-co-hoa-lu
+    start_date: '2027-03-27'
+    transport_mode: rental_car_driver
+    group_type: gia_dinh_tre_nho
+    interests:
+    - tam_linh
+    - thien_nhien
+    - giai_tri_dem
+    activity_level: 2
+- id: P10
+  title: Gia đình 4 người (1 bé) 3N2Đ mùa bướm Cúc Phương + Hồ Đồng Chương
+  category: gia_dinh_tre_nho
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 8500000
+    budget_scope: total
+    num_days: 3
+    num_people: 4
+    num_children: 1
+    must_visit:
+    - vuon-quoc-gia-cuc-phuong
+    - ho-dong-chuong
+    - tam-coc
+    start_date: '2027-04-23'
+    transport_mode: car
+    group_type: gia_dinh_tre_nho
+    interests:
+    - thien_nhien
+    - nghi_duong
+    activity_level: 2
+- id: P11
+  title: Gia đình 3 người (1 bé) đi tàu hỏa 2N1Đ, không tự lái
+  category: gia_dinh_tre_nho
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 4500000
+    budget_scope: total
+    num_days: 2
+    num_people: 3
+    num_children: 1
+    must_visit:
+    - tam-coc
+    - pho-co-hoa-lu
+    start_date: '2027-06-05'
+    transport_mode: bus_train
+    group_type: gia_dinh_tre_nho
+    interests:
+    - thien_nhien
+    - am_thuc
+    activity_level: 2
+- id: P12
+  title: Gia đình có trẻ nhỏ tránh điểm leo núi, thích trải nghiệm nông trại
+  category: gia_dinh_tre_nho
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 5000000
+    budget_scope: total
+    num_days: 2
+    num_people: 4
+    num_children: 2
+    must_visit:
+    - hang-trau-buffalo-cave
+    avoid:
+    - hang-mua
+    start_date: '2027-10-16'
+    transport_mode: car
+    group_type: gia_dinh_tre_nho
+    interests:
+    - thien_nhien
+    - van_hoa
+    activity_level: 2
+- id: P13
+  title: Nhóm 4 người lớn tuổi 2N1Đ thuê xe có tài xế, hành hương tâm linh
+  category: nguoi_lon_tuoi
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 8000000
+    budget_scope: total
+    num_days: 2
+    num_people: 4
+    num_seniors: 4
+    must_visit:
+    - chua-bai-dinh
+    - co-do-hoa-lu
+    - nha-tho-da-phat-diem
+    start_date: '2027-03-06'
+    transport_mode: rental_car_driver
+    group_type: nguoi_lon_tuoi
+    interests:
+    - tam_linh
+    - lich_su
+    activity_level: 2
+    pace: thong_tha
+    day_start: 08:00
+    day_end: '20:00'
+- id: P14
+  title: 2 ông bà đi 1 ngày thăm Tràng An + Cố đô Hoa Lư, ăn chay
+  category: nguoi_lon_tuoi
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 3500000
+    budget_scope: total
+    num_days: 1
+    num_people: 2
+    num_seniors: 2
+    must_visit:
+    - trang-an
+    - co-do-hoa-lu
+    start_date: '2027-03-10'
+    transport_mode: rental_car_driver
+    group_type: nguoi_lon_tuoi
+    interests:
+    - tam_linh
+    - lich_su
+    vegetarian: true
+    activity_level: 2
+- id: P15
+  title: Nhóm 4 bác lớn tuổi muốn đi Hang Múa (cần chọn option chân núi hoặc cảnh
+    báo)
+  category: nguoi_lon_tuoi
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 7500000
+    budget_scope: total
+    num_days: 2
+    num_people: 4
+    num_seniors: 4
+    must_visit:
+    - hang-mua
+    - tam-coc
+    start_date: '2027-10-20'
+    transport_mode: rental_car_driver
+    group_type: nguoi_lon_tuoi
+    interests:
+    - thien_nhien
+    - chup_anh
+    activity_level: 2
+- id: P16
+  title: 2 người cao tuổi nghỉ dưỡng 2N1Đ tại Kênh Gà + Đầm Vân Long
+  category: nguoi_lon_tuoi
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 7000000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    num_seniors: 2
+    must_visit:
+    - minawa-kenh-ga
+    - dam-van-long
+    start_date: '2027-11-12'
+    transport_mode: car
+    group_type: nguoi_lon_tuoi
+    interests:
+    - nghi_duong
+    - thien_nhien
+    activity_level: 1
+    pace: thong_tha
+- id: P17
+  title: Đoàn 6 cô chú hành hương đầu xuân sau Tết (12/02/2027 – lễ hội Bái Đính)
+  category: nguoi_lon_tuoi
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 11000000
+    budget_scope: total
+    num_days: 2
+    num_people: 6
+    num_seniors: 6
+    must_visit:
+    - chua-bai-dinh
+    - den-thai-vi
+    - chua-nhat-tru
+    start_date: '2027-02-12'
+    transport_mode: rental_car_driver
+    group_type: nguoi_lon_tuoi
+    interests:
+    - tam_linh
+    - lich_su
+    activity_level: 2
+- id: P18
+  title: Nhóm 6 bạn 3N2Đ thích ăn uống, chụp ảnh, lịch trình dày
+  category: nhom_ban
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 2500000
+    budget_scope: per_person
+    num_days: 3
+    num_people: 6
+    must_visit:
+    - trang-an
+    - hang-mua
+    - pho-co-hoa-lu
+    wish_visit:
+    - tuyet-tinh-coc-am-tien
+    - thung-nham
+    start_date: '2027-05-22'
+    transport_mode: rental_car_driver
+    group_type: nhom_ban
+    interests:
+    - am_thuc
+    - chup_anh
+    - giai_tri_dem
+    - thien_nhien
+    activity_level: 5
+    pace: day
+- id: P19
+  title: Nhóm 4 sinh viên phượt xe máy 2N1Đ ngân sách tiết kiệm 1.2tr/người
+  category: nhom_ban
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 1200000
+    budget_scope: per_person
+    num_days: 2
+    num_people: 4
+    must_visit:
+    - hang-mua
+    start_date: '2027-10-09'
+    transport_mode: motorbike
+    group_type: nhom_ban
+    interests:
+    - chup_anh
+    - phieu_luu
+    - am_thuc
+    activity_level: 5
+    lodging_pref: homestay
+- id: P20
+  title: Nhóm 5 bạn (khách lẻ đò/xe máy!) 2N1Đ thích trekking Cúc Phương
+  category: nhom_ban
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 10000000
+    budget_scope: total
+    num_days: 2
+    num_people: 5
+    must_visit:
+    - vuon-quoc-gia-cuc-phuong
+    - dam-van-long
+    start_date: '2027-04-17'
+    transport_mode: motorbike
+    group_type: nhom_ban
+    interests:
+    - phieu_luu
+    - thien_nhien
+    activity_level: 5
+- id: P21
+  title: Nhóm 3 bạn đi 1 ngày từ Hà Nội bằng xe máy, không chỉ định điểm trước
+  category: nhom_ban
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 2500000
+    budget_scope: total
+    num_days: 1
+    num_people: 3
+    must_visit: []
+    start_date: '2027-03-14'
+    transport_mode: motorbike
+    group_type: nhom_ban
+    interests:
+    - thien_nhien
+    - chup_anh
+    activity_level: 4
+- id: P22
+  title: Nhóm 4 bạn đi dịp 30/4 (cao điểm), tránh chỗ quá đông
+  category: nhom_ban
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 9000000
+    budget_scope: total
+    num_days: 2
+    num_people: 4
+    must_visit:
+    - dam-van-long
+    - dong-thien-ha
+    avoid:
+    - trang-an
+    - chua-bai-dinh
+    start_date: '2027-04-30'
+    transport_mode: car
+    group_type: nhom_ban
+    interests:
+    - thien_nhien
+    - chup_anh
+    activity_level: 4
+- id: P23
+  title: Nhóm 4 bạn 2N1Đ thích điểm mới Đàn Kính Thiên Thung Ui + Phố cổ Hoa Lư
+  category: nhom_ban
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 7500000
+    budget_scope: total
+    num_days: 2
+    num_people: 4
+    must_visit:
+    - dan-kinh-thien-trang-an
+    - pho-co-hoa-lu
+    start_date: '2027-11-06'
+    transport_mode: car
+    group_type: nhom_ban
+    interests:
+    - chup_anh
+    - van_hoa
+    - giai_tri_dem
+    activity_level: 3
+- id: P24
+  title: Khách đi một mình 2N1Đ bằng tàu hỏa + thuê xe máy, ngân sách 2 triệu
+  category: mot_minh
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 2000000
+    budget_scope: total
+    num_days: 2
+    num_people: 1
+    must_visit:
+    - trang-an
+    - chua-bich-dong
+    start_date: '2027-10-12'
+    transport_mode: bus_train
+    group_type: mot_minh
+    interests:
+    - thien_nhien
+    - lich_su
+    - chup_anh
+    activity_level: 4
+- id: P25
+  title: Solo backpacker 3N2Đ thích lịch sử, làng nghề & bảo tàng (ngày thường)
+  category: mot_minh
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 2800000
+    budget_scope: total
+    num_days: 3
+    num_people: 1
+    must_visit:
+    - co-do-hoa-lu
+    - bao-tang-ninh-binh
+    - lang-theu-van-lam
+    - nha-tho-da-phat-diem
+    start_date: '2027-03-17'
+    transport_mode: motorbike
+    group_type: mot_minh
+    interests:
+    - lich_su
+    - lang_nghe
+    - van_hoa
+    activity_level: 3
+- id: P26
+  title: Khách nước ngoài 2 người 2N1Đ, thích đạp xe Tam Cốc, Bảo tồn Gấu & phố Tây
+  category: khach_nuoc_ngoai
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 5500000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit:
+    - tam-coc
+    - co-so-bao-ton-gau-ninh-binh
+    - pho-tay-tam-coc
+    start_date: '2027-11-18'
+    transport_mode: bus_train
+    group_type: cap_doi
+    interests:
+    - thien_nhien
+    - van_hoa
+    - giai_tri_dem
+    activity_level: 4
+    language: en
+- id: P27
+  title: Solo đi trong ngày từ Ninh Bình (không tính chi phí từ Hà Nội)
+  category: mot_minh
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 700000
+    budget_scope: total
+    num_days: 1
+    num_people: 1
+    must_visit:
+    - trang-an
+    origin: ninh_binh
+    budget_includes_intercity: false
+    start_date: '2027-03-22'
+    transport_mode: motorbike
+    group_type: mot_minh
+    interests:
+    - thien_nhien
+    activity_level: 3
+- id: P28
+  title: Khách nước ngoài 2 người 3N2Đ yêu thích nhiếp ảnh & động vật hoang dã
+  category: khach_nuoc_ngoai
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 8000000
+    budget_scope: total
+    num_days: 3
+    num_people: 2
+    must_visit:
+    - dam-van-long
+    - thung-nham
+    - vuon-quoc-gia-cuc-phuong
+    start_date: '2027-11-25'
+    transport_mode: rental_car_driver
+    group_type: cap_doi
+    interests:
+    - thien_nhien
+    - chup_anh
+    activity_level: 4
+    language: en
+- id: P29
+  title: Không chỉ định địa điểm nào — 2 ngày, 2 người, ngân sách 4 triệu
+  category: no_poi_input
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 4000000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit: []
+    start_date: '2027-04-03'
+    transport_mode: car
+    group_type: cap_doi
+    interests:
+    - thien_nhien
+    - am_thuc
+    activity_level: 3
+- id: P30
+  title: Chỉ chọn 1 điểm (Nhà thờ đá Phát Diệm) — 2 ngày, 2 người
+  category: single_poi
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 3800000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit:
+    - nha-tho-da-phat-diem
+    start_date: '2027-12-18'
+    transport_mode: car
+    group_type: cap_doi
+    interests:
+    - lich_su
+    - van_hoa
+    - lang_nghe
+    activity_level: 2
+- id: P31
+  title: Đi dịp Giáng sinh 24/12 muốn thăm Nhà thờ đá Phát Diệm
+  category: seasonal_event
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 4500000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit:
+    - nha-tho-da-phat-diem
+    - pho-co-hoa-lu
+    start_date: '2026-12-24'
+    transport_mode: car
+    group_type: cap_doi
+    interests:
+    - van_hoa
+    - giai_tri_dem
+    activity_level: 3
+- id: P32
+  title: Khách dị ứng hải sản, 2N1Đ, 4 người, tập trung đặc sản dê núi & cơm cháy
+  category: dietary
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 7000000
+    budget_scope: total
+    num_days: 2
+    num_people: 4
+    must_visit:
+    - trang-an
+    - co-do-hoa-lu
+    start_date: '2027-03-21'
+    transport_mode: car
+    group_type: nhom_ban
+    interests:
+    - am_thuc
+    - thien_nhien
+    allergies:
+    - hai_san
+    activity_level: 3
+- id: P33
+  title: Chuyến đi 4 ngày 3 đêm đầy đủ nhất cho gia đình 4 người
+  category: long_trip
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 14000000
+    budget_scope: total
+    num_days: 4
+    num_people: 4
+    num_children: 1
+    must_visit:
+    - trang-an
+    - tam-coc
+    - chua-bai-dinh
+    - vuon-quoc-gia-cuc-phuong
+    - nha-tho-da-phat-diem
+    start_date: '2027-04-15'
+    transport_mode: car
+    group_type: gia_dinh_tre_nho
+    interests:
+    - thien_nhien
+    - tam_linh
+    - lich_su
+    activity_level: 3
+- id: P34
+  title: Đi đúng Mùng 3 Tết 2027 (08/02/2027) — cần cảnh báo đông & giá tăng
+  category: holiday_tet
+  expect_feasible: true
+  trip_request:
+    budget_vnd: 5000000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit:
+    - chua-bai-dinh
+    - trang-an
+    start_date: '2027-02-08'
+    transport_mode: car
+    group_type: cap_doi
+    interests:
+    - tam_linh
+    - thien_nhien
+    activity_level: 3
+- id: P35
+  title: '[Infeasible] Ngân sách quá thấp: 2 người 1 ngày tổng 250k bắt buộc đi Tràng
+    An (vé đã 600k)'
+  category: infeasible_budget
+  expect_feasible: false
+  trip_request:
+    budget_vnd: 250000
+    budget_scope: total
+    num_days: 1
+    num_people: 2
+    must_visit:
+    - trang-an
+    start_date: '2027-03-20'
+    transport_mode: motorbike
+    group_type: cap_doi
+    interests:
+    - thien_nhien
+    activity_level: 3
+- id: P36
+  title: '[Infeasible] Ngân sách quá thấp cho 2N1Đ 4 người (tổng 600k gồm cả ở và
+    ăn)'
+  category: infeasible_budget
+  expect_feasible: false
+  trip_request:
+    budget_vnd: 600000
+    budget_scope: total
+    num_days: 2
+    num_people: 4
+    must_visit:
+    - tam-coc
+    - hang-mua
+    start_date: '2027-04-10'
+    transport_mode: car
+    group_type: nhom_ban
+    interests:
+    - thien_nhien
+    activity_level: 4
+- id: P37
+  title: '[Infeasible] Đóng cửa theo thứ: đi 1 ngày Thứ Ba bắt buộc thăm Cơ sở Bảo
+    tồn Gấu (nghỉ Thứ Ba)'
+  category: closed_weekday
+  expect_feasible: false
+  trip_request:
+    budget_vnd: 3000000
+    budget_scope: total
+    num_days: 1
+    num_people: 2
+    must_visit:
+    - co-so-bao-ton-gau-ninh-binh
+    start_date: '2027-03-16'
+    transport_mode: car
+    group_type: cap_doi
+    interests:
+    - thien_nhien
+    activity_level: 2
+- id: P38
+  title: '[Infeasible] Đóng cửa cuối tuần: đi 1 ngày Thứ Bảy bắt buộc thăm Bảo tàng
+    tỉnh Ninh Bình (chỉ mở T2–T6)'
+  category: closed_weekday
+  expect_feasible: false
+  trip_request:
+    budget_vnd: 2500000
+    budget_scope: total
+    num_days: 1
+    num_people: 2
+    must_visit:
+    - bao-tang-ninh-binh
+    start_date: '2027-03-20'
+    transport_mode: car
+    group_type: cap_doi
+    interests:
+    - lich_su
+    activity_level: 2
+- id: P39
+  title: '[Infeasible] Yêu cầu mâu thuẫn: must_visit trùng với avoid'
+  category: contradictory
+  expect_feasible: false
+  trip_request:
+    budget_vnd: 4000000
+    budget_scope: total
+    num_days: 2
+    num_people: 2
+    must_visit:
+    - trang-an
+    avoid:
+    - trang-an
+    start_date: '2027-03-20'
+    transport_mode: car
+    group_type: cap_doi
+    interests:
+    - thien_nhien
+    activity_level: 3
+- id: P40
+  title: '[Infeasible] Nhồi quá nhiều điểm dài vào 1 ngày (Tràng An + Cúc Phương +
+    Thung Nham + Bái Đính + Phát Diệm)'
+  category: overpacked_day
+  expect_feasible: false
+  trip_request:
+    budget_vnd: 5000000
+    budget_scope: total
+    num_days: 1
+    num_people: 2
+    must_visit:
+    - trang-an
+    - vuon-quoc-gia-cuc-phuong
+    - thung-nham
+    - chua-bai-dinh
+    - nha-tho-da-phat-diem
+    start_date: '2027-03-21'
+    transport_mode: car
+    group_type: cap_doi
+    interests:
+    - thien_nhien
+    activity_level: 4

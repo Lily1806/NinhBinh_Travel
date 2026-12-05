@@ -1,0 +1,181 @@
+items:
+- id: R01
+  days: 1
+  profile: Cặp đôi / kinh điển 1 ngày
+  persona_ref: P02
+  days_pois:
+  - - tam-coc
+    - chua-bich-dong
+    - hang-mua
+  lodging_zone: null
+  source: Tổng hợp tuyến Tam Cốc – Hang Múa phổ biến (visitninhbinh.com.vn)
+- id: R02
+  days: 1
+  profile: Gia đình có trẻ nhỏ 1 ngày nhẹ nhàng
+  persona_ref: P07
+  days_pois:
+  - - co-do-hoa-lu
+    - trang-an
+  lodging_zone: null
+  source: Tổng hợp tuyến di sản lõi Hoa Lư – Tràng An
+- id: R03
+  days: 1
+  profile: Tâm linh người lớn tuổi 1 ngày
+  persona_ref: P14
+  days_pois:
+  - - co-do-hoa-lu
+    - chua-nhat-tru
+    - trang-an
+  lodging_zone: null
+  source: Tuyến hành hương nhẹ, địa hình phẳng
+- id: R04
+  days: 1
+  profile: Thiên nhiên ít đông (Gia Viễn)
+  persona_ref: null
+  days_pois:
+  - - chua-dich-long
+    - dam-van-long
+    - minawa-kenh-ga
+  lodging_zone: null
+  source: Tuyến Gia Viễn yên tĩnh
+- id: R05
+  days: 1
+  profile: Khám phá sinh thái Cúc Phương trọn ngày
+  persona_ref: null
+  days_pois:
+  - - co-so-bao-ton-gau-ninh-binh
+    - vuon-quoc-gia-cuc-phuong
+  lodging_zone: null
+  source: Tuyến Nho Quan – Cúc Phương
+- id: R06
+  days: 2
+  profile: Cặp đôi 2N1Đ kinh điển + chụp ảnh
+  persona_ref: P01
+  days_pois:
+  - - co-do-hoa-lu
+    - trang-an
+    - pho-co-hoa-lu
+  - - tam-coc
+    - chua-bich-dong
+    - hang-mua
+  lodging_zone: tam_coc_bich_dong
+  source: Lịch trình 2N1Đ chuẩn từ Cổng du lịch Ninh Bình
+- id: R07
+  days: 2
+  profile: Gia đình có trẻ nhỏ 2N1Đ (động vật & sinh thái)
+  persona_ref: P08
+  days_pois:
+  - - co-so-bao-ton-gau-ninh-binh
+    - thung-nham
+  - - co-do-hoa-lu
+    - trang-an
+  lodging_zone: tam_coc_bich_dong
+  source: Tuyến gia đình ưu tiên trải nghiệm động vật & ít leo bậc
+- id: R08
+  days: 2
+  profile: Nghỉ dưỡng suối khoáng Kênh Gà 2N1Đ
+  persona_ref: P03
+  days_pois:
+  - - dam-van-long
+    - minawa-kenh-ga
+  - - chua-bai-dinh
+    - pho-co-hoa-lu
+  lodging_zone: bai_dinh_gia_vien
+  source: Tuyến nghỉ dưỡng Gia Viễn
+- id: R09
+  days: 2
+  profile: Hành hương tâm linh cho người lớn tuổi 2N1Đ
+  persona_ref: P13
+  days_pois:
+  - - chua-bai-dinh
+    - co-do-hoa-lu
+  - - nha-tho-da-phat-diem
+    - den-nguyen-cong-tru
+  lodging_zone: tp_ninh_binh
+  source: Tuyến tâm linh – kiến trúc di tích
+- id: R10
+  days: 2
+  profile: Tránh đông dịp lễ 30/4 (Vân Long – Thiên Hà)
+  persona_ref: P22
+  days_pois:
+  - - dam-van-long
+    - chua-dich-long
+  - - dong-thien-ha
+    - chua-ban-long
+    - den-thai-vi
+  lodging_zone: trang_an_hoa_lu
+  source: Tuyến thay thế tránh đông cao điểm lễ
+- id: R11
+  days: 2
+  profile: Solo tiết kiệm đi tàu hỏa 2N1Đ
+  persona_ref: P24
+  days_pois:
+  - - trang-an
+    - tuyet-tinh-coc-am-tien
+    - pho-co-hoa-lu
+  - - chua-bich-dong
+    - den-thai-vi
+    - nui-non-nuoc
+  lodging_zone: tp_ninh_binh
+  source: Tuyến gọn gần ga Ninh Bình
+- id: R12
+  days: 2
+  profile: Khách quốc tế 2N1Đ (đạp xe & bảo tồn)
+  persona_ref: P26
+  days_pois:
+  - - tam-coc
+    - dong-am-tien-ho-sen-tam-coc
+    - pho-tay-tam-coc
+  - - co-so-bao-ton-gau-ninh-binh
+    - chua-bich-dong
+  lodging_zone: tam_coc_bich_dong
+  source: Tuyến phổ biến khách quốc tế ở Tam Cốc
+- id: R13
+  days: 3
+  profile: Khám phá trọn vẹn Ninh Bình 3N2Đ
+  persona_ref: P04
+  days_pois:
+  - - co-do-hoa-lu
+    - trang-an
+    - pho-co-hoa-lu
+  - - vuon-quoc-gia-cuc-phuong
+    - co-so-bao-ton-gau-ninh-binh
+  - - nha-tho-da-phat-diem
+    - lang-chieu-coi-kim-son
+  lodging_zone: trang_an_hoa_lu
+  source: Tuyến 3 ngày phân vùng rõ (Hoa Lư / Nho Quan / Kim Sơn)
+- id: R14
+  days: 3
+  profile: Nhóm bạn 6 người 3N2Đ ăn uống & chụp ảnh
+  persona_ref: P18
+  days_pois:
+  - - co-do-hoa-lu
+    - tuyet-tinh-coc-am-tien
+    - trang-an
+    - pho-co-hoa-lu
+  - - tam-coc
+    - chua-bich-dong
+    - thung-nham
+    - pho-tay-tam-coc
+  - - hang-mua
+    - dan-kinh-thien-trang-an
+    - cho-rong-ninh-binh
+  lodging_zone: tam_coc_bich_dong
+  source: Tuyến 3 ngày dày trải nghiệm cho nhóm bạn trẻ
+- id: R15
+  days: 3
+  profile: Lịch sử – làng nghề – văn hoá 3N2Đ (ngày thường)
+  persona_ref: P25
+  days_pois:
+  - - bao-tang-ninh-binh
+    - nui-non-nuoc
+    - co-do-hoa-lu
+    - pho-co-hoa-lu
+  - - lang-theu-van-lam
+    - den-thai-vi
+    - lang-da-ninh-van
+  - - nha-tho-da-phat-diem
+    - den-nguyen-cong-tru
+    - lang-chieu-coi-kim-son
+  lodging_zone: tp_ninh_binh
+  source: Tuyến chuyên đề văn hoá – lịch sử – làng nghề

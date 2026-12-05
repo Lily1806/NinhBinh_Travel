@@ -1,0 +1,181 @@
+id: dinh-may-bac-cuc-phuong
+parent_id: vuon-quoc-gia-cuc-phuong
+name_vi: Đỉnh Mây Bạc (VQG Cúc Phương)
+name_en: Silver Cloudy Peak (May Bac Peak)
+aliases: []
+region: ninh_binh_cu
+zone_id: nho_quan_cuc_phuong
+category: thien_nhien
+tags:
+- leo_nui
+- phieu_luu
+- rung_nguyen_sinh
+- chup_anh
+description_vi: Đỉnh núi cao nhất Vườn quốc gia Cúc Phương (648 m), tuyến trekking
+  dốc đòi hỏi thể lực tốt và khuyến nghị đi cùng kiểm lâm/hướng dẫn viên bản địa.
+lat: 20.35744
+lon: 105.60444
+entry_points:
+- id: cong-dinh-may-bac-cuc-phuong
+  type: main_gate
+  name_vi: Lối vào Đỉnh Mây Bạc (VQG Cúc Phương)
+  lat: 20.35744
+  lon: 105.60444
+  is_primary: true
+address: VQG Cúc Phương, Xã Cúc Phương, Tỉnh Ninh Bình
+ward_new: Xã Cúc Phương
+commune_old: Xã Cúc Phương
+district_old: Huyện Nho Quan
+phone: null
+website: null
+booking_url: null
+open_hours:
+  seasons:
+  - name: all_year
+    months:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    weekday:
+    - - 07:00
+      - '16:30'
+    weekend:
+    - - 07:00
+      - '16:30'
+    entry_close: '11:30'
+    site_close: '16:30'
+  closed_weekdays: []
+  note: null
+pricing_policy: {}
+options:
+- id: trek-dinh-may-bac
+  name_vi: Trekking chinh phục Đỉnh Mây Bạc (648 m) kèm dẫn đường
+  duration_min: 240
+  duration_range:
+  - 210
+  - 300
+  latest_start: '11:30'
+  is_default: true
+  costs:
+  - cost_type: guide
+    label_vi: Hướng dẫn viên rừng dẫn tuyến Đỉnh Mây Bạc
+    billing_unit: per_group
+    group_size: 8
+    rounding_rule: ceil
+    mandatory: true
+    price_min: 400000
+    price_max: 600000
+ancillary_costs: []
+best_time_of_day:
+- sang
+- chieu
+month_scores:
+  1: 4
+  2: 4
+  3: 5
+  4: 5
+  5: 4
+  6: 3
+  7: 3
+  8: 3
+  9: 4
+  10: 5
+  11: 5
+  12: 4
+crowd_pattern:
+  weekday:
+    sang: 1
+    trua: 1
+    chieu: 1
+  weekend:
+    sang: 2
+    trua: 1
+    chieu: 2
+  holiday:
+    sang: 2
+    trua: 2
+    chieu: 2
+queue_wait_min:
+  weekday: 0
+  weekend: 5
+  holiday: 10
+closure_conditions: []
+indoor_outdoor: outdoor
+physical_level: 5
+rain_ok: false
+suitable_for:
+- nhom_ban
+- cap_doi
+- mot_minh
+- khach_nuoc_ngoai
+not_suitable_for:
+- nguoi_lon_tuoi
+- tre_nho
+accessibility:
+  wheelchair_accessible: false
+  elderly_friendly: true
+  stroller_friendly: false
+  step_count_approx: 20
+popularity: 2
+parking_info: null
+dress_code: null
+notes: null
+tips: []
+osm_id: node/5294733035
+wikidata_id: null
+sources:
+  osm:
+    url: https://www.openstreetmap.org/node/5294733035
+    type: osm
+    accessed_at: '2026-12-05'
+  official:
+    url: https://dulichcucphuong.com.vn
+    type: official
+    accessed_at: '2026-12-05'
+  derived_review:
+    type: derived
+    title: Tổng hợp thời lượng, mức đông, mức vận động và điểm theo tháng
+    accessed_at: '2026-12-05'
+field_sources:
+  coordinates:
+  - osm
+  options:
+  - official
+  crowd_pattern:
+  - derived_review
+  queue_wait_min:
+  - derived_review
+  month_scores:
+  - derived_review
+  accessibility:
+  - derived_review
+field_confidence:
+  coordinates: medium
+  open_hours: low
+  costs: low
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
+meta:
+  collected_at: '2026-12-05'
+  last_verified: null
+  confidence: medium
+  needs_review: true
+  derived_fields:
+  - best_time_of_day
+  - month_scores
+  - crowd_pattern
+  - queue_wait_min
+  - physical_level
+  - rain_ok
+  review_notes: POI Tier B/C chờ kiểm tra thực tế trước khi gắn last_verified.
+  status: active

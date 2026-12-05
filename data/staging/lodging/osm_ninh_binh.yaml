@@ -1,0 +1,6594 @@
+items:
+- id: lod-hang-mua-central-homestay
+  name: Hang Mua Central Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.234629
+  lon: 105.939139
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: http://hangmuacentralhomestay.com
+  phone: 0397276638
+  osm_id: node/7125162085
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/7125162085
+      type: osm
+      title: Hang Mua Central Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-hang-mua-homestay
+  name: Hang Mua Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.232761
+  lon: 105.941985
+  address: Đường Hang Múa, Ninh Bình
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: https://hangmuahomestay.com/
+  phone: +84 987 808 340
+  osm_id: node/6812070974
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/6812070974
+      type: osm
+      title: Hang Mua Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-nam-hoa-hotel
+  name: Nam Hoa Hotel
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.214131
+  lon: 105.934904
+  address: null
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: https://namhoahotel.com/
+  phone: +84 30 3618 043
+  osm_id: node/4603639691
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/4603639691
+      type: osm
+      title: Nam Hoa Hotel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-tam-coc-garden-authentic-natural-resort
+  name: Tam Coc Garden (Authentic & natural resort)
+  type: resort
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.211299
+  lon: 105.908034
+  address: null
+  price_per_night_low: 1400000
+  price_per_night_high: 3500000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 1400000
+    price_high: 3500000
+    price_weekend: 1750000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 2240000
+    price_high: 5250000
+    price_weekend: 2660000
+  max_guests: 4
+  amenities:
+  - be_boi
+  - bua_sang
+  - view_nui
+  - wifi
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: https://www.tamcocgarden.com/
+  phone: +84 378253555
+  osm_id: node/5514399176
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5514399176
+      type: osm
+      title: Tam Coc Garden (Authentic & natural resort) (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-xuan-lai-right-view-homestay
+  name: Xuan Lai Right View Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.207153
+  lon: 105.940836
+  address: Van Lâm
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: http://www.xuanlairightviewhomestay.com
+  phone: 0084976176657
+  osm_id: node/5360301135
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5360301135
+      type: osm
+      title: Xuan Lai Right View Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-tam-coc-palm-house
+  name: Tam Cốc Palm house
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.215272
+  lon: 105.929203
+  address: xóm 5, thôn Đam Khê Trong, xã Hải, huyện Hoa Lư ,Ninh 430000, Ninh Hải,
+    Hoa Lư, Ninh Bình
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: https://m.facebook.com/Tam-Coc-Palm-House-Homestay-126934754655933/
+  phone: 0978030390
+  osm_id: node/5917625810
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5917625810
+      type: osm
+      title: Tam Cốc Palm house (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-cherry-homestay-huna-homestay-in-google-maps
+  name: Cherry Homestay (Huna Homestay in Google Maps)
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.238328
+  lon: 105.937599
+  address: Khê Ha, Hoa Lu, Ninh Binh, Vietnam
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: '+84984773390'
+  osm_id: node/7037864786
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/7037864786
+      type: osm
+      title: Cherry Homestay (Huna Homestay in Google Maps) (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-green-peace-bungalow
+  name: Green Peace Bungalow
+  type: bungalow
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.215027
+  lon: 105.934575
+  address: null
+  price_per_night_low: 650000
+  price_per_night_high: 1600000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 650000
+    price_high: 1600000
+    price_weekend: 812500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 1040000
+    price_high: 2400000
+    price_weekend: 1235000
+  max_guests: 4
+  amenities:
+  - view_nui
+  - wifi
+  - xe_dap
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: '+84987801132'
+  osm_id: node/5422047821
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5422047821
+      type: osm
+      title: Green Peace Bungalow (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-hang-mua-family-homestay
+  name: Hang Mua Family Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.239096
+  lon: 105.935743
+  address: Hoa Lu
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: +84 38 7611592
+  osm_id: node/6876489089
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/6876489089
+      type: osm
+      title: Hang Mua Family Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-le-maison-tam-coc-boutique-hotel
+  name: Le Maison Tam Coc Boutique Hotel
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.217288
+  lon: 105.930769
+  address: null
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: +84 911 273 535
+  osm_id: node/14308888801
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/14308888801
+      type: osm
+      title: Le Maison Tam Coc Boutique Hotel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-mountainside-homestay
+  name: Mountainside Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: trang_an_hoa_lu
+  lat: 20.245921
+  lon: 105.932832
+  address: Tràng An
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: http://www.facebook.com/Mountainsidehomestay
+  phone: '+84968655669'
+  osm_id: node/5421575821
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5421575821
+      type: osm
+      title: Mountainside Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-elegant-homestay
+  name: Elegant Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: trang_an_hoa_lu
+  lat: 20.251923
+  lon: 105.936577
+  address: Đường Tuệ Tĩnh
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: https://tranganeleganthomestay.com/
+  phone: null
+  osm_id: node/10188318235
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/10188318235
+      type: osm
+      title: Elegant Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-nha-vuon-thien-nhien-trang-an
+  name: Nhà Vườn Thiên Nhiên Tràng An
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: trang_an_hoa_lu
+  lat: 20.263571
+  lon: 105.922593
+  address: 479B
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: http://vinibi.net
+  phone: '+84916910480'
+  osm_id: node/5680786421
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5680786421
+      type: osm
+      title: Nhà Vườn Thiên Nhiên Tràng An (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-trang-an-freedom-hood
+  name: Trang An Freedom Hood
+  type: hostel
+  region: ninh_binh_cu
+  zone_id: trang_an_hoa_lu
+  lat: 20.2617
+  lon: 105.91307
+  address: Tràng An, Ninh Bình
+  price_per_night_low: 180000
+  price_per_night_high: 450000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 180000
+    price_high: 450000
+    price_weekend: 225000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 288000
+    price_high: 675000
+    price_weekend: 342000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  breakfast_included: false
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: https://tranganretreat.com/freedomhood/
+  phone: '+84963843809'
+  osm_id: node/7973739429
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/7973739429
+      type: osm
+      title: Trang An Freedom Hood (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-fairy-mountain-retreat
+  name: Fairy Mountain Retreat
+  type: resort
+  region: ninh_binh_cu
+  zone_id: trang_an_hoa_lu
+  lat: 20.259237
+  lon: 105.938042
+  address: X
+  price_per_night_low: 1400000
+  price_per_night_high: 3500000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 1400000
+    price_high: 3500000
+    price_weekend: 1750000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 2240000
+    price_high: 5250000
+    price_weekend: 2660000
+  max_guests: 4
+  amenities:
+  - be_boi
+  - bua_sang
+  - view_nui
+  - wifi
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: '+85856707988'
+  osm_id: node/11655978970
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/11655978970
+      type: osm
+      title: Fairy Mountain Retreat (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-khu-nghi-duong-the-valley-lodge-trang-an
+  name: Khu nghĩ dưỡng The Valley Lodge Trang An
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: trang_an_hoa_lu
+  lat: 20.26724
+  lon: 105.911721
+  address: Tràng An
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: '+84839655789'
+  osm_id: way/1374946022
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/way/1374946022
+      type: osm
+      title: Khu nghĩ dưỡng The Valley Lodge Trang An (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-lotus-field-homestay
+  name: Lotus Field Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: trang_an_hoa_lu
+  lat: 20.244483
+  lon: 105.920097
+  address: Thôn Khê Thuong
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: +84 818 638 135
+  osm_id: node/4933500624
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/4933500624
+      type: osm
+      title: Lotus Field Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-ninh-binh-valle-montana-homestay
+  name: Ninh binh valle montana homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: trang_an_hoa_lu
+  lat: 20.246604
+  lon: 105.935269
+  address: Khê thượng
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: 0973324571
+  osm_id: node/7116866385
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/7116866385
+      type: osm
+      title: Ninh binh valle montana homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-quoc-khanh-bamboo-homestay
+  name: Quoc Khanh Bamboo Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: trang_an_hoa_lu
+  lat: 20.26554
+  lon: 105.921102
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: 01249089888
+  osm_id: node/4848614222
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/4848614222
+      type: osm
+      title: Quoc Khanh Bamboo Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-thang-an-river-view-ecolodge
+  name: Thang An River View Ecolodge
+  type: resort
+  region: ninh_binh_cu
+  zone_id: trang_an_hoa_lu
+  lat: 20.262368
+  lon: 105.9184
+  address: null
+  price_per_night_low: 1400000
+  price_per_night_high: 3500000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 1400000
+    price_high: 3500000
+    price_weekend: 1750000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 2240000
+    price_high: 5250000
+    price_weekend: 2660000
+  max_guests: 4
+  amenities:
+  - be_boi
+  - bua_sang
+  - view_nui
+  - wifi
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: '+84974308579'
+  osm_id: node/13848672001
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/13848672001
+      type: osm
+      title: Thang An River View Ecolodge (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-ninh-binh-family-hotel
+  name: Ninh Binh Family Hotel
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.264871
+  lon: 105.965713
+  address: Đường Thành Công
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: http://ninhbinhguide.com
+  phone: 0916910480
+  osm_id: node/5105473023
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5105473023
+      type: osm
+      title: Ninh Binh Family Hotel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-sonavie-hotel-ninh-binh
+  name: Sonavie Hotel Ninh Bình
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.266652
+  lon: 105.961362
+  address: 148, Đinh Điền, Ninh Bình
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: https://www.facebook.com/share/19kSutAh86/
+  phone: '19003256'
+  osm_id: node/12846528555
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/12846528555
+      type: osm
+      title: Sonavie Hotel Ninh Bình (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-thuy-anh-hotel
+  name: THUY ANH HOTEL
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.254235
+  lon: 105.972623
+  address: Đường Trường Hán Siêu
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: www.thuyanhotel.com
+  phone: '+842293882712'
+  osm_id: node/4258479990
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/4258479990
+      type: osm
+      title: THUY ANH HOTEL (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-mina-building-self-checkin-pho-co-hoa-lu
+  name: Mina Building Self-Checkin Phố cổ Hoa Lư
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.262848
+  lon: 105.966308
+  address: 47, Đường Thành Công
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: https://minabuilding.com
+  phone: '+84941185858'
+  osm_id: node/14178043098
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/14178043098
+      type: osm
+      title: Mina Building Self-Checkin Phố cổ Hoa Lư (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-tuan-phone-thu-guest-house
+  name: Tuần Phone;Thu Guest House
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.25433
+  lon: 105.97469
+  address: 67;02, Phố 10;Đường Kim Đồng, Ninh Binh
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: https://www.facebook.com/ThuGuestHouse/
+  phone: 0981351888;+84949382590
+  osm_id: node/4491875489
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/4491875489
+      type: osm
+      title: Tuần Phone;Thu Guest House (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-aiq-hotel
+  name: AIQ Hotel
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.249321
+  lon: 105.975745
+  address: Ly Thuong Kiet, Ninh Bình
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: '+84303898968'
+  osm_id: node/3704410102
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/3704410102
+      type: osm
+      title: AIQ Hotel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-olong-pho-co-hotel
+  name: Olong Phố cổ Hotel
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.260776
+  lon: 105.963235
+  address: Số 05, Ngõ 235 Lê Thái Tổ
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: '+84922635888'
+  osm_id: node/13683999156
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/13683999156
+      type: osm
+      title: Olong Phố cổ Hotel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-queen-mini-hotel
+  name: Queen Mini Hotel
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.251508
+  lon: 105.97852
+  address: 21, Đuờng Hoàng Hoa Thám
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: 0303 871 874
+  osm_id: node/2452785801
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/2452785801
+      type: osm
+      title: Queen Mini Hotel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-viet-huong-hotel
+  name: Viet Huong Hotel
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.252045
+  lon: 105.977659
+  address: 64, Đuờng Hoàng Hoa Thám
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: 0303 871 232
+  osm_id: node/4366254891
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/4366254891
+      type: osm
+      title: Viet Huong Hotel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-xxi-homestay
+  name: XXI Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.226735
+  lon: 106.029788
+  address: QL 10
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: '+841657362888'
+  osm_id: node/4490122090
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/4490122090
+      type: osm
+      title: XXI Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-dragon-boat-rock-homestay
+  name: Dragon Boat Rock Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: bai_dinh_gia_vien
+  lat: 20.309981
+  lon: 105.924385
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: https://dragonboatrock.com/
+  phone: null
+  osm_id: node/3943325479
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/3943325479
+      type: osm
+      title: Dragon Boat Rock Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-ninh-binh-palm-homestay
+  name: Ninh Binh Palm Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: bai_dinh_gia_vien
+  lat: 20.281414
+  lon: 105.857266
+  address: 5 Hamlet, Gia Sinh, Gia Viễn
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: +84 904 683 295
+  osm_id: node/12420725601
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/12420725601
+      type: osm
+      title: Ninh Binh Palm Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-emeralda
+  name: Emeralda
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: bai_dinh_gia_vien
+  lat: 20.357285
+  lon: 105.879041
+  address: null
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: way/680795048
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/way/680795048
+      type: osm
+      title: Emeralda (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-garden-homestay
+  name: Garden Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: bai_dinh_gia_vien
+  lat: 20.284677
+  lon: 105.863528
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/4260153290
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/4260153290
+      type: osm
+      title: Garden Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-aquarius
+  name: Aquarius
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: bai_dinh_gia_vien
+  lat: 20.382019
+  lon: 105.855891
+  address: null
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/11164935605
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/11164935605
+      type: osm
+      title: Aquarius (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-net-que
+  name: Net Que
+  type: nha_nghi
+  region: ninh_binh_cu
+  zone_id: bai_dinh_gia_vien
+  lat: 20.346513
+  lon: 105.834096
+  address: null
+  price_per_night_low: 220000
+  price_per_night_high: 450000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 220000
+    price_high: 450000
+    price_weekend: 275000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 352000
+    price_high: 675000
+    price_weekend: 418000
+  max_guests: 4
+  amenities:
+  - wifi
+  breakfast_included: false
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: 0386452132
+  osm_id: node/6288022345
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/6288022345
+      type: osm
+      title: Net Que (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-ubytovani-family-house
+  name: Ubytovani family house
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: bai_dinh_gia_vien
+  lat: 20.282861
+  lon: 105.864155
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/5579793621
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5579793621
+      type: osm
+      title: Ubytovani family house (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-motel
+  name: Motel
+  type: nha_nghi
+  region: ninh_binh_cu
+  zone_id: bai_dinh_gia_vien
+  lat: 20.27649
+  lon: 105.857315
+  address: null
+  price_per_night_low: 220000
+  price_per_night_high: 450000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 220000
+    price_high: 450000
+    price_weekend: 275000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 352000
+    price_high: 675000
+    price_weekend: 418000
+  max_guests: 4
+  amenities:
+  - wifi
+  breakfast_included: false
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/4571180591
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/4571180591
+      type: osm
+      title: Motel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-nha-nghi-o-bong
+  name: Nhà nghỉ ở Bống
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: nho_quan_cuc_phuong
+  lat: 20.348237
+  lon: 105.597738
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: way/152606188
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/way/152606188
+      type: osm
+      title: Nhà nghỉ ở Bống (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-cuc-phuong-national-park-guesthouse
+  name: Cuc Phuong National Park Guesthouse
+  type: nha_nghi
+  region: ninh_binh_cu
+  zone_id: nho_quan_cuc_phuong
+  lat: 20.250078
+  lon: 105.714506
+  address: null
+  price_per_night_low: 220000
+  price_per_night_high: 450000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 220000
+    price_high: 450000
+    price_weekend: 275000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 352000
+    price_high: 675000
+    price_weekend: 418000
+  max_guests: 4
+  amenities:
+  - wifi
+  breakfast_included: false
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/1725481667
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/1725481667
+      type: osm
+      title: Cuc Phuong National Park Guesthouse (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-kha-hang-binh-tan
+  name: Kha Hang Binh Tan
+  type: nha_nghi
+  region: ninh_binh_cu
+  zone_id: nho_quan_cuc_phuong
+  lat: 20.241378
+  lon: 105.724966
+  address: null
+  price_per_night_low: 220000
+  price_per_night_high: 450000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 220000
+    price_high: 450000
+    price_weekend: 275000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 352000
+    price_high: 675000
+    price_weekend: 418000
+  max_guests: 4
+  amenities:
+  - wifi
+  breakfast_included: false
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/4807780121
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/4807780121
+      type: osm
+      title: Kha Hang Binh Tan (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-ethnic-travel-homestay
+  name: Ethnic Travel Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_diep_yen_mo
+  lat: 20.157619
+  lon: 106.015526
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/4700834001
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/4700834001
+      type: osm
+      title: Ethnic Travel Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-nha-nghi-123-hotel
+  name: Nha Nghi 123 Hotel
+  type: nha_nghi
+  region: ninh_binh_cu
+  zone_id: kim_son
+  lat: 20.091105
+  lon: 106.081458
+  address: 29, Phat Diem Dong
+  price_per_night_low: 220000
+  price_per_night_high: 450000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 220000
+    price_high: 450000
+    price_weekend: 275000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 352000
+    price_high: 675000
+    price_weekend: 418000
+  max_guests: 4
+  amenities:
+  - wifi
+  breakfast_included: false
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: 0941192023
+  osm_id: node/5348553121
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5348553121
+      type: osm
+      title: Nha Nghi 123 Hotel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-phat-diem-plaza-hotel
+  name: Phát Diệm Plaza Hotel
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: kim_son
+  lat: 20.091119
+  lon: 106.079835
+  address: null
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: '+84918343145'
+  osm_id: node/12772100061
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/12772100061
+      type: osm
+      title: Phát Diệm Plaza Hotel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-tu-duong-ho-nguyen-bui
+  name: từ đường họ Nguyễn Bùi
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: kim_son
+  lat: 20.214733
+  lon: 106.130993
+  address: đông cường, khánh cươngf
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/4452929391
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/4452929391
+      type: osm
+      title: từ đường họ Nguyễn Bùi (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-mountain-flower-bungalow-homestay
+  name: Mountain Flower Bungalow Homestay
+  type: bungalow
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.207892
+  lon: 105.93056
+  address: null
+  price_per_night_low: 650000
+  price_per_night_high: 1600000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 650000
+    price_high: 1600000
+    price_weekend: 812500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 1040000
+    price_high: 2400000
+    price_weekend: 1235000
+  max_guests: 4
+  amenities:
+  - view_nui
+  - wifi
+  - xe_dap
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: '0333111555'
+  osm_id: node/13399175302
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/13399175302
+      type: osm
+      title: Mountain Flower Bungalow Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-my-tho-homestay
+  name: My Tho Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.20768
+  lon: 105.930643
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: 0328739146
+  osm_id: node/13399232701
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/13399232701
+      type: osm
+      title: My Tho Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-ngoc-minh-homestay
+  name: Ngoc Minh Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.215737
+  lon: 105.937935
+  address: Group 2, Van Lam, Ninh Hai, Hoa Lu,  Ninh Binh, Wietnam
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: (+84)0982350196
+  osm_id: node/5362811022
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5362811022
+      type: osm
+      title: Ngoc Minh Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-ohayo-tam-coc-homestay
+  name: Ohayo Tam Coc Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.215266
+  lon: 105.938385
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: +84968333054;+84382254425
+  osm_id: node/14369937601
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/14369937601
+      type: osm
+      title: Ohayo Tam Coc Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-tam-coc-amanda-villas
+  name: Tam Coc Amanda Villas
+  type: bungalow
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.217675
+  lon: 105.929481
+  address: Tam Coc, Tam Coc, Ninh Bình
+  price_per_night_low: 650000
+  price_per_night_high: 1600000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 650000
+    price_high: 1600000
+    price_weekend: 812500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 1040000
+    price_high: 2400000
+    price_weekend: 1235000
+  max_guests: 4
+  amenities:
+  - view_nui
+  - wifi
+  - xe_dap
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: '+84853424567'
+  osm_id: node/6856981641
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/6856981641
+      type: osm
+      title: Tam Coc Amanda Villas (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-tam-coc-anna-villa
+  name: Tam Coc Anna Villa
+  type: bungalow
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.214385
+  lon: 105.947704
+  address: Thôn Tuân Cáo, Hoa Lư
+  price_per_night_low: 650000
+  price_per_night_high: 1600000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 650000
+    price_high: 1600000
+    price_weekend: 812500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 1040000
+    price_high: 2400000
+    price_weekend: 1235000
+  max_guests: 4
+  amenities:
+  - view_nui
+  - wifi
+  - xe_dap
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: '+84904885968'
+  osm_id: node/13246237971
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/13246237971
+      type: osm
+      title: Tam Coc Anna Villa (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-tam-coc-babylon-hotel
+  name: Tam Coc Babylon Hotel
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.216228
+  lon: 105.930872
+  address: null
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: +84 818 773 668
+  osm_id: node/13172352201
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/13172352201
+      type: osm
+      title: Tam Coc Babylon Hotel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-tam-coc-chu-chu-villa
+  name: Tam Coc Chu Chu Villa
+  type: bungalow
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.214377
+  lon: 105.947059
+  address: 00, Thôn Tuân Cáo, Hoa Lư
+  price_per_night_low: 650000
+  price_per_night_high: 1600000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 650000
+    price_high: 1600000
+    price_weekend: 812500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 1040000
+    price_high: 2400000
+    price_weekend: 1235000
+  max_guests: 4
+  amenities:
+  - view_nui
+  - wifi
+  - xe_dap
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: +84993 022 865
+  osm_id: node/12373462417
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/12373462417
+      type: osm
+      title: Tam Coc Chu Chu Villa (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-tam-coc-hello-homestay
+  name: Tam Coc Hello Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.214632
+  lon: 105.934951
+  address: Đội 4, đường vào trường Tiểu học Ninh Hải
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: '+84961520401'
+  osm_id: node/6100336434
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/6100336434
+      type: osm
+      title: Tam Coc Hello Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-tam-coc-minh-phuc-guesthouse
+  name: Tam Coc Minh Phuc Guesthouse
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.216724
+  lon: 105.938401
+  address: Tam Coc Road
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: '+841662550356'
+  osm_id: node/5377063122
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5377063122
+      type: osm
+      title: Tam Coc Minh Phuc Guesthouse (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-tam-coc-peaceful-nature
+  name: Tam Coc Peaceful Nature
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.220911
+  lon: 105.939241
+  address: Hoa Lư
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: +84 835 265 222
+  osm_id: node/12732425542
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/12732425542
+      type: osm
+      title: Tam Coc Peaceful Nature (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-tam-coc-tuong-vy-homestay
+  name: Tam Coc Tuong Vy Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.212139
+  lon: 105.936374
+  address: Đội 4, Hoa Lư District, Ninh Bình, Vietnam
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: +84 837 281 666
+  osm_id: node/10754865705
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/10754865705
+      type: osm
+      title: Tam Coc Tuong Vy Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-tam-coc-village-bungalow
+  name: Tam Coc Village Bungalow
+  type: bungalow
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.218067
+  lon: 105.937988
+  address: 1, Doi
+  price_per_night_low: 650000
+  price_per_night_high: 1600000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 650000
+    price_high: 1600000
+    price_weekend: 812500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 1040000
+    price_high: 2400000
+    price_weekend: 1235000
+  max_guests: 4
+  amenities:
+  - view_nui
+  - wifi
+  - xe_dap
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: +84 229 3666 686
+  osm_id: node/6665262721
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/6665262721
+      type: osm
+      title: Tam Coc Village Bungalow (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-tam-coc-westlake-homestay
+  name: Tam Coc Westlake homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.216667
+  lon: 105.934387
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: 0983653386
+  osm_id: node/5425693222
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5425693222
+      type: osm
+      title: Tam Coc Westlake homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-tam-coc-cozy-homestay
+  name: Tam coc cozy homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.215252
+  lon: 105.934954
+  address: group 3, van lam hamlet, Ninh Hai, Hoa Lu, Ninh Binh
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: 0914928006
+  osm_id: node/5593617721
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5593617721
+      type: osm
+      title: Tam coc cozy homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-tam-coc-relax-homestay
+  name: Tam coc relax homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.217496
+  lon: 105.949027
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: +84 385 095 098
+  osm_id: node/10847855058
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/10847855058
+      type: osm
+      title: Tam coc relax homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-tamcoc-brothers-homestay
+  name: Tamcoc Brothers Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.219948
+  lon: 105.952925
+  address: Xã Ninh Thắng, Huyện Hoa Lư, Ninh Bình
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: '+84988213355'
+  osm_id: node/7252214987
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/7252214987
+      type: osm
+      title: Tamcoc Brothers Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-thien-truong-an-hotel
+  name: Thien Truong An Hotel
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.217085
+  lon: 105.941251
+  address: 3, Tam Coc Bich Dong Street
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: 0911593333
+  osm_id: node/6276259085
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/6276259085
+      type: osm
+      title: Thien Truong An Hotel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-yen-binh-homestay
+  name: Yen Binh Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: trang_an_hoa_lu
+  lat: 20.262214
+  lon: 105.931607
+  address: Unnamed Road Binh Khe Village, Ninh Nhat Commune, Ninh Binh City, Ninh
+    Binh
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: 01698686835
+  osm_id: node/5589460323
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5589460323
+      type: osm
+      title: Yen Binh Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-tam-coc-horizon-bungalow
+  name: tam coc horizon bungalow
+  type: bungalow
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.221706
+  lon: 105.938265
+  address: Thai Vi
+  price_per_night_low: 650000
+  price_per_night_high: 1600000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 650000
+    price_high: 1600000
+    price_weekend: 812500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 1040000
+    price_high: 2400000
+    price_weekend: 1235000
+  max_guests: 4
+  amenities:
+  - view_nui
+  - wifi
+  - xe_dap
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: 0984846268
+  osm_id: node/5512912621
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5512912621
+      type: osm
+      title: tam coc horizon bungalow (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-an-s-eco-garden
+  name: An's Eco Garden
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: trang_an_hoa_lu
+  lat: 20.265548
+  lon: 105.928906
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: https://anecogarden.com/
+  phone: null
+  osm_id: node/11583931569
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/11583931569
+      type: osm
+      title: An's Eco Garden (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-golden-bell-backpacker-hostel-cheap
+  name: Golden Bell Backpacker Hostel (Cheap)
+  type: hostel
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.257347
+  lon: 105.970656
+  address: 34, Nguyễn thái học
+  price_per_night_low: 180000
+  price_per_night_high: 450000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 180000
+    price_high: 450000
+    price_weekend: 225000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 288000
+    price_high: 675000
+    price_weekend: 342000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  breakfast_included: false
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: https://www.facebook.com/pg/Golden-backpacker-hostel-140080233158061/about/
+  phone: 0972366192
+  osm_id: node/5083653922
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5083653922
+      type: osm
+      title: Golden Bell Backpacker Hostel (Cheap) (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-wild-flower-home
+  name: wild flower home
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.281202
+  lon: 105.963193
+  address: 37, Phố Bình Hòa
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: https://www.booking.com/Share-ZTUB8q
+  phone: null
+  osm_id: node/6330034395
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/6330034395
+      type: osm
+      title: wild flower home (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-aman-retreat-ninh-binh
+  name: Aman Retreat Ninh Binh
+  type: resort
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.237979
+  lon: 105.931972
+  address: null
+  price_per_night_low: 1400000
+  price_per_night_high: 3500000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 1400000
+    price_high: 3500000
+    price_weekend: 1750000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 2240000
+    price_high: 5250000
+    price_weekend: 2660000
+  max_guests: 4
+  amenities:
+  - be_boi
+  - bua_sang
+  - view_nui
+  - wifi
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/13373893702
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/13373893702
+      type: osm
+      title: Aman Retreat Ninh Binh (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-an-restaurant-hostel-coffee-bar
+  name: An Restaurant - Hostel & Coffee Bar
+  type: hostel
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.241837
+  lon: 105.973754
+  address: null
+  price_per_night_low: 180000
+  price_per_night_high: 450000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 180000
+    price_high: 450000
+    price_weekend: 225000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 288000
+    price_high: 675000
+    price_weekend: 342000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  breakfast_included: false
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: +84 98 234 56 18
+  osm_id: node/11779488369
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/11779488369
+      type: osm
+      title: An Restaurant - Hostel & Coffee Bar (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-anh-dzung-hotel-restaurant
+  name: Anh Dzung Hotel & Restaurant
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.21647
+  lon: 105.939108
+  address: null
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/5417534486
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5417534486
+      type: osm
+      title: Anh Dzung Hotel & Restaurant (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-anna-tham-hotel
+  name: Anna Tham Hotel
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.217306
+  lon: 105.917557
+  address: null
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/3189547070
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/3189547070
+      type: osm
+      title: Anna Tham Hotel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-anna-tham-hotel-is-not-here
+  name: Anna Tham hotel is not here
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.214444
+  lon: 105.934918
+  address: null
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/5481710121
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5481710121
+      type: osm
+      title: Anna Tham hotel is not here (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-annamoi-house-homestay
+  name: Annamoi House homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.215726
+  lon: 105.934445
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/13146912427
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/13146912427
+      type: osm
+      title: Annamoi House homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-bini-hotel
+  name: Bini Hotel
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.249057
+  lon: 105.973937
+  address: null
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/2449398069
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/2449398069
+      type: osm
+      title: Bini Hotel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-boutique-garden
+  name: Boutique Garden
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.217527
+  lon: 105.934184
+  address: Van Lam - Ninh Hai
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: '+84989950501'
+  osm_id: node/5385072726
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5385072726
+      type: osm
+      title: Boutique Garden (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-center-tam-toc-homestay
+  name: Center tam toc homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.215921
+  lon: 105.938102
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/5870465785
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5870465785
+      type: osm
+      title: Center tam toc homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-chez-hiep-homestay
+  name: Chez Hiep Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.212364
+  lon: 105.937381
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/12306897401
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/12306897401
+      type: osm
+      title: Chez Hiep Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-chilling-homestay
+  name: Chilling Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.212641
+  lon: 105.932889
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/13392683901
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/13392683901
+      type: osm
+      title: Chilling Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-chin-thu-homestay
+  name: Chin Thu Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: trang_an_hoa_lu
+  lat: 20.245211
+  lon: 105.924367
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/14238595401
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/14238595401
+      type: osm
+      title: Chin Thu Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-chinh-duyen-hotel
+  name: Chính Duyên Hotel
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.216895
+  lon: 105.939025
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/2451975902
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/2451975902
+      type: osm
+      title: Chính Duyên Hotel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-co-do-family-homestay
+  name: Co Do Family Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: trang_an_hoa_lu
+  lat: 20.293938
+  lon: 105.946128
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/5589720930
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5589720930
+      type: osm
+      title: Co Do Family Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-co-do-family-homestay-2
+  name: Co do Family homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: trang_an_hoa_lu
+  lat: 20.295837
+  lon: 105.945312
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/5768674954
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5768674954
+      type: osm
+      title: Co do Family homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-for-you-homestay
+  name: For You Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: trang_an_hoa_lu
+  lat: 20.264997
+  lon: 105.921527
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/6357662720
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/6357662720
+      type: osm
+      title: For You Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-gecko-backpackers-hostel
+  name: Gecko Backpackers Hostel
+  type: hostel
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.212075
+  lon: 105.936875
+  address: null
+  price_per_night_low: 180000
+  price_per_night_high: 450000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 180000
+    price_high: 450000
+    price_weekend: 225000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 288000
+    price_high: 675000
+    price_weekend: 342000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  breakfast_included: false
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: '+84965552121'
+  osm_id: node/11559091069
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/11559091069
+      type: osm
+      title: Gecko Backpackers Hostel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-hai-viet-hotel
+  name: Hai Viet Hotel
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.263582
+  lon: 105.969735
+  address: null
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/5811264053
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5811264053
+      type: osm
+      title: Hai Viet Hotel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-ham-rong-homestay
+  name: Ham Rong Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.238653
+  lon: 105.933442
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/5367514021
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5367514021
+      type: osm
+      title: Ham Rong Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-hang-mua-valley-homestay
+  name: Hang Mua Valley Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: trang_an_hoa_lu
+  lat: 20.242754
+  lon: 105.932433
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/7063327540
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/7063327540
+      type: osm
+      title: Hang Mua Valley Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-hoa-lu-hotel
+  name: Hoa Lư Hotel
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.263072
+  lon: 105.96833
+  address: null
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/2450750443
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/2450750443
+      type: osm
+      title: Hoa Lư Hotel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-hoalu-ecolodge-homestay
+  name: Hoalu Ecolodge Homestay
+  type: resort
+  region: ninh_binh_cu
+  zone_id: trang_an_hoa_lu
+  lat: 20.265718
+  lon: 105.921231
+  address: Thôn Tràng An, Ninh Binh
+  price_per_night_low: 1400000
+  price_per_night_high: 3500000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 1400000
+    price_high: 3500000
+    price_weekend: 1750000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 2240000
+    price_high: 5250000
+    price_weekend: 2660000
+  max_guests: 4
+  amenities:
+  - be_boi
+  - bua_sang
+  - view_nui
+  - wifi
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/4889019925
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/4889019925
+      type: osm
+      title: Hoalu Ecolodge Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-hoang-hai-hotel
+  name: Hoang Hai Hotel
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.254128
+  lon: 105.971911
+  address: null
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: way/236989253
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/way/236989253
+      type: osm
+      title: Hoang Hai Hotel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-homestay-la-belle-vie
+  name: Homestay La Belle Vie
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.21469
+  lon: 105.935673
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/5645327873
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5645327873
+      type: osm
+      title: Homestay La Belle Vie (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-hotel-duc-an
+  name: Hotel Dức An
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.245575
+  lon: 105.972014
+  address: null
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/2450675603
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/2450675603
+      type: osm
+      title: Hotel Dức An (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-hotel-phuong-linh
+  name: Hotel Phuong Linh
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.240976
+  lon: 105.97315
+  address: null
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/5359122121
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5359122121
+      type: osm
+      title: Hotel Phuong Linh (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-hung-anh-homestay
+  name: Hung Anh Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.2151
+  lon: 105.934339
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/5294733032
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/5294733032
+      type: osm
+      title: Hung Anh Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-huong-sen-homestay
+  name: Huong Sen Homestay
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.273622
+  lon: 105.966627
+  address: 30/96, Đường Trịnh Tú
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/6207358411
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/6207358411
+      type: osm
+      title: Huong Sen Homestay (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-hong-ngoc-hotel
+  name: Hồng Ngọc Hotel
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.249106
+  lon: 105.973805
+  address: null
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/2449398072
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/2449398072
+      type: osm
+      title: Hồng Ngọc Hotel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-kinh-do-hotel
+  name: Kinh Do Hotel
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tp_ninh_binh
+  lat: 20.255097
+  lon: 105.973364
+  address: null
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/604393209
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/604393209
+      type: osm
+      title: Kinh Do Hotel (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-lalita-tam-coc
+  name: Lalita Tam Coc
+  type: khach_san
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.214967
+  lon: 105.917883
+  address: null
+  price_per_night_low: 500000
+  price_per_night_high: 1400000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 500000
+    price_high: 1400000
+    price_weekend: 625000
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 800000
+    price_high: 2100000
+    price_weekend: 950000
+  max_guests: 4
+  amenities:
+  - wifi
+  - dieu_hoa
+  - bai_do_xe
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: null
+  osm_id: node/13660238812
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/13660238812
+      type: osm
+      title: Lalita Tam Coc (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active
+- id: lod-lang-toi
+  name: Lang Toi
+  type: homestay
+  region: ninh_binh_cu
+  zone_id: tam_coc_bich_dong
+  lat: 20.217235
+  lon: 105.950526
+  address: null
+  price_per_night_low: 350000
+  price_per_night_high: 950000
+  room_types:
+  - name: Phòng tiêu chuẩn (2 khách)
+    max_guests: 2
+    price_low: 350000
+    price_high: 950000
+    price_weekend: 437500
+  - name: Phòng gia đình (4 khách)
+    max_guests: 4
+    price_low: 560000
+    price_high: 1425000
+    price_weekend: 665000
+  max_guests: 4
+  amenities:
+  - wifi
+  - xe_dap
+  - view_lua
+  breakfast_included: true
+  rating: null
+  rating_scale: null
+  rating_count: null
+  booking_url: null
+  phone: 01693304415
+  osm_id: node/4599186391
+  sources:
+    osm:
+      url: https://www.openstreetmap.org/node/4599186391
+      type: osm
+      title: Lang Toi (OpenStreetMap)
+      accessed_at: '2026-12-05'
+    derived_tier:
+      type: derived
+      title: Ước lượng tầm giá theo phân khúc lưu trú Ninh Bình (cần xác minh OTA/hotline)
+      accessed_at: '2026-12-05'
+  field_sources:
+    coordinates:
+    - osm
+    name:
+    - osm
+    price_per_night:
+    - derived_tier
+  field_confidence:
+    coordinates: medium
+    price_per_night: low
+  meta:
+    collected_at: '2026-12-05'
+    last_verified: null
+    confidence: low
+    needs_review: true
+    derived_fields:
+    - price_per_night_low
+    - price_per_night_high
+    - room_types
+    - amenities
+    review_notes: Tọa độ & tên lấy từ OSM; khoảng giá phòng ước lượng theo loại hình,
+      cần đối chiếu mẫu thực tế.
+    status: active

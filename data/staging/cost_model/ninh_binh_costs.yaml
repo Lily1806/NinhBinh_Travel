@@ -1,0 +1,464 @@
+# Mô hình chi phí chung cho du lịch Ninh Bình (36 mục, VND)
+# Quy ước: `group_size` = số người tối đa / 1 đơn vị tính phí; `confidence: medium/low` chờ đối chiếu thực tế.
+items:
+  # --- VẬN CHUYỂN LIÊN TỈNH HÀ NỘI <-> NINH BÌNH ---
+  - id: bus-khach-hn-nb
+    category: van_chuyen_lien_tinh
+    label_vi: Xe khách ghế ngồi Hà Nội (bến Giáp Bát / Nước Ngầm) – Ninh Bình (1 chiều)
+    billing_unit: per_person
+    rounding_rule: exact
+    price_min: 90000
+    price_max: 120000
+    conditions: Thời gian ~1h45–2h15 tuỳ điểm đón.
+    sources: { ref: { url: "https://vexere.com", type: ota, accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: limousine-hn-nb
+    category: van_chuyen_lien_tinh
+    label_vi: Xe Limousine 9–11 chỗ đón trả tận nơi Hà Nội – Ninh Bình (1 chiều)
+    billing_unit: per_person
+    rounding_rule: exact
+    price_min: 150000
+    price_max: 250000
+    conditions: Chạy cao tốc ~1h40–2h; đón tại phố cổ/trung tâm HN, trả thẳng homestay Tam Cốc/Tràng An.
+    sources: { ref: { url: "https://vexere.com", type: ota, accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: tau-hoa-hn-nb-ngoi-mem
+    category: van_chuyen_lien_tinh
+    label_vi: Tàu hỏa Thống Nhất (SE) Ga Hà Nội – Ga Ninh Bình, ghế ngồi mềm điều hòa (1 chiều)
+    billing_unit: per_person
+    rounding_rule: exact
+    price_min: 110000
+    price_max: 175000
+    conditions: Thời gian ~2h10–2h25; giá dao động theo mác tàu và cuối tuần.
+    sources: { ref: { url: "https://dsvn.vn", type: official, accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: tau-hoa-hn-nb-giuong-nam
+    category: van_chuyen_lien_tinh
+    label_vi: Tàu hỏa Ga Hà Nội – Ga Ninh Bình, khoang giường nằm điều hòa (1 chiều)
+    billing_unit: per_person
+    rounding_rule: exact
+    price_min: 180000
+    price_max: 280000
+    sources: { ref: { url: "https://dsvn.vn", type: official, accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: phi-cao-toc-o-to-hn-nb
+    category: van_chuyen_lien_tinh
+    label_vi: Phí BOT cao tốc Pháp Vân – Cầu Giẽ – Cao Bồ (ô tô dưới 12 chỗ, 1 chiều)
+    billing_unit: per_vehicle
+    group_size: 5
+    rounding_rule: ceil
+    price_min: 105000
+    price_max: 120000
+    sources: { ref: { url: "https://vietnamnet.vn", type: news, accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: xang-o-to-hn-nb-khu-hoi
+    category: van_chuyen_lien_tinh
+    label_vi: Tiền xăng ô tô cá nhân Hà Nội – Ninh Bình khứ hồi (~200 km)
+    billing_unit: per_vehicle
+    group_size: 5
+    rounding_rule: ceil
+    price_min: 350000
+    price_max: 450000
+    sources: { ref: { type: derived, title: "Ước tính ~8L/100km x 200km", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: xang-xe-may-hn-nb-khu-hoi
+    category: van_chuyen_lien_tinh
+    label_vi: Tiền xăng xe máy Hà Nội – Ninh Bình khứ hồi (~190 km)
+    billing_unit: per_vehicle
+    group_size: 2
+    rounding_rule: ceil
+    price_min: 90000
+    price_max: 130000
+    sources: { ref: { type: derived, title: "Ước tính ~2.2L/100km x 190km", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  # --- THUÊ XE TẠI NINH BÌNH & TỪ HÀ NỘI ---
+  - id: thue-xe-may-so-ngay
+    category: thue_xe
+    label_vi: Thuê xe máy số tại Ninh Bình (1 ngày, chưa xăng)
+    billing_unit: per_vehicle
+    group_size: 2
+    rounding_rule: ceil
+    price_min: 100000
+    price_max: 130000
+    sources: { ref: { url: "https://visitninhbinh.com.vn", type: government, accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: thue-xe-tay-ga-ngay
+    category: thue_xe
+    label_vi: Thuê xe tay ga tại Ninh Bình (1 ngày, chưa xăng)
+    billing_unit: per_vehicle
+    group_size: 2
+    rounding_rule: ceil
+    price_min: 130000
+    price_max: 180000
+    sources: { ref: { url: "https://visitninhbinh.com.vn", type: government, accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: thue-xe-dap-ngay
+    category: thue_xe
+    label_vi: Thuê xe đạp dạo Tam Cốc – Tràng An (1 ngày)
+    billing_unit: per_person
+    rounding_rule: exact
+    price_min: 40000
+    price_max: 60000
+    conditions: Nhiều homestay khu Tam Cốc miễn phí cho khách lưu trú.
+    sources: { ref: { type: derived, title: "Tổng hợp giá thuê xe đạp Tam Cốc", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: thue-o-to-4-tu-lai-ngay
+    category: thue_xe
+    label_vi: Thuê ô tô 4–5 chỗ tự lái (1 ngày)
+    billing_unit: per_vehicle
+    group_size: 4
+    rounding_rule: ceil
+    price_min: 700000
+    price_max: 1000000
+    sources: { ref: { url: "https://mioto.vn", type: ota, accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: thue-o-to-7-tu-lai-ngay
+    category: thue_xe
+    label_vi: Thuê ô tô 7 chỗ tự lái (1 ngày)
+    billing_unit: per_vehicle
+    group_size: 7
+    rounding_rule: ceil
+    price_min: 900000
+    price_max: 1300000
+    sources: { ref: { url: "https://mioto.vn", type: ota, accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: medium }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: medium, needs_review: true }
+
+  - id: thue-o-to-4-co-tai-xe-ngay
+    category: thue_xe
+    label_vi: Thuê ô tô 4 chỗ có tài xế đi nội tỉnh Ninh Bình (1 ngày, tối đa ~100 km)
+    billing_unit: per_vehicle
+    group_size: 4
+    rounding_rule: ceil
+    price_min: 1100000
+    price_max: 1500000
+    sources: { ref: { url: "https://ninhbinhcar.com", type: blog, accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: thue-o-to-7-co-tai-xe-ngay
+    category: thue_xe
+    label_vi: Thuê ô tô 7 chỗ có tài xế đi nội tỉnh Ninh Bình (1 ngày)
+    billing_unit: per_vehicle
+    group_size: 7
+    rounding_rule: ceil
+    price_min: 1300000
+    price_max: 1800000
+    sources: { ref: { url: "https://ninhbinhcar.com", type: blog, accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: thue-o-to-16-co-tai-xe-ngay
+    category: thue_xe
+    label_vi: Thuê xe 16 chỗ có tài xế (1 ngày, đã gồm xăng dầu nội tỉnh)
+    billing_unit: per_vehicle
+    group_size: 15
+    rounding_rule: ceil
+    price_min: 1800000
+    price_max: 2500000
+    sources: { ref: { url: "https://ninhbinhcar.com", type: blog, accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: thue-o-to-4-hn-nb-tron-goi-1-ngay
+    category: thue_xe
+    label_vi: Thuê xe 4 chỗ có tài xế khứ hồi Hà Nội – Ninh Bình (1 ngày)
+    billing_unit: per_vehicle
+    group_size: 4
+    rounding_rule: ceil
+    price_min: 1800000
+    price_max: 2300000
+    sources: { ref: { url: "https://xeduykhang.vn", type: blog, accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: thue-o-to-7-hn-nb-tron-goi-1-ngay
+    category: thue_xe
+    label_vi: Thuê xe 7 chỗ có tài xế khứ hồi Hà Nội – Ninh Bình (1 ngày)
+    billing_unit: per_vehicle
+    group_size: 7
+    rounding_rule: ceil
+    price_min: 2100000
+    price_max: 2700000
+    sources: { ref: { url: "https://xeduykhang.vn", type: blog, accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  # --- DI CHUYỂN NỘI TỈNH ---
+  - id: taxi-noi-tinh-km
+    category: van_chuyen_noi_tinh
+    label_vi: Taxi / Xanh SM / GrabCar 4 chỗ tại Ninh Bình (theo km)
+    billing_unit: per_km
+    group_size: 4
+    rounding_rule: ceil
+    price_min: 13000
+    price_max: 17000
+    sources: { ref: { type: derived, title: "Đơn giá phổ biến taxi Mai Linh/Xanh SM tại Ninh Bình", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: taxi-7-cho-km
+    category: van_chuyen_noi_tinh
+    label_vi: Taxi / GrabCar 7 chỗ tại Ninh Bình (theo km)
+    billing_unit: per_km
+    group_size: 7
+    rounding_rule: ceil
+    price_min: 16000
+    price_max: 20000
+    sources: { ref: { type: derived, title: "Đơn giá phổ biến taxi 7 chỗ", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: taxi-ga-nb-tam-coc
+    category: van_chuyen_noi_tinh
+    label_vi: Taxi từ Ga Ninh Bình về khu Tam Cốc (~7 km)
+    billing_unit: per_vehicle
+    group_size: 4
+    rounding_rule: ceil
+    price_min: 100000
+    price_max: 140000
+    sources: { ref: { type: derived, title: "7 km x 15k/km + mở cửa", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: xe-om-grab-bike-km
+    category: van_chuyen_noi_tinh
+    label_vi: Xe ôm công nghệ / GrabBike nội tỉnh (theo km)
+    billing_unit: per_km
+    group_size: 1
+    rounding_rule: exact
+    price_min: 6000
+    price_max: 9000
+    sources: { ref: { type: derived, title: "Ước lượng cước xe máy công nghệ", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: xang-xe-may-noi-tinh-ngay
+    category: van_chuyen_noi_tinh
+    label_vi: Tiền xăng di chuyển nội tỉnh bằng xe máy (1 ngày ~50 km)
+    billing_unit: per_vehicle
+    group_size: 2
+    rounding_rule: ceil
+    price_min: 30000
+    price_max: 50000
+    sources: { ref: { type: derived, title: "Ước tính 50 km/ngày", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: xang-o-to-noi-tinh-ngay
+    category: van_chuyen_noi_tinh
+    label_vi: Tiền xăng di chuyển nội tỉnh bằng ô tô (1 ngày ~60 km)
+    billing_unit: per_vehicle
+    group_size: 5
+    rounding_rule: ceil
+    price_min: 100000
+    price_max: 160000
+    sources: { ref: { type: derived, title: "Ước tính 60 km/ngày", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  # --- ĂN UỐNG THEO PHÂN KHÚC ---
+  - id: bua-sang-binh-dan
+    category: an_uong
+    label_vi: Bữa sáng bình dân (miến lươn, phở, bún mọc, xôi)
+    billing_unit: per_person
+    rounding_rule: exact
+    price_min: 35000
+    price_max: 55000
+    sources: { ref: { type: derived, title: "Mặt bằng giá ăn sáng tại TP Ninh Bình & Tam Cốc", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: bua-chinh-binh-dan
+    category: an_uong
+    label_vi: Bữa trưa / tối bình dân (cơm gia đình, bún, quán địa phương)
+    billing_unit: per_person
+    rounding_rule: exact
+    price_min: 60000
+    price_max: 110000
+    sources: { ref: { type: derived, title: "Mặt bằng giá quán ăn bình dân", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: bua-chinh-trung-cap-dac-san
+    category: an_uong
+    label_vi: Bữa chính đặc sản Ninh Bình (dê núi, cơm cháy, cá rô) tầm trung
+    billing_unit: per_person
+    rounding_rule: exact
+    price_min: 180000
+    price_max: 280000
+    sources: { ref: { type: derived, title: "Mặt bằng nhà hàng dê núi phổ biến Ninh Bình", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: bua-chinh-cao-cap
+    category: an_uong
+    label_vi: Bữa chính nhà hàng cao cấp / resort
+    billing_unit: per_person
+    rounding_rule: exact
+    price_min: 350000
+    price_max: 600000
+    sources: { ref: { type: derived, title: "Mặt bằng nhà hàng resort tại Ninh Bình", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: bua-chay
+    category: an_uong
+    label_vi: Bữa ăn chay (cơm chay / nhà hàng thuần chay gần chùa)
+    billing_unit: per_person
+    rounding_rule: exact
+    price_min: 60000
+    price_max: 150000
+    sources: { ref: { type: derived, title: "Mặt bằng quán chay quanh Bái Đính & Tam Cốc", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: cafe-view-dep
+    category: an_uong
+    label_vi: Đồ uống tại quán cà phê view lúa / núi
+    billing_unit: per_person
+    rounding_rule: exact
+    price_min: 40000
+    price_max: 75000
+    sources: { ref: { type: derived, title: "Mặt bằng giá cafe Tam Cốc & Phố cổ Hoa Lư", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: nuoc-uong-vat-ngay
+    category: an_uong
+    label_vi: Nước uống đóng chai & ăn vặt dọc đường (1 ngày)
+    billing_unit: per_person
+    rounding_rule: exact
+    price_min: 30000
+    price_max: 60000
+    sources: { ref: { type: derived, title: "Chi phí tiêu dùng nhỏ hàng ngày", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  # --- GỬI XE & CHI PHÍ KHÁC ---
+  - id: gui-xe-may-luot
+    category: gui_xe
+    label_vi: Gửi xe máy tại điểm tham quan (mỗi lượt)
+    billing_unit: per_vehicle
+    group_size: 2
+    rounding_rule: ceil
+    price_min: 10000
+    price_max: 15000
+    sources: { ref: { type: derived, title: "Tổng hợp mức gửi xe máy tại các khu du lịch", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: gui-o-to-luot
+    category: gui_xe
+    label_vi: Gửi ô tô 4–7 chỗ tại điểm tham quan (mỗi lượt)
+    billing_unit: per_vehicle
+    group_size: 5
+    rounding_rule: ceil
+    price_min: 30000
+    price_max: 50000
+    sources: { ref: { type: derived, title: "Tổng hợp mức gửi ô tô tại các khu du lịch", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: tip-lai-do-tuy-chon
+    category: khac
+    label_vi: Tiền bồi dưỡng người chèo thuyền (tuỳ chọn, không bắt buộc)
+    billing_unit: per_boat
+    group_size: 4
+    rounding_rule: ceil
+    price_min: 0
+    price_max: 50000
+    sources: { ref: { type: derived, title: "Thông lệ du lịch thực tế tại Tam Cốc / Tràng An / Vân Long", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: ao-mua-du-phong
+    category: khac
+    label_vi: Áo mưa dùng một lần / ô gấp khi đi thuyền trời mưa
+    billing_unit: per_person
+    rounding_rule: exact
+    price_min: 15000
+    price_max: 30000
+    sources: { ref: { type: derived, title: "Giá bán lẻ quanh bến thuyền", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: qua-dac-san-com-chay
+    category: khac
+    label_vi: Đặc sản mang về (cơm cháy Ninh Bình, mắm tép Gia Viễn, rượu Kim Sơn)
+    billing_unit: per_person
+    rounding_rule: exact
+    price_min: 100000
+    price_max: 250000
+    sources: { ref: { type: derived, title: "Chi phí mua quà tuỳ chọn", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }
+
+  - id: du-phong-phat-sinh
+    category: khac
+    label_vi: Quỹ dự phòng phát sinh (~5–10% ngân sách)
+    billing_unit: per_group
+    rounding_rule: exact
+    price_min: 100000
+    price_max: 300000
+    sources: { ref: { type: derived, title: "Khuyến nghị dự phòng chi phí chuyến đi", accessed_at: "2026-12-05" } }
+    field_sources: { price: [ref] }
+    field_confidence: { price: low }
+    meta: { collected_at: "2026-12-05", last_verified: null, confidence: low, needs_review: true }

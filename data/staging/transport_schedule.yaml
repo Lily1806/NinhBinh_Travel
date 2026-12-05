@@ -1,0 +1,92 @@
+# Lịch chạy tàu hỏa & xe Limousine tham khảo tuyến Hà Nội <-> Ninh Bình
+items:
+  - id: train-se7-hn-nb
+    mode: train
+    operator: "Đường sắt Việt Nam (SE7)"
+    from_hub: hub_ha_noi
+    to_hub: hub_ga_ninh_binh
+    depart_time: "06:00"
+    duration_min: 135
+    price_min: 115000
+    price_max: 175000
+    source_url: "https://dsvn.vn"
+  - id: train-se5-hn-nb
+    mode: train
+    operator: "Đường sắt Việt Nam (SE5)"
+    from_hub: hub_ha_noi
+    to_hub: hub_ga_ninh_binh
+    depart_time: "08:55"
+    duration_min: 135
+    price_min: 115000
+    price_max: 175000
+    source_url: "https://dsvn.vn"
+  - id: train-se9-hn-nb
+    mode: train
+    operator: "Đường sắt Việt Nam (SE9)"
+    from_hub: hub_ha_noi
+    to_hub: hub_ga_ninh_binh
+    depart_time: "12:50"
+    duration_min: 140
+    price_min: 110000
+    price_max: 165000
+    source_url: "https://dsvn.vn"
+  - id: train-se8-nb-hn
+    mode: train
+    operator: "Đường sắt Việt Nam (SE8)"
+    from_hub: hub_ga_ninh_binh
+    to_hub: hub_ha_noi
+    depart_time: "16:35"
+    duration_min: 140
+    price_min: 115000
+    price_max: 175000
+    source_url: "https://dsvn.vn"
+  - id: train-se6-nb-hn
+    mode: train
+    operator: "Đường sắt Việt Nam (SE6)"
+    from_hub: hub_ga_ninh_binh
+    to_hub: hub_ha_noi
+    depart_time: "18:45"
+    duration_min: 135
+    price_min: 115000
+    price_max: 175000
+    source_url: "https://dsvn.vn"
+  - id: limo-sang-hn-nb-0630
+    mode: limousine
+    operator: "Limousine Hà Nội – Ninh Bình (tần suất 1 tiếng/chuyến 06:00–20:00)"
+    from_hub: hub_ha_noi
+    to_hub: hub_ben_xe_ninh_binh
+    depart_time: "06:30"
+    duration_min: 110
+    price_min: 150000
+    price_max: 240000
+    source_url: "https://vexere.com"
+  - id: limo-sang-hn-nb-0730
+    mode: limousine
+    operator: "Limousine Hà Nội – Ninh Bình"
+    from_hub: hub_ha_noi
+    to_hub: hub_ben_xe_ninh_binh
+    depart_time: "07:30"
+    duration_min: 110
+    price_min: 150000
+    price_max: 240000
+    source_url: "https://vexere.com"
+  - id: limo-chieu-nb-hn-1700
+    mode: limousine
+    operator: "Limousine Ninh Bình – Hà Nội"
+    from_hub: hub_ben_xe_ninh_binh
+    to_hub: hub_ha_noi
+    depart_time: "17:00"
+    duration_min: 115
+    price_min: 150000
+    price_max: 240000
+    source_url: "https://vexere.com"
+  - id: limo-toi-nb-hn-1900
+    mode: limousine
+    operator: "Limousine Ninh Bình – Hà Nội"
+    from_hub: hub_ben_xe_ninh_binh
+    to_hub: hub_ha_noi
+    depart_time: "19:00"
+    duration_min: 115
+    price_min: 150000
+    price_max: 240000
+    source_url: "https://vexere.com"

@@ -1,0 +1,180 @@
+id: den-quen-tho-tam-diep
+parent_id: null
+name_vi: Đền Quèn Thờ – Phòng tuyến Tam Điệp (Vua Quang Trung)
+name_en: Quen Tho Temple – Tam Diep Defense Line
+aliases:
+- Đền Quang Trung Tam Điệp
+- Đền Quèn Thờ
+- Phòng tuyến Tam Điệp
+region: ninh_binh_cu
+zone_id: tam_diep_yen_mo
+category: lich_su
+tags:
+- lich_su
+- tam_linh
+- den_phu
+- mien_phi
+description_vi: Di tích lịch sử gắn liền với phòng tuyến Tam Điệp – Biện Sơn của vua
+  Quang Trung năm 1789 trước trận Ngọc Hồi – Đống Đa, nằm trên núi tại phường Đông
+  Sơn (Tam Điệp cũ).
+lat: 20.127778
+lon: 105.916667
+entry_points:
+- id: cong-den-quen-tho-tam-diep
+  type: main_gate
+  name_vi: Lối vào Đền Quèn Thờ – Phòng tuyến Tam Điệp (Vua Quang Trung)
+  lat: 20.127778
+  lon: 105.916667
+  is_primary: true
+address: Đông Sơn, Phường Tam Điệp, Tỉnh Ninh Bình
+ward_new: Phường Tam Điệp
+commune_old: Xã Đông Sơn
+district_old: Thành phố Tam Điệp
+phone: null
+website: null
+booking_url: null
+open_hours:
+  seasons:
+  - name: all_year
+    months:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    weekday:
+    - - 06:30
+      - '17:30'
+    weekend:
+    - - 06:30
+      - '17:30'
+    entry_close: '16:30'
+    site_close: '17:30'
+  closed_weekdays: []
+  note: null
+pricing_policy: {}
+options:
+- id: tham-quan-den-quen-tho
+  name_vi: Dâng hương & tìm hiểu lịch sử Phòng tuyến Tam Điệp tại Đền Quèn Thờ
+  duration_min: 50
+  duration_range:
+  - 40
+  - 60
+  latest_start: '16:30'
+  is_default: true
+  costs:
+  - cost_type: admission
+    label_vi: Di tích lịch sử (miễn phí)
+    billing_unit: per_person
+    rounding_rule: exact
+    mandatory: true
+    price_adult: 0
+    price_child: 0
+    price_senior: 0
+ancillary_costs: []
+best_time_of_day:
+- sang
+- chieu
+month_scores:
+  1: 4
+  2: 4
+  3: 5
+  4: 5
+  5: 4
+  6: 3
+  7: 3
+  8: 3
+  9: 4
+  10: 5
+  11: 5
+  12: 4
+crowd_pattern:
+  weekday:
+    sang: 1
+    trua: 1
+    chieu: 1
+  weekend:
+    sang: 2
+    trua: 1
+    chieu: 2
+  holiday:
+    sang: 2
+    trua: 2
+    chieu: 2
+queue_wait_min:
+  weekday: 0
+  weekend: 5
+  holiday: 10
+closure_conditions: []
+indoor_outdoor: mixed
+physical_level: 2
+rain_ok: true
+suitable_for:
+- gia_dinh
+- cap_doi
+- nhom_ban
+- mot_minh
+- khach_nuoc_ngoai
+not_suitable_for: []
+accessibility:
+  wheelchair_accessible: false
+  elderly_friendly: true
+  stroller_friendly: false
+  step_count_approx: 20
+popularity: 2
+parking_info: null
+dress_code: null
+notes: null
+tips: []
+osm_id: null
+wikidata_id: null
+sources:
+  ninhbinhgov:
+    url: https://ninhbinh.gov.vn
+    type: government
+    accessed_at: '2026-12-05'
+  derived_review:
+    type: derived
+    title: Tổng hợp thời lượng, mức đông, mức vận động và điểm theo tháng
+    accessed_at: '2026-12-05'
+field_sources:
+  coordinates:
+  - ninhbinhgov
+  address:
+  - ninhbinhgov
+  crowd_pattern:
+  - derived_review
+  queue_wait_min:
+  - derived_review
+  month_scores:
+  - derived_review
+  accessibility:
+  - derived_review
+field_confidence:
+  coordinates: medium
+  open_hours: low
+  costs: medium
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
+meta:
+  collected_at: '2026-12-05'
+  last_verified: null
+  confidence: medium
+  needs_review: true
+  derived_fields:
+  - best_time_of_day
+  - month_scores
+  - crowd_pattern
+  - queue_wait_min
+  - physical_level
+  - rain_ok
+  review_notes: POI Tier B/C chờ kiểm tra thực tế trước khi gắn last_verified.
+  status: active

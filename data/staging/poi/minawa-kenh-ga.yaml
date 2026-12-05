@@ -1,0 +1,216 @@
+id: minawa-kenh-ga
+parent_id: null
+name_vi: Suối khoáng nóng Kênh Gà – Minawa Kenhga Resort & Spa
+name_en: Kenh Ga Hot Spring (Minawa Kenhga Resort)
+aliases:
+- Suối nước nóng Kênh Gà
+- Minawa Kênh Gà
+region: ninh_binh_cu
+zone_id: bai_dinh_gia_vien
+category: nghi_duong
+tags:
+- nghi_duong
+- thien_nhien
+- sinh_thai
+description_vi: Khu nghỉ dưỡng suối khoáng nóng tự nhiên ~53°C nằm trên đảo Kênh Gà
+  ven sông Hoàng Long (nâng cấp từ khu suối nước nóng Kênh Gà cũ), phục vụ tắm khoáng
+  nóng chuẩn Nhật, spa và lưu trú cao cấp.
+lat: 20.32877
+lon: 105.83002
+entry_points:
+- id: cong-minawa-kenh-ga
+  type: main_gate
+  name_vi: Lối vào Suối khoáng nóng Kênh Gà – Minawa Kenhga Resort & Spa
+  lat: 20.32877
+  lon: 105.83002
+  is_primary: true
+address: Thôn Kênh Gà, Xã Gia Thịnh, Tỉnh Ninh Bình
+ward_new: Xã Gia Thịnh
+commune_old: Xã Gia Thịnh
+district_old: Huyện Gia Viễn
+phone: null
+website: https://minawakenhga.com
+booking_url: https://minawakenhga.com
+open_hours:
+  seasons:
+  - name: all_year
+    months:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    weekday:
+    - - 08:00
+      - '20:00'
+    weekend:
+    - - 08:00
+      - '20:00'
+    entry_close: '17:00'
+    site_close: '20:00'
+  closed_weekdays: []
+  note: null
+pricing_policy:
+  child_free_below_age: 5
+  child_range_age:
+  - 5
+  - 11
+  note: Gói tắm khoáng trong ngày đã gồm thuyền qua sông Hoàng Long.
+options:
+- id: tam-khoang-trong-ngay
+  name_vi: Gói tắm khoáng nóng trong ngày tại Minawa Kenhga (~3 giờ)
+  duration_min: 180
+  duration_range:
+  - 150
+  - 210
+  latest_start: '16:30'
+  is_default: true
+  costs:
+  - cost_type: combo
+    label_vi: Vé tắm khoáng nóng trong ngày (350k ngày thường / 400k cuối tuần)
+    billing_unit: per_person
+    rounding_rule: exact
+    mandatory: true
+    price_adult: 350000
+    price_child: 350000
+    price_min: 350000
+    price_max: 400000
+  highlights:
+  - Nguồn khoáng nóng tự nhiên 53°C
+  - Bể bơi khoáng nóng & xông hơi chuẩn Nhật
+- id: tam-khoang-kem-bua-an
+  name_vi: Combo tắm khoáng nóng + 1 bữa ăn tại Resort
+  duration_min: 240
+  duration_range:
+  - 210
+  - 270
+  latest_start: '15:30'
+  is_default: false
+  costs:
+  - cost_type: combo
+    label_vi: Combo tắm khoáng + ăn trưa/tối (700k–800k)
+    billing_unit: per_person
+    rounding_rule: exact
+    mandatory: true
+    price_adult: 700000
+    price_child: 530000
+    price_min: 700000
+    price_max: 800000
+ancillary_costs: []
+best_time_of_day:
+- sang
+- chieu
+month_scores:
+  1: 5
+  2: 5
+  3: 4
+  4: 4
+  5: 3
+  6: 3
+  7: 3
+  8: 3
+  9: 4
+  10: 4
+  11: 5
+  12: 5
+crowd_pattern:
+  weekday:
+    sang: 1
+    trua: 1
+    chieu: 1
+  weekend:
+    sang: 2
+    trua: 1
+    chieu: 2
+  holiday:
+    sang: 2
+    trua: 2
+    chieu: 2
+queue_wait_min:
+  weekday: 0
+  weekend: 5
+  holiday: 10
+closure_conditions: []
+indoor_outdoor: mixed
+physical_level: 1
+rain_ok: true
+suitable_for:
+- gia_dinh
+- tre_nho
+- nguoi_lon_tuoi
+- cap_doi
+- nhom_ban
+- khach_nuoc_ngoai
+not_suitable_for: []
+accessibility:
+  wheelchair_accessible: false
+  elderly_friendly: true
+  stroller_friendly: true
+  step_count_approx: 10
+popularity: 4
+parking_info: null
+dress_code: null
+notes: null
+tips: []
+osm_id: node/2392676523
+wikidata_id: null
+sources:
+  osm:
+    url: https://www.openstreetmap.org/node/2392676523
+    type: osm
+    accessed_at: '2026-12-05'
+  official:
+    url: https://minawakenhga.com
+    type: official
+    accessed_at: '2026-12-05'
+  eholiday:
+    url: https://eholiday.vn
+    type: ota
+    accessed_at: '2026-12-05'
+  derived_review:
+    type: derived
+    title: Tổng hợp thời lượng, mức đông, mức vận động và điểm theo tháng
+    accessed_at: '2026-12-05'
+field_sources:
+  coordinates:
+  - osm
+  options:
+  - eholiday
+  - official
+  crowd_pattern:
+  - derived_review
+  queue_wait_min:
+  - derived_review
+  month_scores:
+  - derived_review
+  accessibility:
+  - derived_review
+field_confidence:
+  coordinates: medium
+  open_hours: low
+  costs: medium
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
+meta:
+  collected_at: '2026-12-05'
+  last_verified: null
+  confidence: medium
+  needs_review: true
+  derived_fields:
+  - best_time_of_day
+  - month_scores
+  - crowd_pattern
+  - queue_wait_min
+  - physical_level
+  - rain_ok
+  review_notes: Liên hệ trực tiếp Minawa Kenhga để xác nhận giờ đón khách trong ngày
+    không lưu trú.
+  status: active

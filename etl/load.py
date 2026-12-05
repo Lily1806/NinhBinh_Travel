@@ -1,4 +1,4 @@
-"""Nạp dữ liệu v2 từ YAML (`data/staging/`) vào PostgreSQL (`poi`, `poi_option`, `poi_cost` tách riêng)."""
+"""Nạp toàn bộ dữ liệu v2 từ YAML (`data/staging/`) vào PostgreSQL `ninhbinh_trip`."""
 
 from __future__ import annotations
 
@@ -116,7 +116,6 @@ def load_all() -> None:
                 ),
             )
 
-            # Xoá cũ và nạp lại poi_cost + poi_option sạch
             cur.execute("DELETE FROM poi_cost WHERE poi_id = %s", (p.id,))
             cur.execute("DELETE FROM poi_option WHERE poi_id = %s", (p.id,))
 
@@ -170,7 +169,145 @@ def load_all() -> None:
                 )
                 total_costs += 1
 
-        # 3. Weather climate
+        # 3. Restaurants
+        for r in rep.restaurants:
+            ps = r.primary_source
+            cur.execute(
+                """
+                INSERT INTO restaurant (
+                    id, name, region, zone_id, lat, lon, address, ward_new,
+                    cuisine_tags, signature_dishes, price_per_person_min, price_per_person_max,
+                    open_hours, meal_types, capacity_group, reservation_needed,
+                    vegetarian_friendly, kid_friendly, rating, rating_count, phone, notes,
+                    osm_id, google_place_id,
+                    source_url, source_type, sources, field_sources, field_confidence, derived_fields,
+                    collected_at, last_verified, confidence, needs_review, review_notes, status
+                ) VALUES (
+                    %s,%s,%s,%s,%s,%s,%s,%s,
+                    %s,%s,%s,%s,
+                    %s::jsonb,%s,%s,%s,
+                    %s,%s,%s,%s,%s,%s,
+                    %s,%s,
+                    %s,%s,%s::jsonb,%s::jsonb,%s::jsonb,%s,
+                    %s,%s,%s,%s,%s,%s
+                )
+                ON CONFLICT (id) DO UPDATE SET
+                    name=EXCLUDED.name, zone_id=EXCLUDED.zone_id, lat=EXCLUDED.lat, lon=EXCLUDED.lon,
+                    cuisine_tags=EXCLUDED.cuisine_tags, signature_dishes=EXCLUDED.signature_dishes,
+                    price_per_person_min=EXCLUDED.price_per_person_min,
+                    price_per_person_max=EXCLUDED.price_per_person_max,
+                    open_hours=EXCLUDED.open_hours, meal_types=EXCLUDED.meal_types,
+                    vegetarian_friendly=EXCLUDED.vegetarian_friendly, kid_friendly=EXCLUDED.kid_friendly,
+                    confidence=EXCLUDED.confidence, needs_review=EXCLUDED.needs_review
+                """,
+                (
+                    r.id, r.name, r.region, r.zone_id, r.lat, r.lon, r.address, r.ward_new,
+                    r.cuisine_tags, r.signature_dishes, r.price_per_person_min, r.price_per_person_max,
+                    _json(r.open_hours.model_dump(mode="json")), r.meal_types,
+                    r.capacity_group, r.reservation_needed, r.vegetarian_friendly, r.kid_friendly,
+                    r.rating, r.rating_count, r.phone, r.notes, r.osm_id, r.google_place_id,
+                    ps.url if ps else None, ps.type.value if ps else None,
+                    _json({k: v.model_dump(mode="json") for k, v in r.sources.items()}),
+                    _json(r.field_sources), _json(r.field_confidence), r.meta.derived_fields,
+                    r.meta.collected_at, r.meta.last_verified, r.meta.confidence,
+                    r.meta.needs_review, r.meta.review_notes, r.meta.status,
+                ),
+            )
+
+        # 4. Lodgings
+        for l in rep.lodgings:
+            ps = l.primary_source
+            cur.execute(
+                """
+                INSERT INTO lodging (
+                    id, name, type, region, zone_id, lat, lon, address, ward_new,
+                    price_per_night_low, price_per_night_high, room_types, max_guests,
+                    amenities, breakfast_included, rating, rating_scale, rating_count,
+                    booking_url, phone, notes, osm_id, google_place_id,
+                    source_url, source_type, sources, field_sources, field_confidence, derived_fields,
+                    collected_at, last_verified, confidence, needs_review, review_notes, status
+                ) VALUES (
+                    %s,%s,%s,%s,%s,%s,%s,%s,%s,
+                    %s,%s,%s::jsonb,%s,
+                    %s,%s,%s,%s,%s,
+                    %s,%s,%s,%s,%s,
+                    %s,%s,%s::jsonb,%s::jsonb,%s::jsonb,%s,
+                    %s,%s,%s,%s,%s,%s
+                )
+                ON CONFLICT (id) DO UPDATE SET
+                    name=EXCLUDED.name, type=EXCLUDED.type, zone_id=EXCLUDED.zone_id,
+                    lat=EXCLUDED.lat, lon=EXCLUDED.lon,
+                    price_per_night_low=EXCLUDED.price_per_night_low,
+                    price_per_night_high=EXCLUDED.price_per_night_high,
+                    room_types=EXCLUDED.room_types, amenities=EXCLUDED.amenities,
+                    confidence=EXCLUDED.confidence, needs_review=EXCLUDED.needs_review
+                """,
+                (
+                    l.id, l.name, l.type, l.region, l.zone_id, l.lat, l.lon, l.address, l.ward_new,
+                    l.price_per_night_low, l.price_per_night_high,
+                    _json([rt.model_dump(mode="json") for rt in l.room_types]),
+                    l.max_guests, l.amenities, l.breakfast_included, l.rating, l.rating_scale,
+                    l.rating_count, l.booking_url, l.phone, l.notes, l.osm_id, l.google_place_id,
+                    ps.url if ps else None, ps.type.value if ps else None,
+                    _json({k: v.model_dump(mode="json") for k, v in l.sources.items()}),
+                    _json(l.field_sources), _json(l.field_confidence), l.meta.derived_fields,
+                    l.meta.collected_at, l.meta.last_verified, l.meta.confidence,
+                    l.meta.needs_review, l.meta.review_notes, l.meta.status,
+                ),
+            )
+
+        # 5. Cost model
+        for cm in rep.cost_items:
+            ps = cm.primary_source
+            cur.execute(
+                """
+                INSERT INTO cost_model (
+                    id, category, label_vi, billing_unit, group_size, rounding_rule,
+                    price_min, price_max, conditions,
+                    source_url, source_type, sources, field_sources, field_confidence,
+                    collected_at, last_verified, confidence, needs_review
+                ) VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s::jsonb,%s::jsonb,%s::jsonb,%s,%s,%s,%s)
+                ON CONFLICT (id) DO UPDATE SET
+                    label_vi=EXCLUDED.label_vi, price_min=EXCLUDED.price_min, price_max=EXCLUDED.price_max,
+                    confidence=EXCLUDED.confidence, needs_review=EXCLUDED.needs_review
+                """,
+                (
+                    cm.id, cm.category, cm.label_vi, cm.billing_unit, cm.group_size, cm.rounding_rule,
+                    cm.price_min, cm.price_max, cm.conditions,
+                    ps.url if ps else None, ps.type.value if ps else None,
+                    _json({k: v.model_dump(mode="json") for k, v in cm.sources.items()}),
+                    _json(cm.field_sources), _json(cm.field_confidence),
+                    cm.meta.collected_at, cm.meta.last_verified, cm.meta.confidence, cm.meta.needs_review,
+                ),
+            )
+
+        # 6. Season events
+        for ev in rep.events:
+            ps = ev.primary_source
+            cur.execute(
+                """
+                INSERT INTO season_event (
+                    id, name_vi, kind, solar_months, solar_range, lunar_range, poi_ids, effect, note,
+                    source_url, source_type, sources, field_sources, field_confidence,
+                    collected_at, last_verified, confidence, needs_review
+                ) VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s::jsonb,%s::jsonb,%s::jsonb,%s,%s,%s,%s)
+                ON CONFLICT (id) DO UPDATE SET
+                    name_vi=EXCLUDED.name_vi, poi_ids=EXCLUDED.poi_ids, effect=EXCLUDED.effect,
+                    note=EXCLUDED.note, confidence=EXCLUDED.confidence
+                """,
+                (
+                    ev.id, ev.name_vi, ev.kind, ev.solar_months,
+                    list(ev.solar_range) if ev.solar_range else None,
+                    list(ev.lunar_range) if ev.lunar_range else None,
+                    ev.poi_ids, ev.effect, ev.note,
+                    ps.url if ps else None, ps.type.value if ps else None,
+                    _json({k: v.model_dump(mode="json") for k, v in ev.sources.items()}),
+                    _json(ev.field_sources), _json(ev.field_confidence),
+                    ev.meta.collected_at, ev.meta.last_verified, ev.meta.confidence, ev.meta.needs_review,
+                ),
+            )
+
+        # 7. Weather climate
         wc_path = Path(STAGING) / "weather_climate.yaml"
         wc_count = 0
         if wc_path.exists():
@@ -196,10 +333,51 @@ def load_all() -> None:
                 )
                 wc_count += 1
 
+        # 8. Holiday calendar
+        hc_path = Path(STAGING) / "holiday_calendar.yaml"
+        hc_count = 0
+        if hc_path.exists():
+            for h in (yaml.safe_load(hc_path.read_text(encoding="utf-8")) or {}).get("items", []):
+                cur.execute(
+                    """
+                    INSERT INTO holiday_calendar (date, name, kind, crowd_level, note)
+                    VALUES (%s,%s,%s,%s,%s)
+                    ON CONFLICT (date) DO UPDATE SET
+                        name=EXCLUDED.name, kind=EXCLUDED.kind, crowd_level=EXCLUDED.crowd_level, note=EXCLUDED.note
+                    """,
+                    (h["date"], h["name"], h["kind"], h["crowd_level"], h.get("note")),
+                )
+                hc_count += 1
+
+        # 9. Transport schedule
+        ts_path = Path(STAGING) / "transport_schedule.yaml"
+        ts_count = 0
+        if ts_path.exists():
+            for t in (yaml.safe_load(ts_path.read_text(encoding="utf-8")) or {}).get("items", []):
+                cur.execute(
+                    """
+                    INSERT INTO transport_schedule (
+                        id, mode, operator, from_hub, to_hub, depart_time, duration_min,
+                        price_min, price_max, source_url, last_verified
+                    ) VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
+                    ON CONFLICT (id) DO UPDATE SET
+                        operator=EXCLUDED.operator, depart_time=EXCLUDED.depart_time,
+                        duration_min=EXCLUDED.duration_min, price_min=EXCLUDED.price_min, price_max=EXCLUDED.price_max
+                    """,
+                    (
+                        t["id"], t["mode"], t.get("operator"), t["from_hub"], t["to_hub"],
+                        t.get("depart_time"), t.get("duration_min"), t.get("price_min"),
+                        t.get("price_max"), t.get("source_url"), t.get("last_verified"),
+                    ),
+                )
+                ts_count += 1
+
         conn.commit()
     print(
-        f"Loaded into DB: {len(rep.zones)} zones, {len(rep.pois)} POIs "
-        f"({total_opts} options, {total_costs} cost rows), {wc_count} climate months."
+        f"Loaded DB v1: {len(rep.zones)} zones, {len(rep.pois)} POIs ({total_opts} opts, {total_costs} costs), "
+        f"{len(rep.restaurants)} restaurants, {len(rep.lodgings)} lodgings, "
+        f"{len(rep.cost_items)} cost_model, {len(rep.events)} events, "
+        f"{wc_count} climate, {hc_count} holidays, {ts_count} transport."
     )
 
 

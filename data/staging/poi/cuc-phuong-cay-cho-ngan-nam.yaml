@@ -1,0 +1,182 @@
+id: cuc-phuong-cay-cho-ngan-nam
+parent_id: vuon-quoc-gia-cuc-phuong
+name_vi: Cây Chò Ngàn Năm (VQG Cúc Phương)
+name_en: Thousand-Year-Old Terminalia Tree
+aliases: []
+region: ninh_binh_cu
+zone_id: nho_quan_cuc_phuong
+category: thien_nhien
+tags:
+- rung_nguyen_sinh
+- leo_nui
+- phieu_luu
+- thien_nhien
+description_vi: Cây cổ thụ cao khoảng 45 m nằm sâu trong phân khu Bống của VQG Cúc
+  Phương (cách cổng vườn ~20 km lái xe + ~3 km đi bộ xuyên rừng nguyên sinh).
+lat: 20.31678
+lon: 105.64055
+entry_points:
+- id: cong-cuc-phuong-cay-cho-ngan-nam
+  type: main_gate
+  name_vi: Lối vào Cây Chò Ngàn Năm (VQG Cúc Phương)
+  lat: 20.31678
+  lon: 105.64055
+  is_primary: true
+address: Khu Bống, VQG Cúc Phương, Xã Cúc Phương, Tỉnh Ninh Bình
+ward_new: Xã Cúc Phương
+commune_old: Xã Cúc Phương
+district_old: Huyện Nho Quan
+phone: null
+website: null
+booking_url: null
+open_hours:
+  seasons:
+  - name: all_year
+    months:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    weekday:
+    - - 07:30
+      - '16:30'
+    weekend:
+    - - 07:30
+      - '16:30'
+    entry_close: '14:00'
+    site_close: '16:30'
+  closed_weekdays: []
+  note: null
+pricing_policy: {}
+options:
+- id: trek-cay-cho
+  name_vi: Đi bộ vòng rừng ~6 km khứ hồi thăm Cây Chò Ngàn Năm
+  duration_min: 135
+  duration_range:
+  - 120
+  - 160
+  latest_start: '14:00'
+  is_default: true
+  costs:
+  - cost_type: admission
+    label_vi: Đã bao gồm trong vé vào cổng VQG Cúc Phương (60.000 đ)
+    billing_unit: per_person
+    rounding_rule: exact
+    mandatory: true
+    price_adult: 0
+    price_child: 0
+    price_senior: 0
+ancillary_costs: []
+best_time_of_day:
+- sang
+- chieu
+month_scores:
+  1: 4
+  2: 4
+  3: 5
+  4: 5
+  5: 4
+  6: 3
+  7: 3
+  8: 3
+  9: 4
+  10: 5
+  11: 5
+  12: 4
+crowd_pattern:
+  weekday:
+    sang: 1
+    trua: 1
+    chieu: 1
+  weekend:
+    sang: 2
+    trua: 1
+    chieu: 2
+  holiday:
+    sang: 2
+    trua: 2
+    chieu: 2
+queue_wait_min:
+  weekday: 0
+  weekend: 5
+  holiday: 10
+closure_conditions: []
+indoor_outdoor: outdoor
+physical_level: 4
+rain_ok: false
+suitable_for:
+- gia_dinh
+- cap_doi
+- nhom_ban
+- mot_minh
+- khach_nuoc_ngoai
+not_suitable_for:
+- nguoi_lon_tuoi
+- tre_nho
+accessibility:
+  wheelchair_accessible: false
+  elderly_friendly: true
+  stroller_friendly: false
+  step_count_approx: 20
+popularity: 3
+parking_info: null
+dress_code: null
+notes: null
+tips: []
+osm_id: node/5250159922
+wikidata_id: null
+sources:
+  osm:
+    url: https://www.openstreetmap.org/node/5250159922
+    type: osm
+    accessed_at: '2026-12-05'
+  official:
+    url: https://dulichcucphuong.com.vn
+    type: official
+    accessed_at: '2026-12-05'
+  derived_review:
+    type: derived
+    title: Tổng hợp thời lượng, mức đông, mức vận động và điểm theo tháng
+    accessed_at: '2026-12-05'
+field_sources:
+  coordinates:
+  - osm
+  options:
+  - official
+  crowd_pattern:
+  - derived_review
+  queue_wait_min:
+  - derived_review
+  month_scores:
+  - derived_review
+  accessibility:
+  - derived_review
+field_confidence:
+  coordinates: medium
+  open_hours: medium
+  costs: medium
+  crowd_pattern: low
+  queue_wait_min: low
+  month_scores: low
+meta:
+  collected_at: '2026-12-05'
+  last_verified: null
+  confidence: medium
+  needs_review: true
+  derived_fields:
+  - best_time_of_day
+  - month_scores
+  - crowd_pattern
+  - queue_wait_min
+  - physical_level
+  - rain_ok
+  review_notes: POI Tier B/C chờ kiểm tra thực tế trước khi gắn last_verified.
+  status: active
